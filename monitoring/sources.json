@@ -281,7 +281,7 @@
   },
   {
     "name": "hk/ordinance/amlo-va-services-2022 - Hong Kong AMLO (Cap. 615) Part 5B — VA services / VATP licensing (Traditional Chinese)",
-    "url": "https://www.elegislation.gov.hk/hk/cap615!zh-Hant",
+    "url": "https://www.elegislation.gov.hk/hk/cap615!zh-Hant-HK",
     "expect_contains": "Hong Kong AMLO (Cap. 615) Part 5B — VA services ",
     "note": "held version 2023-06-01_zh-Hant; retrieved 2026-07-10",
     "last_checked": "2026-12-22T12:14:21Z",
@@ -299,7 +299,7 @@
   },
   {
     "name": "hk/ordinance/stablecoins-2025 - Stablecoins Ordinance (Cap. 656) — Traditional Chinese",
-    "url": "https://www.elegislation.gov.hk/hk/cap656!zh-Hant",
+    "url": "https://www.elegislation.gov.hk/hk/cap656!zh-Hant-HK",
     "expect_contains": "Stablecoins Ordinance (Cap. 656) — Traditional C",
     "note": "held version 2025-08-01_zh-Hant; retrieved 2026-07-08",
     "last_checked": "2026-12-22T12:14:21Z",

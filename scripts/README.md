@@ -29,8 +29,9 @@ exists and which failure it prevents; read them before changing anything.
   - **15 sources are declared manual** with the reason in `monitor_note`: nine Swiss Fedlex entries
     (`render: "spa"`; the portal is a JS single-page app and the text is served only from
     date-versioned filestore URLs discovered at runtime), four Hong Kong e-Legislation entries
-    (`render: "spa"`; a JS-gated shell — the Cap. 656 URLs were also fixed to the en and zh-Hant
-    pages), and two Singapore AGC statutes (`monitor: "manual"`; they fetch fully from the VPS but
+    (`render: "spa"`; a JS-gated shell — the Cap. 656 URLs were also fixed to the `!en` and
+    `!zh-Hant-HK` pages, and both Traditional Chinese URLs corrected to `!zh-Hant-HK` on 2026-12-22),
+    and two Singapore AGC statutes (`monitor: "manual"`; they fetch fully from the VPS but
     return a short page to the GitHub Actions runner — two sweeps and a `?ViewType=Pdf` probe).
   - The five Swiss notice-page snapshots written by the first sweep were deleted; issues #1, #2 and
     #3 (the last from the runner probe) were closed 2026-12-22 as superseded. Nothing was ingested.
