@@ -13,9 +13,11 @@ exists and which failure it prevents; read them before changing anything.
 
 ## State: armed (2026-12-22)
 
-- **No baselines are committed yet** — `monitoring/snapshots/` does not exist here, so the first
-  sweep creates every baseline at once rather than diffing against anything. The baselines arrive
-  with the first run of the watch workflow.
+- **Baselines are committed** — the first sweep ran by dispatch on 2026-12-22 (monitor v3.11): its
+  report is `monitoring/last_report.md` and page texts are in `monitoring/snapshots/pages/`. It found
+  **0 changed, 21 suspect (too short), 4 fetch errors**, and nine Swiss sources all returning one
+  Fedlex JavaScript notice page (flagged as duplicate hashes, so their "baseline" is not instrument
+  text). It opened `MONITOR BROKEN — source(s) not checked — 2026-12-22` (#1).
 - **Workflow:** `.github/workflows/watch-sources.yml` runs the sweep monthly (06:00 UTC on the 1st)
   and on demand, commits the advanced baselines and opens a triage issue when a source changed or
   could not be checked. `.github/workflows/verify-integrity.yml` still covers the records only.
