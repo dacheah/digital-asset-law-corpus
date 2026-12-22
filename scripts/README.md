@@ -11,21 +11,38 @@ The file is byte-identical to the same monitor in the space-law, bbnj and deep-s
 (v3.11, md5 `d94b2618d60764fc48fec2c45355fba8`). Its changelog comments record why each behaviour
 exists and which failure it prevents; read them before changing anything.
 
-## State: armed (2026-12-22)
+## State: armed and repaired (2026-12-22)
 
-- **Baselines are committed** — the first sweep ran by dispatch on 2026-12-22 (monitor v3.11): its
-  report is `monitoring/last_report.md` and page texts are in `monitoring/snapshots/pages/`. It found
-  **0 changed, 21 suspect (too short), 4 fetch errors**, and nine Swiss sources all returning one
+- **Baselines are committed; the watchlist was repaired the same day.** The latest report is
+  `monitoring/last_report.md` (sweep 2026-12-22T12:14:21Z, monitor v3.11): **0 changed, 0 suspect,
+  0 schema-suspect, 15 manual-review, 0 error**. The first armed sweep earlier that day reported
+  0 changed, 21 suspect (content under floor), 4 fetch errors and nine Swiss sources all returning one
   Fedlex JavaScript notice page (flagged as duplicate hashes, so their "baseline" is not instrument
-  text). It opened `MONITOR BROKEN — source(s) not checked — 2026-12-22` (#1).
+  text); it opened `MONITOR BROKEN — source(s) not checked — 2026-12-22` (#1). The repair:
+  - **18 sources carry `monitor_url`** beside the citable `url`: EU x8 → Publications Office CELLAR
+    English XHTML manifestations (EUR-Lex's WAF returns an empty 202 to automated GETs); Japan x3 →
+    the official e-Gov lawdata XML API; Brazil BCB x3 → the normativos JSON API behind the JS viewer;
+    UAE CMA decision, UAE Cabinet Decision 111/2022 and Dubai Law 4/2022 → official PDFs (the CMA's
+    own, and VARA's rulebook PDFs where uaelegislation.gov.ae returns 403 and dlp.dubai.gov.ae times
+    out); DIFC Law 2/2024 → DIFC's own PDF (its page returns 429). Thailand's `url` is now the current
+    Royal Gazette PDF (the old `DATA/PDF` path returned 403).
+  - **15 sources are declared manual** with the reason in `monitor_note`: nine Swiss Fedlex entries
+    (`render: "spa"`; the portal is a JS single-page app and the text is served only from
+    date-versioned filestore URLs discovered at runtime), four Hong Kong e-Legislation entries
+    (`render: "spa"`; a JS-gated shell — the Cap. 656 URLs were also fixed to the en and zh-Hant
+    pages), and two Singapore AGC statutes (`monitor: "manual"`; they fetch fully from the VPS but
+    return a short page to the GitHub Actions runner — two sweeps and a `?ViewType=Pdf` probe).
+  - The five Swiss notice-page snapshots written by the first sweep were deleted; issues #1, #2 and
+    #3 (the last from the runner probe) were closed 2026-12-22 as superseded. Nothing was ingested.
 - **Workflow:** `.github/workflows/watch-sources.yml` runs the sweep monthly (06:00 UTC on the 1st)
   and on demand, commits the advanced baselines and opens a triage issue when a source changed or
   could not be checked. `.github/workflows/verify-integrity.yml` still covers the records only.
 - **The watchlist:** 57 sources, all whole-page, **56 of 57 declaring an `expect_contains` anchor**.
   The 57th, `us/statute/genius-act-2025`, declares none, and its `note` records a held version
   rather than an anchor: *held version 2025-07-18; retrieved 2026-07-08*. So that source's
-  comparability rests on the retrieval record, not on an anchor. None declared manual, none binary.
-  A sweep writes state and a change opens a triage issue.
+  comparability rests on the retrieval record, not on an anchor. 18 carry `monitor_url`, 15 are
+  declared manual, and 13 binary documents are hashed as bytes. A sweep writes state and a change
+  opens a triage issue.
 - **The crawl layer is not tracked.** `scripts/crawl/` and `scripts/build_sources_from_records.py`
   exist in the working tree but are deliberately not part of this commit. Schema mode needs
   `scripts/crawl/common.py` plus crawl4ai, so a fresh clone runs whole-page mode only — which loses
