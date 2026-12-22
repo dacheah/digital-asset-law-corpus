@@ -1,4 +1,4 @@
-# scripts — the source monitor (tracked, not armed)
+# scripts — the source monitor (tracked, armed 2026-12-22)
 
 `watch_sources.py` is this corpus's source monitor. It fetches every source declared in
 `monitoring/sources.json`, reduces the page to **comparable text**, hashes that text, compares the
@@ -11,17 +11,19 @@ The file is byte-identical to the same monitor in the space-law, bbnj and deep-s
 (v3.11, md5 `d94b2618d60764fc48fec2c45355fba8`). Its changelog comments record why each behaviour
 exists and which failure it prevents; read them before changing anything.
 
-## State: not armed
+## State: armed (2026-12-22)
 
-- **No baselines are committed** — `monitoring/snapshots/` does not exist here, so a first sweep
-  would create every baseline at once rather than diff against anything.
-- **No workflow runs it.** `.github/workflows/verify-integrity.yml` covers the records only.
-- **The watchlist is well-formed but unused:** 57 sources, all whole-page, **56 of 57 declaring an
-  `expect_contains` anchor**. The 57th, `us/statute/genius-act-2025`, declares none, and its `note`
-  records a held version rather than an anchor: *held version 2025-07-18; retrieved 2026-07-08*. So
-  that source's comparability rests on the retrieval record, not on an anchor. None declared manual,
-  none binary. Arming it is a separate decision: a sweep writes state and a change opens a triage
-  issue.
+- **No baselines are committed yet** — `monitoring/snapshots/` does not exist here, so the first
+  sweep creates every baseline at once rather than diffing against anything. The baselines arrive
+  with the first run of the watch workflow.
+- **Workflow:** `.github/workflows/watch-sources.yml` runs the sweep monthly (06:00 UTC on the 1st)
+  and on demand, commits the advanced baselines and opens a triage issue when a source changed or
+  could not be checked. `.github/workflows/verify-integrity.yml` still covers the records only.
+- **The watchlist:** 57 sources, all whole-page, **56 of 57 declaring an `expect_contains` anchor**.
+  The 57th, `us/statute/genius-act-2025`, declares none, and its `note` records a held version
+  rather than an anchor: *held version 2025-07-18; retrieved 2026-07-08*. So that source's
+  comparability rests on the retrieval record, not on an anchor. None declared manual, none binary.
+  A sweep writes state and a change opens a triage issue.
 - **The crawl layer is not tracked.** `scripts/crawl/` and `scripts/build_sources_from_records.py`
   exist in the working tree but are deliberately not part of this commit. Schema mode needs
   `scripts/crawl/common.py` plus crawl4ai, so a fresh clone runs whole-page mode only — which loses
