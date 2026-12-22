@@ -4,7 +4,7 @@
     "url": "https://uaelegislation.gov.ae/ar/legislations/1623",
     "expect_contains": "UAE (federal) Cabinet Decision No. (111) of 2022",
     "note": "held version 2022-12-12; retrieved 2026-07-11",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "monitor_url": "https://rulebooks.vara.ae/sites/default/files/en_net_file_store/VARA_EN_339_VER1.pdf",
     "monitor_note": "uaelegislation.gov.ae returns 403 to automated GET; monitor_url is VARA's rulebook PDF of Cabinet Decision No. 111/2022.",
     "last_sha256": "sha256:da2c519b7ab67d82abae69358dea7a666a4392f0c6d93ff5c8b7f093324c2a1a"
@@ -14,7 +14,7 @@
     "url": "https://www.uaecma.gov.ae/ar/regulations/regulations-listing.aspx",
     "expect_contains": "UAE (federal, CMA) Chairman Decision No. (4/R.M)",
     "note": "held version 2026-03-08; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "monitor_url": "https://www.uaecma.gov.ae/assets/849bd7e0/the-chairman-of-the-authoritys-board-of-directors-resolution-no4of-2026-concerning-the.aspx",
     "monitor_note": "monitor_url is the CMA's own PDF of the Chairman's Resolution (the listing page at url returns nothing to a stdlib GET).",
     "last_sha256": "sha256:603bc443aa293b40a5c76c365598b55b41ce8fd2d521542554fce3362a7296d7"
@@ -24,7 +24,7 @@
     "url": "https://dlp.dubai.gov.ae/legislation ar reference/2022/قانون رقم (4) لسنة 2022 بشأن تنظيم الأصول الافتراضية.html",
     "expect_contains": "No. 4 of 2022",
     "note": "held version 2022-02-28; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "monitor_url": "https://rulebooks.vara.ae/sites/default/files/en_net_file_store/VARA_EN_338_VER1.pdf",
     "monitor_note": "dlp.dubai.gov.ae times out from here; monitor_url is VARA's rulebook PDF of Law No. (4) of 2022.",
     "last_sha256": "sha256:4372ac71a5ea3e3d37547ac31e7289907917b69d26bba2b9dd36dc00d4d7c832"
@@ -34,7 +34,7 @@
     "url": "https://rulebook.centralbank.ae/ar/rulebook/نظام-خدمات-رمز-الدفع",
     "expect_contains": "CBUAE Payment Token Services Regulation (C 2/202",
     "note": "held version 2024-08-31; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "last_sha256": "sha256:ff7a5f352dedf52528b490d4e8c1527e17ef0c55e84b2610bbe4ec8bef4745ff"
   },
   {
@@ -42,7 +42,7 @@
     "url": "https://www.legislation.gov.au/C2026A00038/asmade",
     "expect_contains": "C2026A00038",
     "note": "held version 2026-04-08; retrieved 2026-07-08",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "last_sha256": "sha256:ceb0edc28ce409dc71185dd012f6316598d455fc3f9e5300de5c91c79c00386c"
   },
   {
@@ -50,7 +50,7 @@
     "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/L14478.htm",
     "expect_contains": "Lei 14.478/2022 — Marco Legal dos Ativos Virtuai",
     "note": "held version 2022-12-21; retrieved 2026-07-09",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "last_sha256": "sha256:bee2f7c731e19413e8867328012f8129b2fadfd32bede079dd8b66d48ceae902"
   },
   {
@@ -58,7 +58,7 @@
     "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=519",
     "expect_contains": "Resolução BCB nº 519/2025 — PSAV authorisation/l",
     "note": "held version 2025-11-10; retrieved 2026-07-09",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "monitor_url": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=RESOLU%C3%87%C3%83O%20BCB&p2=519",
     "monitor_note": "monitor_url is the BCB normativos JSON API behind the JS viewer at url.",
     "last_sha256": "sha256:f44142dc24d25600bc211df4c134b4bb09d47622fa25bfda899e21d6b939e558"
@@ -68,7 +68,7 @@
     "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=520",
     "expect_contains": "Resolução BCB nº 520/2025 — PSAV operating/prude",
     "note": "held version 2025-11-10; retrieved 2026-07-09",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "monitor_url": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=RESOLU%C3%87%C3%83O%20BCB&p2=520",
     "monitor_note": "monitor_url is the BCB normativos JSON API behind the JS viewer at url.",
     "last_sha256": "sha256:956a1c674f8ad3e17fc2e77262cf97ec1b86a1ae9cb7a31a17ef76ac9e6c1d70"
@@ -78,7 +78,7 @@
     "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=521",
     "expect_contains": "Resolução BCB nº 521/2025 — virtual-asset FX int",
     "note": "held version 2025-11-10; retrieved 2026-07-09",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "monitor_url": "https://www.bcb.gov.br/api/conteudo/app/normativos/exibenormativo?p1=RESOLU%C3%87%C3%83O%20BCB&p2=521",
     "monitor_note": "monitor_url is the BCB normativos JSON API behind the JS viewer at url.",
     "last_sha256": "sha256:a31aeaa80c4be559e4ad48292db5cd0139bec20a34401d004be4bed3d618f762"
@@ -88,7 +88,7 @@
     "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/fr",
     "expect_contains": "Swiss Code of Obligations (SR 220) — ledger-base",
     "note": "held version 2026-01-01_fr; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "render": "spa",
     "monitor_note": "Fedlex is a JavaScript single-page app; a stdlib GET returns only the notice page. The official consolidated text is served only from date-versioned filestore HTML URLs discovered at runtime, so no stable latest-text GET exists."
   },
@@ -97,7 +97,7 @@
     "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de",
     "expect_contains": "Swiss Code of Obligations (SR 220) — ledger-base",
     "note": "held version 2026-01-01_de; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "render": "spa",
     "monitor_note": "Fedlex is a JavaScript single-page app; a stdlib GET returns only the notice page. The official consolidated text is served only from date-versioned filestore HTML URLs discovered at runtime, so no stable latest-text GET exists."
   },
@@ -106,7 +106,7 @@
     "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/it",
     "expect_contains": "Swiss Code of Obligations (SR 220) — ledger-base",
     "note": "held version 2026-01-01_it; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "render": "spa",
     "monitor_note": "Fedlex is a JavaScript single-page app; a stdlib GET returns only the notice page. The official consolidated text is served only from date-versioned filestore HTML URLs discovered at runtime, so no stable latest-text GET exists."
   },
@@ -115,7 +115,7 @@
     "url": "https://www.fedlex.admin.ch/eli/oc/2021/33/fr",
     "expect_contains": "2021/33",
     "note": "held version 2020-09-25_fr; retrieved 2026-07-09",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "render": "spa",
     "monitor_note": "Fedlex is a JavaScript single-page app; a stdlib GET returns only the notice page. The official consolidated text is served only from date-versioned filestore HTML URLs discovered at runtime, so no stable latest-text GET exists."
   },
@@ -124,7 +124,7 @@
     "url": "https://www.fedlex.admin.ch/eli/oc/2021/33/de",
     "expect_contains": "2021/33",
     "note": "held version 2020-09-25_de; retrieved 2026-07-09",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "render": "spa",
     "monitor_note": "Fedlex is a JavaScript single-page app; a stdlib GET returns only the notice page. The official consolidated text is served only from date-versioned filestore HTML URLs discovered at runtime, so no stable latest-text GET exists."
   },
@@ -133,7 +133,7 @@
     "url": "https://www.fedlex.admin.ch/eli/oc/2021/33/it",
     "expect_contains": "2021/33",
     "note": "held version 2020-09-25_it; retrieved 2026-07-09",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "render": "spa",
     "monitor_note": "Fedlex is a JavaScript single-page app; a stdlib GET returns only the notice page. The official consolidated text is served only from date-versioned filestore HTML URLs discovered at runtime, so no stable latest-text GET exists."
   },
@@ -142,7 +142,7 @@
     "url": "https://www.fedlex.admin.ch/eli/cc/2015/853/fr",
     "expect_contains": "Swiss FinfraG (SR 958.1) — DLT trading facility,",
     "note": "held version 2024-01-01_fr; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "render": "spa",
     "monitor_note": "Fedlex is a JavaScript single-page app; a stdlib GET returns only the notice page. The official consolidated text is served only from date-versioned filestore HTML URLs discovered at runtime, so no stable latest-text GET exists."
   },
@@ -151,7 +151,7 @@
     "url": "https://www.fedlex.admin.ch/eli/cc/2015/853/de",
     "expect_contains": "Swiss FinfraG (SR 958.1) — DLT trading facility,",
     "note": "held version 2024-01-01_de; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "render": "spa",
     "monitor_note": "Fedlex is a JavaScript single-page app; a stdlib GET returns only the notice page. The official consolidated text is served only from date-versioned filestore HTML URLs discovered at runtime, so no stable latest-text GET exists."
   },
@@ -160,7 +160,7 @@
     "url": "https://www.fedlex.admin.ch/eli/cc/2015/853/it",
     "expect_contains": "Swiss FinfraG (SR 958.1) — DLT trading facility,",
     "note": "held version 2024-01-01_it; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "render": "spa",
     "monitor_note": "Fedlex is a JavaScript single-page app; a stdlib GET returns only the notice page. The official consolidated text is served only from date-versioned filestore HTML URLs discovered at runtime, so no stable latest-text GET exists."
   },
@@ -169,7 +169,7 @@
     "url": "https://www.pbc.gov.cn/tiaofasi/144941/3581332/2026020619591971323/index.html",
     "expect_contains": "银发〔2026〕42号 / 2026 Virtual Currency & RWA Risks ",
     "note": "held version 2026-02-06; retrieved 2026-07-09",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "last_sha256": "sha256:d114dfbe99422259e7bfb88e3eb6d929caa45e9b17ef50d417221e4457937786"
   },
   {
@@ -177,7 +177,7 @@
     "url": "https://www.pbc.gov.cn/tiaofasi/144941/3581332/4348658/index.html",
     "expect_contains": "银发〔2021〕237号 / 2021 Virtual Currency Trading Ris",
     "note": "held version 2021-09-15; retrieved 2026-07-09",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "last_sha256": "sha256:2d226fa6a6863aeb6c2a8a25cdfb4a8d9a2f88ecae86e277d2ea58ad2d82a9a9"
   },
   {
@@ -185,7 +185,7 @@
     "url": "https://www.difc.com/business/laws-and-regulations/legal-database/difc-laws/digital-assets-law-difc-law-no-2-of-2024",
     "expect_contains": "No. 2 of 2024",
     "note": "held version 2024-03-08; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "monitor_url": "https://assets.difc.com/v1/media/edge/images/dubaiintern0078-difcexperie96c5-production-3253/media/project/difcexperiences/difc/difcwebsite/documents/laws--regulations/digital_assets_law_2_of_2024.pdf",
     "monitor_note": "The DIFC page returns HTTP 429 to automated GET; monitor_url is DIFC's own PDF of the Law.",
     "last_sha256": "sha256:d0495dda58d657e1b33e47bd78ac8135cd8cb8b07705c0d20e08f55a896001f8"
@@ -195,7 +195,7 @@
     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1114R(03)",
     "expect_contains": "2023/1114",
     "note": "held version 2024-05-02; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "monitor_url": "https://publications.europa.eu/resource/cellar/36b96242-081c-11ef-a251-01aa75ed71a1.0006.03/DOC_1",
     "monitor_note": "EUR-Lex WAF returns a challenge/empty page to automated GET; monitor_url is the Publications Office CELLAR English XHTML manifestation resolved from CELEX 32023R1114R(03) on 2026-12-22.",
     "last_sha256": "sha256:6dab27310771807a88e1f50870495a463b12f10ecf5a40b561a1788f1d0f0821"
@@ -205,7 +205,7 @@
     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX:32023R1114",
     "expect_contains": "2023/1114",
     "note": "held version 2023-06-09; retrieved 2026-07-08",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "monitor_url": "https://publications.europa.eu/resource/cellar/01d55833-0660-11ee-b12e-01aa75ed71a1.0006.03/DOC_1",
     "monitor_note": "EUR-Lex WAF returns a challenge/empty page to automated GET; monitor_url is the Publications Office CELLAR English XHTML manifestation resolved from CELEX 32023R1114 on 2026-12-22.",
     "last_sha256": "sha256:d1c9afadd323ea534c4220fa571474531ef371c963b267d9597c2a9b86820fbc"
@@ -215,7 +215,7 @@
     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2984",
     "expect_contains": "2024/2984",
     "note": "held version 2024-11-29; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "monitor_url": "https://publications.europa.eu/resource/cellar/6e4786f3-b117-11ef-acb1-01aa75ed71a1.0006.03/DOC_1",
     "monitor_note": "EUR-Lex WAF returns a challenge/empty page to automated GET; monitor_url is the Publications Office CELLAR English XHTML manifestation resolved from CELEX 32024R2984 on 2026-12-22.",
     "last_sha256": "sha256:dbbf95c40e4e833ef7fe6dbe3c716b499416b49c6181557671261eb3eab6397c"
@@ -225,7 +225,7 @@
     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0294",
     "expect_contains": "2025/294",
     "note": "held version 2024-10-01; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "monitor_url": "https://publications.europa.eu/resource/cellar/4eb84d8d-e9ad-11ef-b5e9-01aa75ed71a1.0006.03/DOC_1",
     "monitor_note": "EUR-Lex WAF returns a challenge/empty page to automated GET; monitor_url is the Publications Office CELLAR English XHTML manifestation resolved from CELEX 32025R0294 on 2026-12-22.",
     "last_sha256": "sha256:d8455a06de5f625a79f9b4ad200083300c6a60ae0c65a2fbc0ed4de57248e999"
@@ -235,7 +235,7 @@
     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R1142",
     "expect_contains": "2025/1142",
     "note": "held version 2025-02-27; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "monitor_url": "https://publications.europa.eu/resource/cellar/db03eff7-4594-11f0-b9f2-01aa75ed71a1.0006.03/DOC_1",
     "monitor_note": "EUR-Lex WAF returns a challenge/empty page to automated GET; monitor_url is the Publications Office CELLAR English XHTML manifestation resolved from CELEX 32025R1142 on 2026-12-22.",
     "last_sha256": "sha256:2fcc294945404013a2606c61f1b071a7196d01ae9b358f1c8d6e31eaa8b7d56c"
@@ -245,7 +245,7 @@
     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R1264",
     "expect_contains": "2025/1264",
     "note": "held version 2025-06-27; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "monitor_url": "https://publications.europa.eu/resource/cellar/5a0e488a-9ff3-11f0-97c8-01aa75ed71a1.0006.03/DOC_1",
     "monitor_note": "EUR-Lex WAF returns a challenge/empty page to automated GET; monitor_url is the Publications Office CELLAR English XHTML manifestation resolved from CELEX 32025R1264 on 2026-12-22.",
     "last_sha256": "sha256:8f267943f7b62bbd8bbf235d510892e902a53be58fb79cc2e2f9d82a2b514da0"
@@ -255,7 +255,7 @@
     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0885",
     "expect_contains": "2025/885",
     "note": "held version 2025-04-29; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "monitor_url": "https://publications.europa.eu/resource/cellar/b7196296-7d5d-11f0-9af8-01aa75ed71a1.0006.03/DOC_1",
     "monitor_note": "EUR-Lex WAF returns a challenge/empty page to automated GET; monitor_url is the Publications Office CELLAR English XHTML manifestation resolved from CELEX 32025R0885 on 2026-12-22.",
     "last_sha256": "sha256:3093720d7180ec9ea6601d3052f881132ece1dbaedd07a704d4da098f7d82e91"
@@ -265,7 +265,7 @@
     "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0415",
     "expect_contains": "2025/415",
     "note": "held version 2024-12-13; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "monitor_url": "https://publications.europa.eu/resource/cellar/f59967f3-0851-11f0-b1a3-01aa75ed71a1.0006.03/DOC_1",
     "monitor_note": "EUR-Lex WAF returns a challenge/empty page to automated GET; monitor_url is the Publications Office CELLAR English XHTML manifestation resolved from CELEX 32025R0415 on 2026-12-22.",
     "last_sha256": "sha256:d263ca3d42a709f7c944a82038bb3c949f899a937797384cd5aec1269758229f"
@@ -275,7 +275,7 @@
     "url": "https://www.elegislation.gov.hk/hk/cap615!en",
     "expect_contains": "Hong Kong AMLO (Cap. 615) Part 5B — VA services ",
     "note": "held version 2023-06-01_en; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "render": "spa",
     "monitor_note": "Hong Kong e-Legislation is a JavaScript-gated portal; a stdlib GET returns only a loading shell."
   },
@@ -284,7 +284,7 @@
     "url": "https://www.elegislation.gov.hk/hk/cap615!zh-Hant",
     "expect_contains": "Hong Kong AMLO (Cap. 615) Part 5B — VA services ",
     "note": "held version 2023-06-01_zh-Hant; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "render": "spa",
     "monitor_note": "Hong Kong e-Legislation is a JavaScript-gated portal; a stdlib GET returns only a loading shell."
   },
@@ -293,7 +293,7 @@
     "url": "https://www.elegislation.gov.hk/hk/cap656!en",
     "expect_contains": "Stablecoins Ordinance (Cap. 656) — English",
     "note": "held version 2025-08-01_en; retrieved 2026-07-08",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "render": "spa",
     "monitor_note": "Hong Kong e-Legislation is a JavaScript-gated portal; a stdlib GET returns only a loading shell."
   },
@@ -302,7 +302,7 @@
     "url": "https://www.elegislation.gov.hk/hk/cap656!zh-Hant",
     "expect_contains": "Stablecoins Ordinance (Cap. 656) — Traditional C",
     "note": "held version 2025-08-01_zh-Hant; retrieved 2026-07-08",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "render": "spa",
     "monitor_note": "Hong Kong e-Legislation is a JavaScript-gated portal; a stdlib GET returns only a loading shell."
   },
@@ -311,7 +311,7 @@
     "url": "https://ojk.go.id/id/regulasi/Pages/POJK-27-2024-AKD-AK.aspx",
     "expect_contains": "Indonesia OJK Regulation 27/2024 (Digital Financ",
     "note": "held version 2024-12-12; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "last_sha256": "sha256:2043ddc5a8cf922c67eed16f254810298686bb7d06a5887b08c5aedf58a79b28"
   },
   {
@@ -319,7 +319,7 @@
     "url": "https://laws.e-gov.go.jp/law/421AC0000000059",
     "expect_contains": "No. 59 of 2009",
     "note": "held version 2026-07-09; retrieved 2026-07-09",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "monitor_url": "https://laws.e-gov.go.jp/api/1/lawdata/421AC0000000059",
     "monitor_note": "monitor_url is the official e-Gov lawdata XML API for this law id; url is the SPA page.",
     "last_sha256": "sha256:70454e3b55f6dc14a7561a774f44e64c48b43242e806a550dec617056c2ed58d"
@@ -329,7 +329,7 @@
     "url": "https://laws.e-gov.go.jp/law/429M60000002007",
     "expect_contains": "No. 7 of 2017",
     "note": "held version 2026-06-01; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "monitor_url": "https://laws.e-gov.go.jp/api/1/lawdata/429M60000002007",
     "monitor_note": "monitor_url is the official e-Gov lawdata XML API for this law id; url is the SPA page.",
     "last_sha256": "sha256:b7fa8aa614b9e0218685c5097333cc0a10bb71abeb51d09d5b41c8e7f2f3a916"
@@ -339,7 +339,7 @@
     "url": "https://laws.e-gov.go.jp/law/505M60000002048",
     "expect_contains": "No. 48 of 2023",
     "note": "held version 2026-06-01; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "monitor_url": "https://laws.e-gov.go.jp/api/1/lawdata/505M60000002048",
     "monitor_note": "monitor_url is the official e-Gov lawdata XML API for this law id; url is the SPA page.",
     "last_sha256": "sha256:149e19092b26d8a2eab554d9f21d601b4f84b38d0af1be2279d9f8840fcb081f"
@@ -349,7 +349,7 @@
     "url": "https://www.law.go.kr/법령/가상자산이용자보호법",
     "expect_contains": "가상자산이용자보호법 / Virtual Asset User Protection Act (",
     "note": "held version 2024-07-19; retrieved 2026-07-09",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "last_sha256": "sha256:d7cbcba23fd5797539e31fe7212dbc53ed6d6a92c5f09eeb18f6a237a4a0be1e"
   },
   {
@@ -357,7 +357,7 @@
     "url": "https://www.law.go.kr/법령/가상자산이용자보호등에관한법률시행령",
     "expect_contains": "Korea VAUPA Enforcement Decree (Presidential Dec",
     "note": "held version 2025-04-23; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "last_sha256": "sha256:a6e79b97dd450364bcb0679bd76a7428a19d5a7b557e9de01415e8c82c8acadd"
   },
   {
@@ -365,7 +365,7 @@
     "url": "https://www.law.go.kr/LSW/admRulLsInfoP.do?admRulSeq=2100000244180",
     "expect_contains": "Korea FSC Regulation on Supervision of Virtual A",
     "note": "held version 2024-07-19; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "last_sha256": "sha256:47e0c4a3ff9f05c2812a07eae3e6f3cae7e4fdd27913b6c4c7bf76abdd37bc9c"
   },
   {
@@ -373,7 +373,7 @@
     "url": "https://www.gesetze.li/konso/2019301000",
     "expect_contains": "Liechtenstein Token and TT Service Provider Act ",
     "note": "held version 2025-02-01; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "last_sha256": "sha256:23c1fb5399bdc27e017b24ec7f52075a8cb36d3f36adbc7dc2970458cdd46836"
   },
   {
@@ -381,7 +381,7 @@
     "url": "https://legislation.mt/eli/cap/590/20250516/eng",
     "expect_contains": "Malta Virtual Financial Assets Act (Cap. 590) — ",
     "note": "held version 2025-05-16_en; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "last_sha256": "sha256:c4038216a0dd7b6d56ce4d47d17665b95b3a008ac500e79f5084383f7ebf231e"
   },
   {
@@ -389,7 +389,7 @@
     "url": "https://legislation.mt/eli/cap/590/20250516/mlt",
     "expect_contains": "Malta Virtual Financial Assets Act (Cap. 590) — ",
     "note": "held version 2025-05-16_mt; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "last_sha256": "sha256:8e3e187bdb76c5d394ae822ed2606739f4310683b82ba45bc49a80bb6046e6a3"
   },
   {
@@ -397,7 +397,7 @@
     "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LRITF.pdf",
     "expect_contains": "Mexico Ley Fintech (consolidated, última reforma",
     "note": "held version 2025-11-14; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "last_sha256": "sha256:d6f645e6a7d3c2eeb46905d4d24ecd8e078907057dc034cda715abf019ce8491"
   },
   {
@@ -405,7 +405,7 @@
     "url": "https://www.bsp.gov.ph/Regulations/Issuances/2021/1108.pdf",
     "expect_contains": "BSP Circular No. 1108 (2021) — VASP Guidelines",
     "note": "held version 2021-01-21; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "last_sha256": "sha256:86b618f6eb8ae73a8810fd1ebafe223efd7ee1b69c4ad11de0c959f2863841ee"
   },
   {
@@ -413,7 +413,7 @@
     "url": "https://sso.agc.gov.sg/Act/FSMA2022",
     "expect_contains": "Singapore FSMA 2022, Part 9 (Digital Token Servi",
     "note": "held version 2025-06-30; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "monitor": "manual",
     "monitor_note": "sso.agc.gov.sg returns a short (< CONTENT_FLOOR) page to the GitHub Actions runner: suspect in both 2026-12-22 sweeps, and also via the ?ViewType=Pdf endpoint in a runner probe, while fetching a full page from the VPS. Treated as a network-level block; manual check until a CI-readable endpoint exists."
   },
@@ -422,7 +422,7 @@
     "url": "https://sso.agc.gov.sg/Act/PSA2019",
     "expect_contains": "Payment Services Act 2019 (Singapore)",
     "note": "held version 2026-07-09; retrieved 2026-07-09",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "monitor": "manual",
     "monitor_note": "sso.agc.gov.sg returns a short (< CONTENT_FLOOR) page to the GitHub Actions runner: suspect in both 2026-12-22 sweeps, and also via the ?ViewType=Pdf endpoint in a runner probe, while fetching a full page from the VPS. Treated as a network-level block; manual check until a CI-readable endpoint exists."
   },
@@ -431,7 +431,7 @@
     "url": "https://ratchakitcha.soc.go.th/documents/2140138.pdf",
     "expect_contains": "Thailand Emergency Decree on Digital Asset Busin",
     "note": "held version 2018-05-13; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "monitor_note": "Royal Gazette PDF (the old DATA/PDF path returned 403).",
     "last_sha256": "sha256:62c88d2f21efb0c0cc1ec0ead6e13c5d616d60c4b11489396243298694236239"
   },
@@ -440,7 +440,7 @@
     "url": "https://www.resmigazete.gov.tr/eskiler/2024/07/20240702-1.htm",
     "expect_contains": "Türkiye Law No. 7518 (2024) — crypto amendments ",
     "note": "held version 2024-07-02; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "last_sha256": "sha256:fa2dd7bb8ccdaa1550a873bb655427b400bb8ed384fb2a5bbc98d07e4eecb987"
   },
   {
@@ -448,7 +448,7 @@
     "url": "https://www.legislation.gov.uk/uksi/2026/102/made",
     "expect_contains": "2026/102",
     "note": "held version 2026-02-04; retrieved 2026-07-09",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "last_sha256": "sha256:7dba276131057aeb102cf16ba12f9be4848f436048c9b7ff37e54c349621086e"
   },
   {
@@ -456,7 +456,7 @@
     "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-24b.pdf",
     "expect_contains": "Form PS-01 Instructions",
     "note": "held version 2026-06-11; retrieved 2026-07-08",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "last_sha256": "sha256:470f4d25238798d316ab39a204c241a459290cdbc76e1c2df23b1e9a0cea8764"
   },
   {
@@ -464,7 +464,7 @@
     "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-24d.pdf",
     "expect_contains": "Form PS-02 Instructions",
     "note": "held version 2026-06-11; retrieved 2026-07-08",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "last_sha256": "sha256:233580b54ff41e8cd4efe08782ffa0b091c1799460f6aab64b92fbb3e4002087"
   },
   {
@@ -472,7 +472,7 @@
     "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-24a.pdf",
     "expect_contains": "GENIUS Reporting Forms — Notice & Request for Co",
     "note": "held version 2026-06-11; retrieved 2026-07-08",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "last_sha256": "sha256:dbf924cc7a98e782a0ac09e46ac9beecb5fd8a662f239bc3fdc652a46ab5be34"
   },
   {
@@ -480,7 +480,7 @@
     "url": "https://www.govinfo.gov/content/pkg/FR-2026-03-02/pdf/2026-04089.pdf",
     "expect_contains": "OCC Payment Stablecoins Proposed Rule (NPRM)",
     "note": "held version 2026-03-02; retrieved 2026-07-08",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "last_sha256": "sha256:da7e4c77383bbaaf69fe3ba6356a8b81db77133f5011be46d829613056eb82f0"
   },
   {
@@ -488,7 +488,7 @@
     "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ27/pdf/PLAW-119publ27.pdf",
     "expect_contains": "",
     "note": "held version 2025-07-18; retrieved 2026-07-08",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "last_sha256": "sha256:6eaa3cf8ff45f1b2aff792adc73d69605a657a64eb54f72d5a47c182692de38f"
   },
   {
@@ -496,7 +496,7 @@
     "url": "https://congbao.chinhphu.vn",
     "expect_contains": "Vietnam Law on Digital Technology Industry (71/2",
     "note": "held version 2025-06-14; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "last_sha256": "sha256:0c9ffd08adad3fb59d5034be5b61c069dc0bbf2f16c00ff4544b51ad7c598468"
   },
   {
@@ -504,7 +504,7 @@
     "url": "https://www.gov.za/sites/default/files/gcis_document/202210/47334gen1350.pdf",
     "expect_contains": "South Africa — crypto asset declared a financial",
     "note": "held version 2022-10-19; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z",
+    "last_checked": "2026-12-22T12:14:21Z",
     "last_sha256": "sha256:da2af571b6950fa5e3ff1e0fc15677021a3e790b72acfb1b0128efc8268fd904"
   }
 ]
