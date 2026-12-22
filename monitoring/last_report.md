@@ -1,57 +1,14 @@
-# Source monitor report — 2026-12-22T10:01:23Z
+# Source monitor report — 2026-12-22T12:07:38Z
 
 _monitor v3.11 · schema mode off (whole-page fallback)_
 
-0 changed · 21 suspect · 0 schema-suspect · 0 manual-review · 4 error · 57 total
+0 changed · 2 suspect · 0 schema-suspect · 13 manual-review · 0 error · 57 total
 
-## ⛔ DUPLICATE HASHES
-
-Two sources cannot legitimately share a hash — both are probably fetching the same error or access-denied page.
-
-- `sha256:61565482e65af099212b3dccc3cff0cc7feda6625ca98b65446450297f0beb18`
-    - ch/act/co-ledger-securities - Swiss Code of Obligations (SR 220) — ledger-based securities, Art. 973d–973i (French)
-    - ch/act/co-ledger-securities - Swiss Code of Obligations (SR 220) — ledger-based securities, Art. 973d–973i (German)
-    - ch/act/co-ledger-securities - Swiss Code of Obligations (SR 220) — ledger-based securities, Art. 973d–973i (Italian)
-    - ch/act/dlt-2020 - Swiss DLT Act (blanket act, AS/RO/RU 2021 33) — French authentic text
-    - ch/act/dlt-2020 - Swiss DLT Act (blanket act, AS/RO/RU 2021 33) — German authentic text
-    - ch/act/dlt-2020 - Swiss DLT Act (blanket act, AS/RO/RU 2021 33) — Italian authentic text
-    - ch/act/finfrag-dlt-facility - Swiss FinfraG (SR 958.1) — DLT trading facility, Art. 73a–73f (French)
-    - ch/act/finfrag-dlt-facility - Swiss FinfraG (SR 958.1) — DLT trading facility, Art. 73a–73f (German)
-    - ch/act/finfrag-dlt-facility - Swiss FinfraG (SR 958.1) — DLT trading facility, Art. 73a–73f (Italian)
-
-## 🟥 SUSPECT — content too short (shell/error?) (21)
-- **ae/decision/cma-virtual-assets-2026 - UAE (federal, CMA) Chairman Decision No. (4/R.M) of 2026 — Regulating Virtual Assets (Arabic)**
-- **br/resolucao/bcb-519-2025 - Resolução BCB nº 519/2025 — PSAV authorisation/licensing (Brazil)**
-- **br/resolucao/bcb-520-2025 - Resolução BCB nº 520/2025 — PSAV operating/prudential rules (Brazil)**
-- **br/resolucao/bcb-521-2025 - Resolução BCB nº 521/2025 — virtual-asset FX integration (Brazil)**
-- **eu/corrigendum/mica-r03-2024 - MiCA Corrigendum R(03) (OJ L, 2024/90275)**
-- **eu/regulation/mica-2023 - MiCA**
-- **eu/regulation/mica-its-whitepaper-2024 - MiCA ITS — crypto-asset white-paper forms/templates (Reg (EU) 2024/2984)**
-- **eu/regulation/mica-rts-complaints-2025 - MiCA RTS — complaints-handling for CASPs (Reg (EU) 2025/294)**
-- **eu/regulation/mica-rts-conflicts-2025 - MiCA RTS — conflicts of interest for CASPs (Reg (EU) 2025/1142)**
-- **eu/regulation/mica-rts-liquidity-2025 - MiCA RTS — liquidity-management policy for ART/EMT issuers (Reg (EU) 2025/1264)**
-- **eu/regulation/mica-rts-market-abuse-2025 - MiCA RTS — market-abuse prevention/detection (Reg (EU) 2025/885)**
-- **eu/regulation/mica-rts-ownfunds-2025 - MiCA RTS — own funds / stress testing for ART/EMT issuers (Reg (EU) 2025/415)**
-- **hk/ordinance/amlo-va-services-2022 - Hong Kong AMLO (Cap. 615) Part 5B — VA services / VATP licensing (English)**
-- **hk/ordinance/amlo-va-services-2022 - Hong Kong AMLO (Cap. 615) Part 5B — VA services / VATP licensing (Traditional Chinese)**
-- **hk/ordinance/stablecoins-2025 - Stablecoins Ordinance (Cap. 656) — English**
-- **hk/ordinance/stablecoins-2025 - Stablecoins Ordinance (Cap. 656) — Traditional Chinese**
-- **jp/act/payment-services-2009 - 資金決済法 / Payment Services Act (Japan)**
-- **jp/order/crypto-asset-exchange-2017 - Japan Cabinet Office Order on Crypto-Asset Exchange Service Providers (No. 7 of 2017)**
-- **jp/order/epi-exchange-2023 - Japan Cabinet Office Order on Electronic Payment Instruments Exchange Service Providers (No. 48 of 2023)**
+## 🟥 SUSPECT — content too short (shell/error?) (2)
 - **sg/act/fsma-2022-dtsp - Singapore FSMA 2022, Part 9 (Digital Token Service Providers)**
 - **sg/act/payment-services-2019 - Payment Services Act 2019 (Singapore)**
 
-## ⚠️ fetch error (4)
-- **ae/decision/cabinet-va-2022 - UAE (federal) Cabinet Decision No. (111) of 2022 — Regulating Virtual Assets & their Service Providers (Arabic)**
-- **ae/law/virtual-assets-dubai-2022 - Dubai Law No. 4 of 2022 — Regulating Virtual Assets (establishes VARA)**
-- **difc/law/digital-assets-2024 - DIFC Digital Assets Law No. 2 of 2024**
-- **th/decree/digital-asset-businesses-2561 - Thailand Emergency Decree on Digital Asset Businesses B.E. 2561 (2018)**
-
-## 🟦 baseline set (32)
-- **ae/regulation/cbuae-payment-token-services-2024 - CBUAE Payment Token Services Regulation (C 2/2024)**
-- **au/act/digital-assets-framework-2026 - Digital Assets Framework Act 2026**
-- **br/lei/virtual-assets-framework-2022 - Lei 14.478/2022 — Marco Legal dos Ativos Virtuais (Brazil)**
+## 🟠 MANUAL — JS-rendered source, auto-monitor cannot see the law (13)
 - **ch/act/co-ledger-securities - Swiss Code of Obligations (SR 220) — ledger-based securities, Art. 973d–973i (French)**
 - **ch/act/co-ledger-securities - Swiss Code of Obligations (SR 220) — ledger-based securities, Art. 973d–973i (German)**
 - **ch/act/co-ledger-securities - Swiss Code of Obligations (SR 220) — ledger-based securities, Art. 973d–973i (Italian)**
@@ -61,6 +18,36 @@ Two sources cannot legitimately share a hash — both are probably fetching the 
 - **ch/act/finfrag-dlt-facility - Swiss FinfraG (SR 958.1) — DLT trading facility, Art. 73a–73f (French)**
 - **ch/act/finfrag-dlt-facility - Swiss FinfraG (SR 958.1) — DLT trading facility, Art. 73a–73f (German)**
 - **ch/act/finfrag-dlt-facility - Swiss FinfraG (SR 958.1) — DLT trading facility, Art. 73a–73f (Italian)**
+- **hk/ordinance/amlo-va-services-2022 - Hong Kong AMLO (Cap. 615) Part 5B — VA services / VATP licensing (English)**
+- **hk/ordinance/amlo-va-services-2022 - Hong Kong AMLO (Cap. 615) Part 5B — VA services / VATP licensing (Traditional Chinese)**
+- **hk/ordinance/stablecoins-2025 - Stablecoins Ordinance (Cap. 656) — English**
+- **hk/ordinance/stablecoins-2025 - Stablecoins Ordinance (Cap. 656) — Traditional Chinese**
+
+## 🟦 baseline set (19)
+- **ae/decision/cabinet-va-2022 - UAE (federal) Cabinet Decision No. (111) of 2022 — Regulating Virtual Assets & their Service Providers (Arabic)**
+- **ae/decision/cma-virtual-assets-2026 - UAE (federal, CMA) Chairman Decision No. (4/R.M) of 2026 — Regulating Virtual Assets (Arabic)**
+- **ae/law/virtual-assets-dubai-2022 - Dubai Law No. 4 of 2022 — Regulating Virtual Assets (establishes VARA)**
+- **br/resolucao/bcb-519-2025 - Resolução BCB nº 519/2025 — PSAV authorisation/licensing (Brazil)**
+- **br/resolucao/bcb-520-2025 - Resolução BCB nº 520/2025 — PSAV operating/prudential rules (Brazil)**
+- **br/resolucao/bcb-521-2025 - Resolução BCB nº 521/2025 — virtual-asset FX integration (Brazil)**
+- **difc/law/digital-assets-2024 - DIFC Digital Assets Law No. 2 of 2024**
+- **eu/corrigendum/mica-r03-2024 - MiCA Corrigendum R(03) (OJ L, 2024/90275)**
+- **eu/regulation/mica-2023 - MiCA**
+- **eu/regulation/mica-its-whitepaper-2024 - MiCA ITS — crypto-asset white-paper forms/templates (Reg (EU) 2024/2984)**
+- **eu/regulation/mica-rts-complaints-2025 - MiCA RTS — complaints-handling for CASPs (Reg (EU) 2025/294)**
+- **eu/regulation/mica-rts-conflicts-2025 - MiCA RTS — conflicts of interest for CASPs (Reg (EU) 2025/1142)**
+- **eu/regulation/mica-rts-liquidity-2025 - MiCA RTS — liquidity-management policy for ART/EMT issuers (Reg (EU) 2025/1264)**
+- **eu/regulation/mica-rts-market-abuse-2025 - MiCA RTS — market-abuse prevention/detection (Reg (EU) 2025/885)**
+- **eu/regulation/mica-rts-ownfunds-2025 - MiCA RTS — own funds / stress testing for ART/EMT issuers (Reg (EU) 2025/415)**
+- **jp/act/payment-services-2009 - 資金決済法 / Payment Services Act (Japan)**
+- **jp/order/crypto-asset-exchange-2017 - Japan Cabinet Office Order on Crypto-Asset Exchange Service Providers (No. 7 of 2017)**
+- **jp/order/epi-exchange-2023 - Japan Cabinet Office Order on Electronic Payment Instruments Exchange Service Providers (No. 48 of 2023)**
+- **th/decree/digital-asset-businesses-2561 - Thailand Emergency Decree on Digital Asset Businesses B.E. 2561 (2018)**
+
+## ✅ unchanged (23)
+- **ae/regulation/cbuae-payment-token-services-2024 - CBUAE Payment Token Services Regulation (C 2/2024)**
+- **au/act/digital-assets-framework-2026 - Digital Assets Framework Act 2026**
+- **br/lei/virtual-assets-framework-2022 - Lei 14.478/2022 — Marco Legal dos Ativos Virtuais (Brazil)**
 - **cn/notice/virtual-currency-risks-2026 - 银发〔2026〕42号 / 2026 Virtual Currency & RWA Risks Notice (China)**
 - **cn/notice/virtual-currency-trading-2021 - 银发〔2021〕237号 / 2021 Virtual Currency Trading Risks Notice (China)**
 - **id/regulation/ojk-27-2024 - Indonesia OJK Regulation 27/2024 (Digital Financial Asset & Crypto Trading)**
