@@ -413,14 +413,18 @@
     "url": "https://sso.agc.gov.sg/Act/FSMA2022",
     "expect_contains": "Singapore FSMA 2022, Part 9 (Digital Token Servi",
     "note": "held version 2025-06-30; retrieved 2026-07-10",
-    "last_checked": "2026-12-22T12:07:38Z"
+    "last_checked": "2026-12-22T12:07:38Z",
+    "monitor": "manual",
+    "monitor_note": "sso.agc.gov.sg returns a short (< CONTENT_FLOOR) page to the GitHub Actions runner: suspect in both 2026-12-22 sweeps, and also via the ?ViewType=Pdf endpoint in a runner probe, while fetching a full page from the VPS. Treated as a network-level block; manual check until a CI-readable endpoint exists."
   },
   {
     "name": "sg/act/payment-services-2019 - Payment Services Act 2019 (Singapore)",
     "url": "https://sso.agc.gov.sg/Act/PSA2019",
     "expect_contains": "Payment Services Act 2019 (Singapore)",
     "note": "held version 2026-07-09; retrieved 2026-07-09",
-    "last_checked": "2026-12-22T12:07:38Z"
+    "last_checked": "2026-12-22T12:07:38Z",
+    "monitor": "manual",
+    "monitor_note": "sso.agc.gov.sg returns a short (< CONTENT_FLOOR) page to the GitHub Actions runner: suspect in both 2026-12-22 sweeps, and also via the ?ViewType=Pdf endpoint in a runner probe, while fetching a full page from the VPS. Treated as a network-level block; manual check until a CI-readable endpoint exists."
   },
   {
     "name": "th/decree/digital-asset-businesses-2561 - Thailand Emergency Decree on Digital Asset Businesses B.E. 2561 (2018)",
