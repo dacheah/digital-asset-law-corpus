@@ -4,14 +4,14 @@
   "generated": "2026-12-23",
   "records": 67,
   "jurisdictions": 21,
-  "root_hash": "sha256:2481899566488f27b1d0070652ece6162c751a28e0a66a97ea61f4501f709951",
+  "root_hash": "sha256:e2b0b2e7b2fd01740dd1627222bbd6fac2df4e31315c6672c6f741a020643cf8",
   "files": {
     ".gitattributes": "sha256:30a1244c4e42e2fcf0f098e4432434aa61fd31f769a317d5fef89e3de67689ea",
-    "CHANGELOG.md": "sha256:e84a195642dd6d4c4493acff04bd782fbb65531affd914120e213de0293f3e5d",
+    "CHANGELOG.md": "sha256:21a0a50ee9e5e9f60551f660147f45cf9d56b681120116bd434ebc8b3b479475",
     "CITATION.cff": "sha256:833467f83d34e9d19e76fa31c9cbcf5aa75830387129659b714ac830c62d4186",
     "LICENSE": "sha256:4bc3e06405a199798296b09cdb367226e8a989a4b65963ed5a82ea01408741aa",
     "NOTICE": "sha256:cc850fc3241e33200c6bd588991c92a82d5e2183a6b2b277dbcf7621d2cc9a38",
-    "README.md": "sha256:e2e7a30eba517c9386e43bbc83d172a19be3f11872fc0b336f069bd0dd42030e",
+    "README.md": "sha256:a5d2eb67d7d1b20822e92d2d7f3bd266495bcc0ca9f51e5a7385dec5c9c7378a",
     "authoritative/ae/decision/cabinet-va-2022/2022-12-12/metadata.yaml": "sha256:20e5972722c88017b7221c1703340a17351db1a86b3a967cb63a6dcef82dadcb",
     "authoritative/ae/decision/cabinet-va-2022/2022-12-12/original.pdf": "sha256:eff9a21e83fe3102f1731b5950597777d6b078af080cf10ffbbd594c137d41cb",
     "authoritative/ae/decision/cabinet-va-2022/2022-12-12/text.txt": "sha256:0f8477f324f418e2108c5e847237f4016d66b3c6fda41acfbfd6c60f00465d19",
@@ -421,6 +421,7 @@
     "authoritative/hk/ordinance/stablecoins-2025/2026-09-10_zh-Hant/original.pdf": "sha256:0c8ade9aa5723789d408377e6938cc33fbae837f2deb9fbc6b8635f8a6d9872a",
     "derived/hk/ordinance/stablecoins-2025/2026-09-10_zh-Hant/structure.json": "sha256:d886b6d12d47e4438cb2aa012256f8551545ea244a5ee373f0e16caa7255aafc",
     "derived/hk/ordinance/stablecoins-2025/2026-09-10_zh-Hant/concepts.json": "sha256:3217bb1f4ee14f5ef2655a9bc9954b7ec71c3af6a03640c5b9bb374f63e77c6f",
-    "derived/hk/ordinance/stablecoins-2025/2026-09-10_zh-Hant/derived-metadata.yaml": "sha256:374c891526f6532e39a91b854f55feb235d1c227f9ed8e5fa3d089ca116d1abe"
+    "derived/hk/ordinance/stablecoins-2025/2026-09-10_zh-Hant/derived-metadata.yaml": "sha256:374c891526f6532e39a91b854f55feb235d1c227f9ed8e5fa3d089ca116d1abe",
+    "schema/akn-registry.json": "sha256:a10d6b6944ec8873d5c5d3f70e7eb94e0c5824a749a9e6c297aac6a5d3160d7f"
   }
 }

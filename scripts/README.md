@@ -83,6 +83,28 @@ The root hash is derived exactly as `verify_integrity.py` re-derives it, so the 
 Run it **after** any deliberate change to a covered file: that is the moment the corpus's root hash is
 restated. Then run `verify_integrity.py`, or let CI run it, and expect GREEN.
 
+## Vendored AKN validation toolchain (2026-12-23)
+
+To make schema and AKN identifier checks runnable from a fresh clone (commit `0474b85` added the
+identifiers without the minting tool in the tree), five files were copied byte-for-byte from the
+`provenance-corpus-builder` skill on 2026-12-23:
+
+| Repository path | Source path | SHA-256 |
+|---|---|---|
+| `scripts/akn.py` | `scripts/akn.py` | `45a4ec01fb4d3e87b7ad0bc26b510bce86f7fbe9ab1f6ac2ce444a4cfc14137b` |
+| `scripts/validate_corpus.py` | `scripts/validate_corpus.py` | `99ca66ac89451953225a96541eff9527d890e9ffa9cb53ac9d304c24ff08fff3` |
+| `scripts/hashing.py` | `scripts/hashing.py` | `255844c6a8dd73c0465f9b9983684be6c5c9737ff7fe71fdaa3d2ba8517047ac` |
+| `scripts/requirements.txt` | `scripts/requirements.txt` | `28be99135f82aca29d987ffd50594d7eef948c949f0a515db27a01f278207458` |
+| `schema/akn-registry.json` | `schema/akn-registry.json` | `a10d6b6944ec8873d5c5d3f70e7eb94e0c5824a749a9e6c297aac6a5d3160d7f` |
+
+`validate_corpus.py` needs `PyYAML` and `jsonschema` (`python3 -m pip install -r scripts/requirements.txt`).
+Run `python3 scripts/validate_corpus.py`, or let `.github/workflows/validate-corpus.yml` run it on
+push and pull request. The vendored files must stay byte-identical to the skill copies; if the skill
+version changes, update them and this table together. Scripts remain outside the corpus manifest,
+as the monitor is; `schema/akn-registry.json` is covered by `corpus_manifest.json` alongside the two
+JSON Schemas. At vendoring time the validator returned `RESULT: OK.` (67 authoritative and 67 derived
+records; 0 warnings) and `python3 scripts/akn.py --selftest` returned `akn selftest: OK`.
+
 **Fixed 2026-10-15.** The gate had been RED since 5 August: commit `0474b85` ("add Akoma Ntoso
 identifiers to the published records") edited **57 `metadata.yaml` files and one JSON Schema**
 (`schema/authoritative-metadata.schema.json`, extended by 65 lines to declare the new `akn_*` fields)
