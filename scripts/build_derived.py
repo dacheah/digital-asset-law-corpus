@@ -225,7 +225,8 @@ def render_index_md(index):
         "",
         f"Canonical versions only: {len(present_ids)} of {len(concepts.CANONICAL_VERSION)} canonical "
         f"corpus IDs have tagged provisions and appear here; "
-        f"{len(concepts.CANONICAL_VERSION) - len(present_ids)} have none and are absent. Parallel and "
+        f"{len(concepts.CANONICAL_VERSION) - len(present_ids)} are intentionally out of concept-index "
+        "scope under the F1 coverage policy (see `docs/concept-vocabulary.md`). Parallel and "
         "superseded versions are excluded.",
         "",
         "Every entry carries `corpus_id`, `version_id`, `unit_id` and the structural unit label. "
@@ -262,6 +263,19 @@ def render_vocab_md(records, languages, index):
     unmatched = evaluated - len(matched)
     present_ids = {e["corpus_id"] for entries in index["index"].values() for e in entries}
     untagged_langs = ", ".join(sorted(concepts.UNTAGGED_LANGUAGES))
+    excluded = sorted(
+        (languages.get((cid, version), "unknown"), cid)
+        for cid, version in concepts.CANONICAL_VERSION.items()
+        if languages.get((cid, version)) in concepts.UNTAGGED_LANGUAGES
+    )
+    by_language = {}
+    for language, cid in excluded:
+        by_language.setdefault(language, []).append(cid)
+    excluded_lines = [
+        f"- `{language}`: "
+        + ", ".join(f"`{cid}`" for cid in sorted(cids))
+        for language, cids in sorted(by_language.items())
+    ]
     lines = [
         "# Concept Vocabulary",
         "",
@@ -300,6 +314,19 @@ def render_vocab_md(records, languages, index):
         f"{len(concepts.CANONICAL_VERSION) - len(present_ids)} canonical corpus IDs have no tagged "
         "provisions and are absent. Parallel and superseded versions remain in the record files for "
         "provenance but are not counted in the index.",
+        "",
+        "### F1 coverage policy (Option A, decided 2026-12-23)",
+        "",
+        "Concept tagging and the canonical concept index include only records whose language has "
+        "keyword support; parallel versions in supported languages are tagged but remain outside "
+        "the canonical-only index. The "
+        f"{len(excluded)} canonical records below are intentionally outside concept-index "
+        "coverage: their `concepts.json` files are recorded with no tags, their empty `tags` mean "
+        "\"out of scope\" rather than missing data, and they are absent from the index. No claim of "
+        "whole-corpus concept coverage is made; expanding coverage requires a new documented policy "
+        "decision and review.",
+        "",
+        *excluded_lines,
         "",
         "## Known limitations",
         "",

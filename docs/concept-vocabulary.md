@@ -30,6 +30,17 @@ The builder evaluated 53 of 67 derived records. 14 records were skipped under `U
 
 The canonical-only concept index contains entries for 34 of the 48 canonical corpus IDs in `CANONICAL_VERSION` (2758 entries); 14 canonical corpus IDs have no tagged provisions and are absent. Parallel and superseded versions remain in the record files for provenance but are not counted in the index.
 
+### F1 coverage policy (Option A, decided 2026-12-23)
+
+Concept tagging and the canonical concept index include only records whose language has keyword support; parallel versions in supported languages are tagged but remain outside the canonical-only index. The 14 canonical records below are intentionally outside concept-index coverage: their `concepts.json` files are recorded with no tags, their empty `tags` mean "out of scope" rather than missing data, and they are absent from the index. No claim of whole-corpus concept coverage is made; expanding coverage requires a new documented policy decision and review.
+
+- `ar`: `ae/decision/cabinet-va-2022`, `ae/decision/cma-virtual-assets-2026`, `ae/law/virtual-assets-dubai-2022`, `ae/regulation/cbuae-payment-token-services-2024`
+- `ja`: `jp/act/payment-services-2009`, `jp/order/crypto-asset-exchange-2017`, `jp/order/epi-exchange-2023`
+- `ko`: `kr/act/virtual-asset-user-protection-2023`, `kr/decree/vaupa-enforcement-2024`, `kr/regulation/vaupa-fsc-supervision-2024`
+- `th`: `th/decree/digital-asset-businesses-2561`
+- `vi`: `vn/law/digital-technology-industry-2025`
+- `zh-Hans`: `cn/notice/virtual-currency-risks-2026`, `cn/notice/virtual-currency-trading-2021`
+
 ## Known limitations
 
 The keyword list has substantial English, German, French, Italian and Chinese coverage, but little Portuguese or Indonesian coverage; rebuilding with it materially reduces tag coverage on Brazilian and Indonesian records and can increase it on non-canonical Traditional Chinese records. The list is recall-oriented and unreviewed; expect misses and false positives. A rebuild only rewrites a record's metadata date when its concept output changes.

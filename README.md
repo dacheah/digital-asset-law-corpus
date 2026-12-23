@@ -21,8 +21,12 @@ Korean, Maltese, Portuguese, Spanish, Thai, Turkish, Vietnamese). Parallel authe
 (e.g. Switzerland de/fr/it, Hong Kong en/zh-Hant) are recorded as separate records under one instrument.
 
 This public release contains only records whose reuse terms are confirmed clean (statutory
-non-copyright, government public-domain, or an explicit open/attribution licence). A further 13 records
-whose terms are still to be confirmed are held back pending confirmation — see LICENSE and NOTICE.
+non-copyright, government public-domain, or an explicit open/attribution licence). A further 13
+records whose terms are still to be confirmed are held back pending confirmation — see LICENSE and NOTICE.
+
+## Concept coverage
+
+Concept tags cover 53 of 67 derived records; the canonical-only concept index covers 34 of the 48 canonical records. Under the **F1 coverage policy (Option A, decided 2026-12-23)**, the 14 canonical records in Arabic, Simplified Chinese, Japanese, Korean, Thai and Vietnamese are intentionally outside concept-index coverage: their `concepts.json` files contain no tags, and they do not appear in `derived/concept-index.*`. No claim of whole-corpus concept coverage is made; expanding coverage requires a new documented policy decision and review. See [docs/concept-vocabulary.md](docs/concept-vocabulary.md) for the excluded records, matching method and limitations.
 
 ## Layout
 

@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- Recorded the F1 coverage policy (Option A, decided 2026-12-23): the canonical-only concept
+  index covers the 34 canonical records whose language has keyword support; the 14 canonical
+  records in Arabic, Simplified Chinese, Japanese, Korean, Thai and Vietnamese are intentionally
+  outside concept-index coverage. The generated vocabulary doc names the excluded records, and
+  empty `tags` are documented as “out of scope”. No concept tags, authoritative texts or derived
+  records changed; F4 remains open.
+
 ## v1.2.0 — 2026-12-23
 
 Concept-layer tooling, documentation and keyword-matcher release. No authoritative text, instrument count or dated-record set changed (still 57 instruments across 21 jurisdictions; 67 dated authoritative records).

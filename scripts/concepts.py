@@ -12,12 +12,14 @@ word boundary but may take trailing word characters (for example ``segregat*`` m
 "segregated" and "segregation", not "desegregation"). Terms in CJK scripts have no word
 boundaries and are matched as literal substrings.
 
-F1 interim policy
------------------
-The 14 canonical records in Arabic, Simplified Chinese, Japanese, Korean, Thai and
-Vietnamese are intentionally left untagged until the language-coverage policy is decided.
-``UNTAGGED_LANGUAGES`` records that decision so a rebuild does not silently broaden the
-index while F1 is open.
+F1 coverage policy (Option A, decided 2026-12-23)
+------------------------------------------------
+Concept tagging and the canonical concept index are scoped to records whose language has
+keyword support. The 14 canonical records in Arabic, Simplified Chinese, Japanese, Korean,
+Thai and Vietnamese are intentionally outside concept-index coverage: they are recorded
+without tags and excluded from the index. Their empty tags mean "out of scope", not
+missing data. Expanding coverage requires a new documented policy decision and review;
+``UNTAGGED_LANGUAGES`` keeps a rebuild from silently broadening the index.
 """
 
 VOCAB = {
@@ -89,7 +91,8 @@ KW = {
     ],
 }
 
-# F1 is an open policy decision. These record languages are left untagged for now.
+# F1 coverage policy (Option A, decided 2026-12-23): records in these languages are
+# intentionally outside concept-index coverage; empty tags mean "out of scope", not missing.
 UNTAGGED_LANGUAGES = {"ar", "zh-Hans", "ja", "ko", "th", "vi"}
 
 # Canonical version per corpus ID for the single-language concept index (F4 remains open).
