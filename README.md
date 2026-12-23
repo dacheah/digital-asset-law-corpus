@@ -86,7 +86,7 @@ not as the last word.
 ## Repository, releases & citation
 
 - **Canonical repository:** https://github.com/dacheah/digital-asset-law-corpus
-- **Versioned releases:** https://github.com/dacheah/digital-asset-law-corpus/releases (current: `v1.0.0`)
+- **Versioned releases:** https://github.com/dacheah/digital-asset-law-corpus/releases (current: `v1.1.0`)
 - **Cite this corpus:** machine-readable metadata is in [CITATION.cff](CITATION.cff).
 
 Each release is a dated, self-contained snapshot with its own `corpus_manifest.json` root
