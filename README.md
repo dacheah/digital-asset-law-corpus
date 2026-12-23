@@ -33,12 +33,12 @@ authoritative/<corpus_id>/<version>/
     text.txt          the authoritative text, in its authentic language
     original.*        the byte-exact official source file (PDF/XML/JSON) — the integrity anchor
 derived/<corpus_id>/<version>/
-    structure.json    structural parse (parts / articles / sections)
-    concepts.json     neutral concept tags (an unreviewed model/keyword pass — clearly labelled)
+    structure.json    structural parse (parts / articles / sections; units carry stable unit_id uNNNN)
+    concepts.json     neutral concept tags (an unreviewed model/keyword pass — clearly labelled), keyed by unit_id
     derived-metadata.yaml
-derived/concept-index.json   concept → provision index across the corpus
+derived/concept-index.json   canonical-only concept → provision index (version_id + unit_id)
 schema/               JSON Schema for the authoritative metadata, plus the AKN naming registry
-data/                 flat exports: documents.jsonl (one row per record) + provisions.jsonl
+data/                 flat exports: documents.jsonl (one row per record) + provisions.jsonl (one row per unit, keyed by unit_id)
 corpus_manifest.json  SHA-256 of every file + a single root hash
 verify_integrity.py   offline, read-only integrity check against the manifest
 ```
@@ -52,6 +52,7 @@ everything generated (structure, concept tags) lives in `derived/`, separately a
 python3 verify_integrity.py          # recomputes every hash against corpus_manifest.json
 python3 -m pip install -r scripts/requirements.txt
 python3 scripts/validate_corpus.py   # schema, path identity, hashes, derived traces, AKN identifiers
+python3 scripts/verify_derived.py    # unit IDs, canonical-only concept index, provision tag attribution
 ```
 
 `verify_integrity.py` is dependency-free and fully offline; GREEN means every covered file matches
@@ -60,8 +61,10 @@ its recorded SHA-256 and the root hash reproduces; changing a single byte turns 
 `validate_corpus.py` needs `PyYAML` and `jsonschema`. It validates the authoritative and derived
 metadata against the schemas, checks file and text hashes, path identity and derived traces, and
 re-mints every Akoma Ntoso identifier from `schema/akn-registry.json` to catch hand-edited or stale
-`akn_uri` / `akn_expression_uri` values. `.github/workflows/validate-corpus.yml` runs it on every
-push and pull request.
+`akn_uri` / `akn_expression_uri` values. `verify_derived.py` additionally checks that every structural
+unit carries a stable `unit_id`, that concept tags and `data/provisions.jsonl` are keyed by that ID,
+and that `derived/concept-index.json` contains canonical versions only. `.github/workflows/validate-corpus.yml`
+runs both on every push and pull request.
 
 ## Two-layer licensing (read LICENSE + NOTICE)
 

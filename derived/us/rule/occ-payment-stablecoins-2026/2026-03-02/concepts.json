@@ -34,6 +34,7 @@
   ],
   "tags": [
     {
+      "unit_id": "u0001",
       "unit": "preamble/chapeau",
       "concepts": [
         "scope_and_definitions",
@@ -50,12 +51,14 @@
       ]
     },
     {
+      "unit_id": "u0002",
       "unit": "PART 3—CAPITAL ADEQUACY STANDARDS",
       "concepts": [
         "prudential_and_risk"
       ]
     },
     {
+      "unit_id": "u0003",
       "unit": "§ 3.22 Regulatory capital adjustments and deductions.",
       "concepts": [
         "scope_and_definitions",
@@ -66,6 +69,7 @@
       ]
     },
     {
+      "unit_id": "u0005",
       "unit": "§ 6.2 [Amended]",
       "concepts": [
         "scope_and_definitions",
@@ -73,12 +77,14 @@
       ]
     },
     {
+      "unit_id": "u0007",
       "unit": "§ 8.1 Scope and application.",
       "concepts": [
         "scope_and_definitions"
       ]
     },
     {
+      "unit_id": "u0008",
       "unit": "§ 8.2 Semiannual Assessments",
       "concepts": [
         "token_classification",
@@ -89,6 +95,7 @@
       ]
     },
     {
+      "unit_id": "u0009",
       "unit": "§ 8.6 Fees for Special Examinations and Investigations",
       "concepts": [
         "scope_and_definitions",
@@ -99,12 +106,14 @@
       ]
     },
     {
+      "unit_id": "u0010",
       "unit": "§ 8.9 Scope and application.",
       "concepts": [
         "scope_and_definitions"
       ]
     },
     {
+      "unit_id": "u0012",
       "unit": "§ 8.11 Fees for certain institutions engaged in custodial and safekeeping activities permitted under 12 U.S.C. 5901 et seq.",
       "concepts": [
         "issuance_and_authorisation",
@@ -112,24 +121,28 @@
       ]
     },
     {
+      "unit_id": "u0013",
       "unit": "§ 8.12 Fees for special examinations and investigations.",
       "concepts": [
         "supervision_and_perimeter"
       ]
     },
     {
+      "unit_id": "u0014",
       "unit": "§ 8.13 Payment of interest on delinquent assessments and examination and investigation fees.",
       "concepts": [
         "supervision_and_perimeter"
       ]
     },
     {
+      "unit_id": "u0015",
       "unit": "§ 8.9 Scope and application.",
       "concepts": [
         "scope_and_definitions"
       ]
     },
     {
+      "unit_id": "u0016",
       "unit": "§ 8.10 Semiannual assessment for certain institutions.",
       "concepts": [
         "scope_and_definitions",
@@ -142,6 +155,7 @@
       ]
     },
     {
+      "unit_id": "u0017",
       "unit": "§ 8.11 Fees for certain institutions engaged in custodial and safekeeping activities.",
       "concepts": [
         "scope_and_definitions",
@@ -153,6 +167,7 @@
       ]
     },
     {
+      "unit_id": "u0018",
       "unit": "§ 8.12 Fees for special examinations and investigations.",
       "concepts": [
         "supervision_and_perimeter",
@@ -160,12 +175,14 @@
       ]
     },
     {
+      "unit_id": "u0019",
       "unit": "§ 8.13 Payment of interest on delinquent assessments and examination and investigation fees.",
       "concepts": [
         "supervision_and_perimeter"
       ]
     },
     {
+      "unit_id": "u0020",
       "unit": "PART 15—PAYMENT STABLECOINS",
       "concepts": [
         "scope_and_definitions",
@@ -179,6 +196,7 @@
       ]
     },
     {
+      "unit_id": "u0021",
       "unit": "PART 15—STABLECOIN",
       "concepts": [
         "scope_and_definitions",
@@ -186,6 +204,7 @@
       ]
     },
     {
+      "unit_id": "u0022",
       "unit": "§ 15.1 Purpose and scope.",
       "concepts": [
         "scope_and_definitions",
@@ -197,6 +216,7 @@
       ]
     },
     {
+      "unit_id": "u0023",
       "unit": "§ 15.2 Definitions.",
       "concepts": [
         "scope_and_definitions",
@@ -212,6 +232,7 @@
       ]
     },
     {
+      "unit_id": "u0024",
       "unit": "§ 15.3 Severability.",
       "concepts": [
         "token_classification",
@@ -219,6 +240,7 @@
       ]
     },
     {
+      "unit_id": "u0025",
       "unit": "§ 15.10 Activities.",
       "concepts": [
         "scope_and_definitions",
@@ -232,6 +254,7 @@
       ]
     },
     {
+      "unit_id": "u0026",
       "unit": "§ 15.11 Reserve assets.",
       "concepts": [
         "scope_and_definitions",
@@ -247,6 +270,7 @@
       ]
     },
     {
+      "unit_id": "u0027",
       "unit": "§ 15.12 Redemption.",
       "concepts": [
         "token_classification",
@@ -259,6 +283,7 @@
       ]
     },
     {
+      "unit_id": "u0028",
       "unit": "§ 15.13 Risk management.",
       "concepts": [
         "scope_and_definitions",
@@ -273,6 +298,7 @@
       ]
     },
     {
+      "unit_id": "u0029",
       "unit": "§ 15.14 Audits, reports, and supervision.",
       "concepts": [
         "scope_and_definitions",
@@ -289,6 +315,7 @@
       ]
     },
     {
+      "unit_id": "u0030",
       "unit": "§ 15.15 State qualified payment stablecoin issuers.",
       "concepts": [
         "scope_and_definitions",
@@ -300,6 +327,7 @@
       ]
     },
     {
+      "unit_id": "u0031",
       "unit": "§ 15.16 Unusual and exigent circumstances.",
       "concepts": [
         "scope_and_definitions",
@@ -311,6 +339,7 @@
       ]
     },
     {
+      "unit_id": "u0032",
       "unit": "§ 15.20 Definitions.",
       "concepts": [
         "scope_and_definitions",
@@ -323,6 +352,7 @@
       ]
     },
     {
+      "unit_id": "u0033",
       "unit": "§ 15.21 Covered asset custodial property requirements.",
       "concepts": [
         "scope_and_definitions",
@@ -334,6 +364,7 @@
       ]
     },
     {
+      "unit_id": "u0034",
       "unit": "§ 15.22 Use of omnibus accounts.",
       "concepts": [
         "issuance_and_authorisation",
@@ -343,6 +374,7 @@
       ]
     },
     {
+      "unit_id": "u0035",
       "unit": "§ 15.23 Self-custody hardware and software exclusion.",
       "concepts": [
         "token_classification",
@@ -351,6 +383,7 @@
       ]
     },
     {
+      "unit_id": "u0036",
       "unit": "§ 15.30 Approval of permitted payment stablecoin issuers.",
       "concepts": [
         "token_classification",
@@ -364,6 +397,7 @@
       ]
     },
     {
+      "unit_id": "u0037",
       "unit": "§ 15.31 Foreign payment stablecoin issuers.",
       "concepts": [
         "scope_and_definitions",
@@ -378,6 +412,7 @@
       ]
     },
     {
+      "unit_id": "u0038",
       "unit": "§ 15.32 Registration of foreign payment stablecoin issuers.",
       "concepts": [
         "scope_and_definitions",
@@ -392,6 +427,7 @@
       ]
     },
     {
+      "unit_id": "u0039",
       "unit": "§ 15.33 Revocation or rescission of approval.",
       "concepts": [
         "scope_and_definitions",
@@ -403,6 +439,7 @@
       ]
     },
     {
+      "unit_id": "u0040",
       "unit": "§ 15.40 Capital elements.",
       "concepts": [
         "token_classification",
@@ -415,6 +452,7 @@
       ]
     },
     {
+      "unit_id": "u0041",
       "unit": "§ 15.41 Minimum capital and backstop.",
       "concepts": [
         "scope_and_definitions",
@@ -430,6 +468,7 @@
       ]
     },
     {
+      "unit_id": "u0042",
       "unit": "§ 15.42 Individual additional capital or backstop requirement.",
       "concepts": [
         "token_classification",
@@ -439,6 +478,7 @@
       ]
     },
     {
+      "unit_id": "u0044",
       "unit": "§ 19.1 Scope.",
       "concepts": [
         "scope_and_definitions",
@@ -448,6 +488,7 @@
       ]
     },
     {
+      "unit_id": "u0045",
       "unit": "§ 19.3 Definitions.",
       "concepts": [
         "scope_and_definitions",
@@ -457,6 +498,7 @@
       ]
     },
     {
+      "unit_id": "u0046",
       "unit": "§ 19.180 Scope.",
       "concepts": [
         "scope_and_definitions",

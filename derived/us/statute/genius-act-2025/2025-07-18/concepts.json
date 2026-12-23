@@ -34,12 +34,14 @@
   ],
   "tags": [
     {
+      "unit_id": "u0002",
       "unit": "SECTION 1. SHORT TITLE.",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0003",
       "unit": "SEC. 2. DEFINITIONS.",
       "concepts": [
         "scope_and_definitions",
@@ -56,6 +58,7 @@
       ]
     },
     {
+      "unit_id": "u0004",
       "unit": "SEC. 3. ISSUANCE AND TREATMENT OF PAYMENT STABLECOINS.",
       "concepts": [
         "scope_and_definitions",
@@ -68,6 +71,7 @@
       ]
     },
     {
+      "unit_id": "u0005",
       "unit": "SEC. 4. REQUIREMENTS FOR ISSUING PAYMENT STABLECOINS.",
       "concepts": [
         "scope_and_definitions",
@@ -84,6 +88,7 @@
       ]
     },
     {
+      "unit_id": "u0006",
       "unit": "SEC. 5. APPROVAL OF SUBSIDIARIES OF INSURED DEPOSITORY INSTITUTIONS AND FEDERAL QUALIFIED PAYMENT STABLECOIN ISSUERS.",
       "concepts": [
         "scope_and_definitions",
@@ -100,6 +105,7 @@
       ]
     },
     {
+      "unit_id": "u0007",
       "unit": "SEC. 6. SUPERVISION AND ENFORCEMENT WITH RESPECT TO FEDERAL QUALIFIED PAYMENT STABLECOIN ISSUERS AND SUBSIDIARIES OF INSURED DEPOSITORY INSTITUTIONS.",
       "concepts": [
         "token_classification",
@@ -114,6 +120,7 @@
       ]
     },
     {
+      "unit_id": "u0008",
       "unit": "SEC. 7. STATE QUALIFIED PAYMENT STABLECOIN ISSUERS.",
       "concepts": [
         "token_classification",
@@ -125,6 +132,7 @@
       ]
     },
     {
+      "unit_id": "u0009",
       "unit": "SEC. 8. ANTI-MONEY LAUNDERING PROTECTIONS.",
       "concepts": [
         "scope_and_definitions",
@@ -138,6 +146,7 @@
       ]
     },
     {
+      "unit_id": "u0010",
       "unit": "SEC. 9. ANTI-MONEY LAUNDERING INNOVATION.",
       "concepts": [
         "scope_and_definitions",
@@ -152,6 +161,7 @@
       ]
     },
     {
+      "unit_id": "u0011",
       "unit": "SEC. 10. CUSTODY OF PAYMENT STABLECOIN RESERVE AND COLLATERAL.",
       "concepts": [
         "scope_and_definitions",
@@ -166,6 +176,7 @@
       ]
     },
     {
+      "unit_id": "u0012",
       "unit": "SEC. 11. TREATMENT OF PAYMENT STABLECOIN ISSUERS IN INSOLVENCY PROCEEDINGS.",
       "concepts": [
         "scope_and_definitions",
@@ -180,6 +191,7 @@
       ]
     },
     {
+      "unit_id": "u0013",
       "unit": "SEC. 12. INTEROPERABILITY STANDARDS.",
       "concepts": [
         "token_classification",
@@ -188,6 +200,7 @@
       ]
     },
     {
+      "unit_id": "u0014",
       "unit": "SEC. 13. RULEMAKING.",
       "concepts": [
         "token_classification",
@@ -196,6 +209,7 @@
       ]
     },
     {
+      "unit_id": "u0015",
       "unit": "SEC. 14. STUDY ON NON-PAYMENT STABLECOINS.",
       "concepts": [
         "scope_and_definitions",
@@ -208,6 +222,7 @@
       ]
     },
     {
+      "unit_id": "u0016",
       "unit": "SEC. 15. REPORTS.",
       "concepts": [
         "token_classification",
@@ -218,6 +233,7 @@
       ]
     },
     {
+      "unit_id": "u0017",
       "unit": "SEC. 16. AUTHORITY OF BANKING INSTITUTIONS.",
       "concepts": [
         "scope_and_definitions",
@@ -231,6 +247,7 @@
       ]
     },
     {
+      "unit_id": "u0018",
       "unit": "SEC. 17. AMENDMENTS TO CLARIFY THAT PAYMENT STABLECOINS ARE NOT SECURITIES OR COMMODITIES AND PERMITTED PAYMENT STABLECOIN ISSUERS ARE NOT INVESTMENT COMPANIES.",
       "concepts": [
         "token_classification",
@@ -240,6 +257,7 @@
       ]
     },
     {
+      "unit_id": "u0019",
       "unit": "SEC. 18. EXCEPTION FOR FOREIGN PAYMENT STABLECOIN ISSUERS AND RECIPROCITY FOR PAYMENT STABLECOINS ISSUED IN OVERSEAS JURISDICTIONS.",
       "concepts": [
         "token_classification",
@@ -254,6 +272,7 @@
       ]
     },
     {
+      "unit_id": "u0020",
       "unit": "SEC. 19. DISCLOSURE RELATING TO PAYMENT STABLECOINS.",
       "concepts": [
         "token_classification",
@@ -263,6 +282,7 @@
       ]
     },
     {
+      "unit_id": "u0021",
       "unit": "SEC. 20. EFFECTIVE DATE.",
       "concepts": [
         "token_classification",

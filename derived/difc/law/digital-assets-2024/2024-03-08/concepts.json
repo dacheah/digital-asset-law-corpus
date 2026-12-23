@@ -33,6 +33,7 @@
   ],
   "tags": [
     {
+      "unit_id": "u0001",
       "unit": "preamble/chapeau",
       "concepts": [
         "scope_and_definitions",
@@ -45,18 +46,21 @@
       ]
     },
     {
+      "unit_id": "u0002",
       "unit": "Provision 1",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0004",
       "unit": "Provision 3",
       "concepts": [
         "supervision_and_perimeter"
       ]
     },
     {
+      "unit_id": "u0005",
       "unit": "Provision 4",
       "concepts": [
         "token_classification",
@@ -64,6 +68,7 @@
       ]
     },
     {
+      "unit_id": "u0008",
       "unit": "Provision 7",
       "concepts": [
         "token_classification",
@@ -71,12 +76,14 @@
       ]
     },
     {
+      "unit_id": "u0009",
       "unit": "PART 2: DIGITAL ASSET",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0010",
       "unit": "Provision 8",
       "concepts": [
         "scope_and_definitions",
@@ -84,30 +91,35 @@
       ]
     },
     {
+      "unit_id": "u0011",
       "unit": "Provision 9",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0013",
       "unit": "Provision 10",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0014",
       "unit": "Provision 11",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0015",
       "unit": "Provision 12",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0016",
       "unit": "Provision 13",
       "concepts": [
         "token_classification",
@@ -115,18 +127,21 @@
       ]
     },
     {
+      "unit_id": "u0018",
       "unit": "Provision 14",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0019",
       "unit": "Provision 15",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0021",
       "unit": "Provision 16",
       "concepts": [
         "token_classification",
@@ -135,6 +150,7 @@
       ]
     },
     {
+      "unit_id": "u0023",
       "unit": "Provision 1",
       "concepts": [
         "reserves_and_redemption",
@@ -143,12 +159,14 @@
       ]
     },
     {
+      "unit_id": "u0024",
       "unit": "Provision 2",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0025",
       "unit": "Provision 3",
       "concepts": [
         "scope_and_definitions",
@@ -158,6 +176,7 @@
       ]
     },
     {
+      "unit_id": "u0026",
       "unit": "SCHEDULE 2 DISSAPPLICATIONS AND MODIFICATIONS OF DIFC LAWS The following DIFC Laws are disapplied and modified as set out below. Provision                      Description of disapplication and modification1 Contract Law DIFC Law No. 6 of 2004 Sch 1, para 3 (“Defined        New definitions: terms”) “Code: a language used to give instructions to computers.” “Coded Contract: a contract in which all of the contractual terms are defined in, and performed automatically by, Coded Terms and no Natural Language version of the agreement exists.” “Coded Term: a contractual term that is defined in and performed automatically by the Code of a Computer Program.” “Computer Program: a collection of instructions written in Code that are executed by a computer.” “Credit Balance: includes a contractual claim for a Digital Asset that is Money.” “currency: includes a Digital Asset that is Money.” “Digital Asset: has the meaning given in Article 8 of the Digital Assets Law.” \"Digital Assets Law: means the Digital Assets Law DIFC Law No. 2 of 2024.” “Hybrid Contract: a contract, some terms of which are defined in Natural Language and another or others of which are defined in a Coded Term or terms. Some or all of the contractual obligations are performed automatically by Code.” “monetary obligation: includes an obligation to pay in a Digital Asset that is Money.” “Money: something that functions as a medium of exchange, store of value, and unit of account, and includes a Digital Asset that satisfies these three requirements.” “Natural Language: language that has developed in the usual way as a method of communicating between people.” “sum: includes an amount in a Digital Asset that is Money.” Art 37                         Modified to: “(1) A party (A) may only avoid a contract with another party (B) for mistake if, when the contract was concluded:",
       "concepts": [
         "scope_and_definitions",

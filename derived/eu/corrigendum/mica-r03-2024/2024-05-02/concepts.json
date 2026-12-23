@@ -29,6 +29,7 @@
   ],
   "tags": [
     {
+      "unit_id": "u0002",
       "unit": "Paragraph 1",
       "concepts": [
         "token_classification",
@@ -37,6 +38,7 @@
       ]
     },
     {
+      "unit_id": "u0004",
       "unit": "Paragraph 3",
       "concepts": [
         "market_conduct_and_platforms",
@@ -45,6 +47,7 @@
       ]
     },
     {
+      "unit_id": "u0005",
       "unit": "Paragraph 4",
       "concepts": [
         "supervision_and_perimeter"

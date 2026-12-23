@@ -26,6 +26,7 @@
   ],
   "tags": [
     {
+      "unit_id": "u0001",
       "unit": "Art. 973 d Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 ( AS 2021 33 ; BBl 2020 233 ).",
       "concepts": [
         "token_classification",
@@ -33,6 +34,7 @@
       ]
     },
     {
+      "unit_id": "u0002",
       "unit": "Art. 973 e Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 ( AS 2021 33 ; BBl 2020 233 ).",
       "concepts": [
         "token_classification",
@@ -40,6 +42,7 @@
       ]
     },
     {
+      "unit_id": "u0003",
       "unit": "Art. 973 f Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 ( AS 2021 33 ; BBl 2020 233 ).",
       "concepts": [
         "token_classification",
@@ -48,18 +51,21 @@
       ]
     },
     {
+      "unit_id": "u0004",
       "unit": "Art. 973 g Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 ( AS 2021 33 ; BBl 2020 233 ).",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0005",
       "unit": "Art. 973 h Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 ( AS 2021 33 ; BBl 2020 233 ).",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0006",
       "unit": "Art. 973 i Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 ( AS 2021 33 ; BBl 2020 233 ).",
       "concepts": [
         "token_classification"

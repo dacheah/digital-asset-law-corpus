@@ -34,6 +34,7 @@
   ],
   "tags": [
     {
+      "unit_id": "u0001",
       "unit": "preamble/chapeau",
       "concepts": [
         "token_classification",
@@ -42,6 +43,7 @@
       ]
     },
     {
+      "unit_id": "u0002",
       "unit": "Part 1",
       "concepts": [
         "scope_and_definitions",
@@ -57,6 +59,7 @@
       ]
     },
     {
+      "unit_id": "u0003",
       "unit": "Part 2",
       "concepts": [
         "scope_and_definitions",
@@ -73,6 +76,7 @@
       ]
     },
     {
+      "unit_id": "u0004",
       "unit": "Part 3",
       "concepts": [
         "scope_and_definitions",
@@ -87,6 +91,7 @@
       ]
     },
     {
+      "unit_id": "u0005",
       "unit": "Part 4",
       "concepts": [
         "scope_and_definitions",
@@ -101,6 +106,7 @@
       ]
     },
     {
+      "unit_id": "u0006",
       "unit": "Part 5",
       "concepts": [
         "scope_and_definitions",
@@ -112,6 +118,7 @@
       ]
     },
     {
+      "unit_id": "u0007",
       "unit": "Part 6",
       "concepts": [
         "scope_and_definitions",
@@ -124,6 +131,7 @@
       ]
     },
     {
+      "unit_id": "u0008",
       "unit": "Part 7",
       "concepts": [
         "scope_and_definitions",
@@ -137,6 +145,7 @@
       ]
     },
     {
+      "unit_id": "u0009",
       "unit": "Part 8",
       "concepts": [
         "scope_and_definitions",
@@ -148,6 +157,7 @@
       ]
     },
     {
+      "unit_id": "u0010",
       "unit": "Part 9",
       "concepts": [
         "scope_and_definitions",
@@ -162,6 +172,7 @@
       ]
     },
     {
+      "unit_id": "u0011",
       "unit": "Part 10",
       "concepts": [
         "scope_and_definitions",
@@ -177,6 +188,7 @@
       ]
     },
     {
+      "unit_id": "u0013",
       "unit": "Schedule 1",
       "concepts": [
         "issuance_and_authorisation",
@@ -185,6 +197,7 @@
       ]
     },
     {
+      "unit_id": "u0015",
       "unit": "Part 1",
       "concepts": [
         "scope_and_definitions",
@@ -197,6 +210,7 @@
       ]
     },
     {
+      "unit_id": "u0016",
       "unit": "Part 2",
       "concepts": [
         "token_classification",
@@ -211,12 +225,14 @@
       ]
     },
     {
+      "unit_id": "u0017",
       "unit": "Schedule 3",
       "concepts": [
         "issuance_and_authorisation"
       ]
     },
     {
+      "unit_id": "u0018",
       "unit": "Schedule 4",
       "concepts": [
         "scope_and_definitions",
@@ -227,6 +243,7 @@
       ]
     },
     {
+      "unit_id": "u0019",
       "unit": "Schedule 5",
       "concepts": [
         "issuance_and_authorisation",
@@ -237,6 +254,7 @@
       ]
     },
     {
+      "unit_id": "u0021",
       "unit": "Part 1",
       "concepts": [
         "scope_and_definitions",
@@ -249,6 +267,7 @@
       ]
     },
     {
+      "unit_id": "u0022",
       "unit": "Part 2",
       "concepts": [
         "issuance_and_authorisation",
@@ -257,6 +276,7 @@
       ]
     },
     {
+      "unit_id": "u0024",
       "unit": "Part 1",
       "concepts": [
         "scope_and_definitions",
@@ -265,6 +285,7 @@
       ]
     },
     {
+      "unit_id": "u0025",
       "unit": "Part 2",
       "concepts": [
         "scope_and_definitions",
@@ -274,6 +295,7 @@
       ]
     },
     {
+      "unit_id": "u0026",
       "unit": "Part 3",
       "concepts": [
         "scope_and_definitions",

@@ -33,12 +33,14 @@
   ],
   "tags": [
     {
+      "unit_id": "u0001",
       "unit": "preamble/chapeau",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0002",
       "unit": "Schedule 1—Digital asset platforms and tokenised custody platforms 3",
       "concepts": [
         "token_classification",
@@ -47,12 +49,14 @@
       ]
     },
     {
+      "unit_id": "u0006",
       "unit": "Part 2—Australian financial service licences 27",
       "concepts": [
         "issuance_and_authorisation"
       ]
     },
     {
+      "unit_id": "u0007",
       "unit": "Division 1—Minimum standards, platform rules and prohibitions for licensees 27",
       "concepts": [
         "issuance_and_authorisation",
@@ -60,18 +64,21 @@
       ]
     },
     {
+      "unit_id": "u0009",
       "unit": "Part 3—Financial services disclosure, financial product disclosure, and design and distribution requirements etc. 37",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0013",
       "unit": "Part 7—Amendment of the ASIC Act 58",
       "concepts": [
         "supervision_and_perimeter"
       ]
     },
     {
+      "unit_id": "u0014",
       "unit": "Part 8—Application and transitional provisions 65",
       "concepts": [
         "token_classification",
@@ -79,6 +86,7 @@
       ]
     },
     {
+      "unit_id": "u0015",
       "unit": "Schedule 1—Digital asset platforms and tokenised custody platforms",
       "concepts": [
         "token_classification",
@@ -87,6 +95,7 @@
       ]
     },
     {
+      "unit_id": "u0017",
       "unit": "Division 1—Main amendments",
       "concepts": [
         "scope_and_definitions",
@@ -100,6 +109,7 @@
       ]
     },
     {
+      "unit_id": "u0018",
       "unit": "Division 2—Related amendments",
       "concepts": [
         "scope_and_definitions",
@@ -112,12 +122,14 @@
       ]
     },
     {
+      "unit_id": "u0019",
       "unit": "Part 2—Australian financial service licences",
       "concepts": [
         "issuance_and_authorisation"
       ]
     },
     {
+      "unit_id": "u0020",
       "unit": "Division 1—Minimum standards, platform rules and prohibitions for licensees",
       "concepts": [
         "scope_and_definitions",
@@ -133,6 +145,7 @@
       ]
     },
     {
+      "unit_id": "u0021",
       "unit": "Division 2—Other matters",
       "concepts": [
         "token_classification",
@@ -141,6 +154,7 @@
       ]
     },
     {
+      "unit_id": "u0022",
       "unit": "Part 3—Financial services disclosure, financial product disclosure, and design and distribution requirements etc.",
       "concepts": [
         "scope_and_definitions",
@@ -152,6 +166,7 @@
       ]
     },
     {
+      "unit_id": "u0023",
       "unit": "Division 5D—Disclosure framework for digital asset platforms and tokenised custody platforms",
       "concepts": [
         "scope_and_definitions",
@@ -164,6 +179,7 @@
       ]
     },
     {
+      "unit_id": "u0024",
       "unit": "Part 4—Product intervention orders",
       "concepts": [
         "token_classification",
@@ -172,6 +188,7 @@
       ]
     },
     {
+      "unit_id": "u0025",
       "unit": "Part 5—Market misconduct rules",
       "concepts": [
         "token_classification",
@@ -180,6 +197,7 @@
       ]
     },
     {
+      "unit_id": "u0026",
       "unit": "Part 6—Exemptions",
       "concepts": [
         "scope_and_definitions",
@@ -192,6 +210,7 @@
       ]
     },
     {
+      "unit_id": "u0027",
       "unit": "Part 7—Amendment of the ASIC Act",
       "concepts": [
         "scope_and_definitions",
@@ -204,6 +223,7 @@
       ]
     },
     {
+      "unit_id": "u0029",
       "unit": "Part 10.83—Transitional provisions relating to the Corporations Amendment (Digital Assets Framework) Act 2026",
       "concepts": [
         "scope_and_definitions",

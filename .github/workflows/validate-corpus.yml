@@ -20,3 +20,5 @@ jobs:
         run: python3 -m pip install -r scripts/requirements.txt
       - name: Validate schema, hashes, derived traces and AKN identifiers
         run: python3 scripts/validate_corpus.py
+      - name: Verify derived unit IDs, canonical concept index and provision export
+        run: python3 scripts/verify_derived.py

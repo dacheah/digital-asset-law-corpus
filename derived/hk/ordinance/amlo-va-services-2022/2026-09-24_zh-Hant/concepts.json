@@ -34,12 +34,14 @@
   ],
   "tags": [
     {
+      "unit_id": "u0001",
       "unit": "preamble/chapeau",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0002",
       "unit": "第1分部—釋義",
       "concepts": [
         "scope_and_definitions",
@@ -53,6 +55,7 @@
       ]
     },
     {
+      "unit_id": "u0003",
       "unit": "第2分部—經營涉及虛擬資產的活動的限制",
       "concepts": [
         "token_classification",
@@ -64,6 +67,7 @@
       ]
     },
     {
+      "unit_id": "u0004",
       "unit": "第3分部—登記冊以及申請及批給虛擬資產服務牌照",
       "concepts": [
         "token_classification",
@@ -77,6 +81,7 @@
       ]
     },
     {
+      "unit_id": "u0005",
       "unit": "第4分部—證監會的批准",
       "concepts": [
         "token_classification",
@@ -87,6 +92,7 @@
       ]
     },
     {
+      "unit_id": "u0006",
       "unit": "第5分部—第3及4分部的補充條文",
       "concepts": [
         "token_classification",
@@ -96,12 +102,14 @@
       ]
     },
     {
+      "unit_id": "u0007",
       "unit": "第6分部—客户資產",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0008",
       "unit": "第7分部—持牌人關於具報、年費及周年申報表的責任",
       "concepts": [
         "token_classification",
@@ -112,6 +120,7 @@
       ]
     },
     {
+      "unit_id": "u0009",
       "unit": "第8分部—持牌提供者及其有聯繫實體須呈交經審計帳目等",
       "concepts": [
         "scope_and_definitions",
@@ -124,6 +133,7 @@
       ]
     },
     {
+      "unit_id": "u0010",
       "unit": "第9分部—紀律、干預及其他權力",
       "concepts": [
         "scope_and_definitions",
@@ -135,6 +145,7 @@
       ]
     },
     {
+      "unit_id": "u0011",
       "unit": "第10分部—雜項條文",
       "concepts": [
         "token_classification",

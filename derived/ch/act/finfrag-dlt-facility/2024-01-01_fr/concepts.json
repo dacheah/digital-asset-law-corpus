@@ -33,6 +33,7 @@
   ],
   "tags": [
     {
+      "unit_id": "u0001",
       "unit": "Art. 73 a  Définitions",
       "concepts": [
         "custody_and_safeguarding",
@@ -41,6 +42,7 @@
       ]
     },
     {
+      "unit_id": "u0002",
       "unit": "Art. 73 b  Applicabilité de certaines exigences imposées aux plates-formes",
       "concepts": [
         "market_conduct_and_platforms",
@@ -48,6 +50,7 @@
       ]
     },
     {
+      "unit_id": "u0003",
       "unit": "Art. 73 c  Admission et obligations des participants",
       "concepts": [
         "scope_and_definitions",
@@ -58,6 +61,7 @@
       ]
     },
     {
+      "unit_id": "u0004",
       "unit": "Art. 73 d  Admission de valeurs mobilières fondées sur la TRD",
       "concepts": [
         "issuance_and_authorisation",
@@ -68,6 +72,7 @@
       ]
     },
     {
+      "unit_id": "u0005",
       "unit": "Art. 73 e  Autres exigences",
       "concepts": [
         "custody_and_safeguarding",
@@ -77,6 +82,7 @@
       ]
     },
     {
+      "unit_id": "u0006",
       "unit": "Art. 73 f  Allégements pour les petits systèmes de négociation fondés",
       "concepts": [
         "issuance_and_authorisation",

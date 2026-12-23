@@ -33,6 +33,7 @@
   ],
   "tags": [
     {
+      "unit_id": "u0001",
       "unit": "preamble/chapeau",
       "concepts": [
         "scope_and_definitions",
@@ -48,6 +49,7 @@
       ]
     },
     {
+      "unit_id": "u0002",
       "unit": "Schedule C: Reserve Assets General Instructions Complete items 1.a through 1.f for columns A, C through H, and J through M. Unless otherwise stated, data fields below are required to be reported for each calendar day of the reporting period.",
       "concepts": [
         "token_classification",
@@ -57,6 +59,7 @@
       ]
     },
     {
+      "unit_id": "u0003",
       "unit": "Schedule D: Cash Balances General Instructions For items 1.a, 1.b, 1.c complete columns B through E. Unless otherwise stated, data fields below are required to be reported for each calendar day of the reporting period.",
       "concepts": [
         "token_classification",

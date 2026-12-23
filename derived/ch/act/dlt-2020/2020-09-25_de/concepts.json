@@ -33,6 +33,7 @@
   ],
   "tags": [
     {
+      "unit_id": "u0002",
       "unit": "Art. 622 Abs. 1 und 1bis",
       "concepts": [
         "token_classification",
@@ -40,6 +41,7 @@
       ]
     },
     {
+      "unit_id": "u0003",
       "unit": "Art. 973a Randtitel",
       "concepts": [
         "token_classification",
@@ -47,12 +49,14 @@
       ]
     },
     {
+      "unit_id": "u0004",
       "unit": "Art. 973c Randtitel und Abs. 1",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0005",
       "unit": "Art. 973d",
       "concepts": [
         "token_classification",
@@ -60,6 +64,7 @@
       ]
     },
     {
+      "unit_id": "u0006",
       "unit": "Art. 973e",
       "concepts": [
         "token_classification",
@@ -67,6 +72,7 @@
       ]
     },
     {
+      "unit_id": "u0007",
       "unit": "Art. 973f",
       "concepts": [
         "token_classification",
@@ -75,54 +81,63 @@
       ]
     },
     {
+      "unit_id": "u0008",
       "unit": "Art. 973g",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0009",
       "unit": "Art. 973h",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0010",
       "unit": "Art. 973i",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0012",
       "unit": "Art. 1153a",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0013",
       "unit": "Art. 242a",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0015",
       "unit": "Art. 105 Abs. 2",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0017",
       "unit": "Art. 108a Der Begriff der intermediärverwahrten Wertpapiere ist im Sinne des Haager Übereinkommens vom 5. Juli 20067 über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung zu verstehen.",
       "concepts": [
         "scope_and_definitions"
       ]
     },
     {
+      "unit_id": "u0019",
       "unit": "Art. 3 Bst. a Ziff. 5 und b In diesem Gesetz gelten als: a. Finanzinstrumente: 5. Derivate nach Artikel 2 Buchstabe c des Finanzmarktinfrastrukturgesetzes vom 19. Juni 20159 (FinfraG), b. Effekten: vereinheitlichte und zum massenweisen Handel geeignete Wertpapiere, Wertrechte, insbesondere einfache Wertrechte nach Artikel 973c des Obligationenrechts (OR)10 und Registerwertrechte nach Artikel 973d OR, sowie Derivate und Bucheffekten;",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0021",
       "unit": "Art. 35 Abs. 1 und 1bis",
       "concepts": [
         "issuance_and_authorisation",
@@ -130,24 +145,28 @@
       ]
     },
     {
+      "unit_id": "u0023",
       "unit": "Art. 19 Abs. 1",
       "concepts": [
         "market_conduct_and_platforms"
       ]
     },
     {
+      "unit_id": "u0024",
       "unit": "Art. 20 Abs. 1",
       "concepts": [
         "market_conduct_and_platforms"
       ]
     },
     {
+      "unit_id": "u0025",
       "unit": "Art. 1b Abs. 1 und 4 Bst. d",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0026",
       "unit": "Art. 4sexies Für kryptobasierte Vermögenswerte, die die Bank als Depotwerte für Depotkunden hält, kann die FINMA im Einzelfall einen Höchstbetrag festlegen, wenn dies aufgrund der mit dem Geschäft verbundenen Risiken als geboten erscheint. Sie berücksichtigt insbesondere die Funktion der kryptobasierten Vermögenswerte, die ihnen zugrunde liegenden Technologien sowie risikomindernde Faktoren.",
       "concepts": [
         "token_classification",
@@ -155,24 +174,28 @@
       ]
     },
     {
+      "unit_id": "u0027",
       "unit": "Art. 16 Ziff. 1bis Als Depotwerte im Sinne von Artikel 37d des Gesetzes gelten: 1bis. kryptobasierte Vermögenswerte, wenn sich die Bank verpflichtet hat, diese für den Depotkunden jederzeit bereitzuhalten, und diese: a. dem Depotkunden individuell zugeordnet sind, oder b. einer Gemeinschaft zugeordnet sind und ersichtlich ist, welcher Anteil am Gemeinschaftsvermögen dem Depotkunden zusteht;",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0029",
       "unit": "Art. 6 Abs. 2",
       "concepts": [
         "issuance_and_authorisation"
       ]
     },
     {
+      "unit_id": "u0031",
       "unit": "Art. 41 Bst. b Ziff. 3 Als Wertpapierhaus gilt, wer gewerbsmässig: mäss. b. für eigene Rechnung kurzfristig mit Effekten handelt, hauptsächlich auf dem Finanzmarkt tätig ist und: 3. ein organisiertes Handelssystem nach Artikel 42 des Finanzmarktinfrastrukturgesetzes vom 19. Juni 201519 betreibt; oder",
       "concepts": [
         "market_conduct_and_platforms"
       ]
     },
     {
+      "unit_id": "u0032",
       "unit": "Art. 67 Abs. 2",
       "concepts": [
         "token_classification",
@@ -180,6 +203,7 @@
       ]
     },
     {
+      "unit_id": "u0033",
       "unit": "Art. 2 Abs. 2 Bst. dbis–dquater",
       "concepts": [
         "issuance_and_authorisation",
@@ -188,42 +212,49 @@
       ]
     },
     {
+      "unit_id": "u0034",
       "unit": "Art. 3 Abs. 5",
       "concepts": [
         "supervision_and_perimeter"
       ]
     },
     {
+      "unit_id": "u0035",
       "unit": "Art. 12 Bst. a Die Aufsicht über die Einhaltung der Pflichten nach dem 2. Kapitel liegt für Finanzintermediäre: a. nach Artikel 2 Absatz 2 Buchstaben a‒dquater: bei der FINMA;",
       "concepts": [
         "supervision_and_perimeter"
       ]
     },
     {
+      "unit_id": "u0036",
       "unit": "Art. 17 Bst. a und c Soweit keine anerkannte Selbstregulierung besteht, werden die Sorgfaltspflichten nach dem 2. Kapitel und ihre Erfüllung geregelt durch: a. die FINMA für die Finanzintermediäre nach Artikel 2 Absatz 2 Buchstaben a–dquater; c. das EJPD für die Finanzintermediäre nach Artikel 2 Absatz 2 Buchstabe f.",
       "concepts": [
         "supervision_and_perimeter"
       ]
     },
     {
+      "unit_id": "u0037",
       "unit": "Art. 22a Abs. 2 Bst. a",
       "concepts": [
         "supervision_and_perimeter"
       ]
     },
     {
+      "unit_id": "u0038",
       "unit": "Art. 26a Abs. 1",
       "concepts": [
         "supervision_and_perimeter"
       ]
     },
     {
+      "unit_id": "u0039",
       "unit": "Art. 41 Abs. 2",
       "concepts": [
         "supervision_and_perimeter"
       ]
     },
     {
+      "unit_id": "u0040",
       "unit": "Art. 4 Abs. 2 Bst. f und g",
       "concepts": [
         "token_classification",
@@ -232,12 +263,14 @@
       ]
     },
     {
+      "unit_id": "u0041",
       "unit": "Art. 5 Bst. g und h In diesem Gesetz gelten als: g. einfache Wertrechte: Rechte im Sinne von Artikel 973c des Obligationenrechts; h. Registerwertrechte: Rechte im Sinne von Artikel 973d des Obligationenrechts.",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0042",
       "unit": "Art. 6 Abs. 1 Bst. c und d sowie 2 und 3",
       "concepts": [
         "token_classification",
@@ -245,6 +278,7 @@
       ]
     },
     {
+      "unit_id": "u0043",
       "unit": "Art. 7 Abs. 1 erster Satz und 2 erster Satz",
       "concepts": [
         "token_classification",
@@ -252,6 +286,7 @@
       ]
     },
     {
+      "unit_id": "u0044",
       "unit": "Art. 9 Abs. 1 erster Satz",
       "concepts": [
         "token_classification",
@@ -259,6 +294,7 @@
       ]
     },
     {
+      "unit_id": "u0045",
       "unit": "Art. 11 Abs. 3 Bst. b",
       "concepts": [
         "token_classification",
@@ -266,6 +302,7 @@
       ]
     },
     {
+      "unit_id": "u0046",
       "unit": "Art. 17 Abs. 1 Bst. b sowie 4",
       "concepts": [
         "token_classification",
@@ -273,6 +310,7 @@
       ]
     },
     {
+      "unit_id": "u0047",
       "unit": "Art. 2 Bst. a Ziff. 5a, b, bbis und j In diesem Gesetz gelten als: a. Finanzmarktinfrastruktur: 5a. ein Handelssystem für Distributed Ledger Technology-Effekten (DLTHandelssystem; Art. 73a), b. Effekten: vereinheitlichte und zum massenweisen Handel geeignete Wertpapiere, Wertrechte, insbesondere einfache Wertrechte nach Artikel 973c des Obligationenrechts (OR)27 und Registerwertrechte nach Artikel 973d OR, sowie Derivate und Bucheffekten; bbis. Distributed Ledger Technology-Effekten (DLT-Effekten): Effekten in der Form von: 1. Registerwertrechten (Art. 973d OR), oder 2. anderen Wertrechten, die in verteilten elektronischen Registern gehalten werden und die mittels technischer Verfahren den Gläubigern, nicht aber dem Schuldner, die Verfügungsmacht über das Wertrecht vermitteln; j. Insiderinformation: vertrauliche Information, deren Bekanntwerden geeignet ist, den Kurs von Effekten, die an einem Handelsplatz oder einem DLTHandelssystem mit Sitz in der Schweiz zum Handel zugelassen sind, erheblich zu beeinflussen.",
       "concepts": [
         "token_classification",
@@ -280,6 +318,7 @@
       ]
     },
     {
+      "unit_id": "u0048",
       "unit": "Art. 16 Abs. 2",
       "concepts": [
         "custody_and_safeguarding",
@@ -287,6 +326,7 @@
       ]
     },
     {
+      "unit_id": "u0049",
       "unit": "Art. 22 Abs. 1 Einleitungssatz",
       "concepts": [
         "custody_and_safeguarding",
@@ -294,6 +334,7 @@
       ]
     },
     {
+      "unit_id": "u0050",
       "unit": "Art. 25 Abs. 1",
       "concepts": [
         "issuance_and_authorisation",
@@ -303,6 +344,7 @@
       ]
     },
     {
+      "unit_id": "u0051",
       "unit": "Art. 43 Abs. 1",
       "concepts": [
         "issuance_and_authorisation",
@@ -310,6 +352,7 @@
       ]
     },
     {
+      "unit_id": "u0052",
       "unit": "Art. 73a Begriffe",
       "concepts": [
         "scope_and_definitions",
@@ -317,6 +360,7 @@
       ]
     },
     {
+      "unit_id": "u0053",
       "unit": "Art. 73b Geltung bestimmter für Handelsplätze aufgestellte Anforderungen Für DLT-Handelssysteme gelten die Anforderungen an Handelsplätze betreffend: a. die Selbstregulierung (Art. 27); b. die Organisation des Handels (Art. 28); c. die Vor- und Nachhandelstransparenz (Art. 29); d. die Sicherstellung des geordneten Handels (Art. 30); e. die Überwachung des Handels (Art. 31); f. die Zusammenarbeit zwischen Handelsüberwachungsstellen (Art. 32); g. die Einstellung des Handels (Art. 33 Abs. 2); h. die Beschwerdeinstanz (Art. 37).",
       "concepts": [
         "market_conduct_and_platforms",
@@ -324,6 +368,7 @@
       ]
     },
     {
+      "unit_id": "u0054",
       "unit": "Art. 73c Zulassung von Teilnehmern und deren Pflichten",
       "concepts": [
         "issuance_and_authorisation",
@@ -334,6 +379,7 @@
       ]
     },
     {
+      "unit_id": "u0055",
       "unit": "Art. 73d Zulassung von DLT-Effekten und weiteren Vermögenswerten",
       "concepts": [
         "token_classification",
@@ -343,6 +389,7 @@
       ]
     },
     {
+      "unit_id": "u0056",
       "unit": "Art. 73e Weitere Anforderungen",
       "concepts": [
         "custody_and_safeguarding",
@@ -352,6 +399,7 @@
       ]
     },
     {
+      "unit_id": "u0057",
       "unit": "Art. 73f Erleichterungen für kleine DLT-Handelssysteme",
       "concepts": [
         "issuance_and_authorisation",
@@ -360,6 +408,7 @@
       ]
     },
     {
+      "unit_id": "u0058",
       "unit": "Art. 89 Abs. 1 und 2 Einleitungssatz",
       "concepts": [
         "custody_and_safeguarding",
@@ -368,18 +417,21 @@
       ]
     },
     {
+      "unit_id": "u0059",
       "unit": "Art. 142 Abs. 1 Bst. a und c",
       "concepts": [
         "market_conduct_and_platforms"
       ]
     },
     {
+      "unit_id": "u0060",
       "unit": "Art. 143 Abs. 1",
       "concepts": [
         "market_conduct_and_platforms"
       ]
     },
     {
+      "unit_id": "u0061",
       "unit": "Art. 154 Abs. 1 Bst. a und c sowie 3 und 4",
       "concepts": [
         "issuance_and_authorisation",
@@ -389,6 +441,7 @@
       ]
     },
     {
+      "unit_id": "u0062",
       "unit": "Art. 155 Abs. 1 Einleitungssatz",
       "concepts": [
         "market_conduct_and_platforms",

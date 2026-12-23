@@ -34,6 +34,7 @@
   ],
   "tags": [
     {
+      "unit_id": "u0001",
       "unit": "preamble/chapeau",
       "concepts": [
         "scope_and_definitions",
@@ -49,12 +50,14 @@
       ]
     },
     {
+      "unit_id": "u0003",
       "unit": "Provision 1",
       "concepts": [
         "issuance_and_authorisation"
       ]
     },
     {
+      "unit_id": "u0004",
       "unit": "Provision 2",
       "concepts": [
         "scope_and_definitions",
@@ -63,12 +66,14 @@
       ]
     },
     {
+      "unit_id": "u0006",
       "unit": "CHAPTER 1",
       "concepts": [
         "market_conduct_and_platforms"
       ]
     },
     {
+      "unit_id": "u0007",
       "unit": "Provision 3",
       "concepts": [
         "scope_and_definitions",
@@ -79,6 +84,7 @@
       ]
     },
     {
+      "unit_id": "u0008",
       "unit": "Provision 4",
       "concepts": [
         "token_classification",
@@ -86,6 +92,7 @@
       ]
     },
     {
+      "unit_id": "u0009",
       "unit": "Provision 5",
       "concepts": [
         "market_conduct_and_platforms",
@@ -93,6 +100,7 @@
       ]
     },
     {
+      "unit_id": "u0010",
       "unit": "Provision 6",
       "concepts": [
         "issuance_and_authorisation",
@@ -101,6 +109,7 @@
       ]
     },
     {
+      "unit_id": "u0011",
       "unit": "Provision 7",
       "concepts": [
         "scope_and_definitions",
@@ -110,6 +119,7 @@
       ]
     },
     {
+      "unit_id": "u0012",
       "unit": "Provision 8",
       "concepts": [
         "market_conduct_and_platforms",
@@ -117,12 +127,14 @@
       ]
     },
     {
+      "unit_id": "u0013",
       "unit": "Provision 9",
       "concepts": [
         "market_conduct_and_platforms"
       ]
     },
     {
+      "unit_id": "u0014",
       "unit": "Provision 10",
       "concepts": [
         "disclosure_and_reporting",
@@ -130,6 +142,7 @@
       ]
     },
     {
+      "unit_id": "u0015",
       "unit": "Provision 11",
       "concepts": [
         "issuance_and_authorisation",
@@ -138,6 +151,7 @@
       ]
     },
     {
+      "unit_id": "u0016",
       "unit": "Provision 12",
       "concepts": [
         "market_conduct_and_platforms",
@@ -145,6 +159,7 @@
       ]
     },
     {
+      "unit_id": "u0017",
       "unit": "Provision 13",
       "concepts": [
         "token_classification",
@@ -154,6 +169,7 @@
       ]
     },
     {
+      "unit_id": "u0018",
       "unit": "Provision 14",
       "concepts": [
         "issuance_and_authorisation",
@@ -162,18 +178,21 @@
       ]
     },
     {
+      "unit_id": "u0020",
       "unit": "Provision 16",
       "concepts": [
         "market_conduct_and_platforms"
       ]
     },
     {
+      "unit_id": "u0021",
       "unit": "CHAPTER 2",
       "concepts": [
         "market_conduct_and_platforms"
       ]
     },
     {
+      "unit_id": "u0022",
       "unit": "Provision 17",
       "concepts": [
         "scope_and_definitions",
@@ -184,6 +203,7 @@
       ]
     },
     {
+      "unit_id": "u0023",
       "unit": "Provision 18",
       "concepts": [
         "issuance_and_authorisation",
@@ -191,6 +211,7 @@
       ]
     },
     {
+      "unit_id": "u0024",
       "unit": "Provision 19",
       "concepts": [
         "market_conduct_and_platforms",
@@ -199,6 +220,7 @@
       ]
     },
     {
+      "unit_id": "u0025",
       "unit": "Provision 20",
       "concepts": [
         "market_conduct_and_platforms",
@@ -206,6 +228,7 @@
       ]
     },
     {
+      "unit_id": "u0026",
       "unit": "Provision 21",
       "concepts": [
         "market_conduct_and_platforms",
@@ -213,6 +236,7 @@
       ]
     },
     {
+      "unit_id": "u0027",
       "unit": "Provision 22",
       "concepts": [
         "scope_and_definitions",
@@ -223,6 +247,7 @@
       ]
     },
     {
+      "unit_id": "u0028",
       "unit": "Provision 23",
       "concepts": [
         "disclosure_and_reporting",
@@ -230,6 +255,7 @@
       ]
     },
     {
+      "unit_id": "u0029",
       "unit": "Provision 24",
       "concepts": [
         "issuance_and_authorisation",
@@ -240,6 +266,7 @@
       ]
     },
     {
+      "unit_id": "u0030",
       "unit": "Provision 25",
       "concepts": [
         "scope_and_definitions",
@@ -248,12 +275,14 @@
       ]
     },
     {
+      "unit_id": "u0031",
       "unit": "Provision 26",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0032",
       "unit": "Provision 27",
       "concepts": [
         "market_conduct_and_platforms",
@@ -261,12 +290,14 @@
       ]
     },
     {
+      "unit_id": "u0033",
       "unit": "Provision 28",
       "concepts": [
         "market_conduct_and_platforms"
       ]
     },
     {
+      "unit_id": "u0034",
       "unit": "Provision 29",
       "concepts": [
         "scope_and_definitions",
@@ -275,6 +306,7 @@
       ]
     },
     {
+      "unit_id": "u0035",
       "unit": "Provision 30",
       "concepts": [
         "scope_and_definitions",
@@ -284,12 +316,14 @@
       ]
     },
     {
+      "unit_id": "u0036",
       "unit": "Provision 31",
       "concepts": [
         "issuance_and_authorisation"
       ]
     },
     {
+      "unit_id": "u0037",
       "unit": "Provision 32",
       "concepts": [
         "issuance_and_authorisation",
@@ -298,6 +332,7 @@
       ]
     },
     {
+      "unit_id": "u0038",
       "unit": "Provision 33",
       "concepts": [
         "market_conduct_and_platforms",
@@ -305,6 +340,7 @@
       ]
     },
     {
+      "unit_id": "u0039",
       "unit": "Provision 34",
       "concepts": [
         "prudential_and_risk",
@@ -313,12 +349,14 @@
       ]
     },
     {
+      "unit_id": "u0041",
       "unit": "Provision 35",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0043",
       "unit": "Provision 37",
       "concepts": [
         "market_conduct_and_platforms",
@@ -326,12 +364,14 @@
       ]
     },
     {
+      "unit_id": "u0044",
       "unit": "Provision 38",
       "concepts": [
         "issuance_and_authorisation"
       ]
     },
     {
+      "unit_id": "u0047",
       "unit": "Provision 40",
       "concepts": [
         "token_classification",
@@ -343,6 +383,7 @@
       ]
     },
     {
+      "unit_id": "u0049",
       "unit": "Provision 98",
       "concepts": [
         "token_classification",
@@ -351,12 +392,14 @@
       ]
     },
     {
+      "unit_id": "u0050",
       "unit": "Provision 99",
       "concepts": [
         "custody_and_safeguarding"
       ]
     },
     {
+      "unit_id": "u0052",
       "unit": "Provision 41",
       "concepts": [
         "scope_and_definitions",
@@ -368,6 +411,7 @@
       ]
     },
     {
+      "unit_id": "u0054",
       "unit": "Provision 42",
       "concepts": [
         "scope_and_definitions",
@@ -380,6 +424,7 @@
       ]
     },
     {
+      "unit_id": "u0056",
       "unit": "Provision 43",
       "concepts": [
         "scope_and_definitions",
@@ -390,6 +435,7 @@
       ]
     },
     {
+      "unit_id": "u0057",
       "unit": "Provision 44",
       "concepts": [
         "token_classification",
@@ -399,6 +445,7 @@
       ]
     },
     {
+      "unit_id": "u0058",
       "unit": "Provision 45",
       "concepts": [
         "token_classification",
@@ -406,6 +453,7 @@
       ]
     },
     {
+      "unit_id": "u0059",
       "unit": "Provision 46",
       "concepts": [
         "scope_and_definitions",
@@ -417,6 +465,7 @@
       ]
     },
     {
+      "unit_id": "u0060",
       "unit": "Provision 47",
       "concepts": [
         "token_classification",
@@ -427,6 +476,7 @@
       ]
     },
     {
+      "unit_id": "u0061",
       "unit": "Provision 48",
       "concepts": [
         "issuance_and_authorisation",
@@ -437,12 +487,14 @@
       ]
     },
     {
+      "unit_id": "u0062",
       "unit": "Provision 49",
       "concepts": [
         "enforcement_and_penalties"
       ]
     },
     {
+      "unit_id": "u0063",
       "unit": "Provision 4",
       "concepts": [
         "scope_and_definitions",
@@ -450,6 +502,7 @@
       ]
     },
     {
+      "unit_id": "u0064",
       "unit": "Provision 50",
       "concepts": [
         "scope_and_definitions",
@@ -457,30 +510,35 @@
       ]
     },
     {
+      "unit_id": "u0067",
       "unit": "Provision 51",
       "concepts": [
         "scope_and_definitions"
       ]
     },
     {
+      "unit_id": "u0073",
       "unit": "Provision 55",
       "concepts": [
         "scope_and_definitions"
       ]
     },
     {
+      "unit_id": "u0074",
       "unit": "Provision 56",
       "concepts": [
         "issuance_and_authorisation"
       ]
     },
     {
+      "unit_id": "u0076",
       "unit": "Provision 58",
       "concepts": [
         "issuance_and_authorisation"
       ]
     },
     {
+      "unit_id": "u0079",
       "unit": "Provision 61",
       "concepts": [
         "issuance_and_authorisation",
@@ -488,12 +546,14 @@
       ]
     },
     {
+      "unit_id": "u0080",
       "unit": "Provision 62",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0085",
       "unit": "Provision 65",
       "concepts": [
         "supervision_and_perimeter",
@@ -501,24 +561,28 @@
       ]
     },
     {
+      "unit_id": "u0090",
       "unit": "Provision 2",
       "concepts": [
         "issuance_and_authorisation"
       ]
     },
     {
+      "unit_id": "u0091",
       "unit": "Provision 3",
       "concepts": [
         "issuance_and_authorisation"
       ]
     },
     {
+      "unit_id": "u0092",
       "unit": "Provision 4",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0093",
       "unit": "Provision 5",
       "concepts": [
         "token_classification",
@@ -526,18 +590,21 @@
       ]
     },
     {
+      "unit_id": "u0094",
       "unit": "Provision 6",
       "concepts": [
         "market_conduct_and_platforms"
       ]
     },
     {
+      "unit_id": "u0098",
       "unit": "Provision 9",
       "concepts": [
         "issuance_and_authorisation"
       ]
     },
     {
+      "unit_id": "u0103",
       "unit": "Provision 1",
       "concepts": [
         "market_conduct_and_platforms",
@@ -545,12 +612,14 @@
       ]
     },
     {
+      "unit_id": "u0104",
       "unit": "Provision 2",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0105",
       "unit": "Provision 3",
       "concepts": [
         "issuance_and_authorisation",
@@ -559,18 +628,21 @@
       ]
     },
     {
+      "unit_id": "u0106",
       "unit": "Provision 4",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0107",
       "unit": "Provision 5",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0108",
       "unit": "Provision 6",
       "concepts": [
         "disclosure_and_reporting",
@@ -578,12 +650,14 @@
       ]
     },
     {
+      "unit_id": "u0111",
       "unit": "Provision 8",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0112",
       "unit": "Provision 9",
       "concepts": [
         "scope_and_definitions",

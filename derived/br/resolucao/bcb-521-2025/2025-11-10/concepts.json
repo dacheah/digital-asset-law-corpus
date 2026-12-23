@@ -32,6 +32,7 @@
   ],
   "tags": [
     {
+      "unit_id": "u0001",
       "unit": "preamble/chapeau",
       "concepts": [
         "issuance_and_authorisation",
@@ -39,6 +40,7 @@
       ]
     },
     {
+      "unit_id": "u0002",
       "unit": "Art. 1º A Resolução BCB nº 277, de 31 de dezembro de 2022, publicada no Diário Oficial da União de 31 de dezembro de 2022, passa a vigorar com as seguintes alterações: “Art. 1º ................................................................................................................................... .................................................................................................................................................",
       "concepts": [
         "token_classification",
@@ -50,6 +52,7 @@
       ]
     },
     {
+      "unit_id": "u0003",
       "unit": "Art. 76-A. Está incluída no mercado de câmbio a prestação de serviços de ativos virtuais que compreenda as seguintes atividades ou operações:",
       "concepts": [
         "scope_and_definitions",
@@ -62,6 +65,7 @@
       ]
     },
     {
+      "unit_id": "u0006",
       "unit": "Art. 4º A Resolução BCB nº 278, de 31 de dezembro de 2022, publicada no Diário Oficial da União de 31 de dezembro de 2022, passa a vigorar com as seguintes alterações: “Art. 1º ................................................................................................................................... .................................................................................................................................................",
       "concepts": [
         "scope_and_definitions",
@@ -69,6 +73,7 @@
       ]
     },
     {
+      "unit_id": "u0008",
       "unit": "Art. 6º Esta Resolução entra em vigor:",
       "concepts": [
         "token_classification",

@@ -33,6 +33,7 @@
   ],
   "tags": [
     {
+      "unit_id": "u0001",
       "unit": "preamble/chapeau",
       "concepts": [
         "token_classification",
@@ -45,6 +46,7 @@
       ]
     },
     {
+      "unit_id": "u0002",
       "unit": "Article 1",
       "concepts": [
         "scope_and_definitions",
@@ -53,6 +55,7 @@
       ]
     },
     {
+      "unit_id": "u0003",
       "unit": "Article 2",
       "concepts": [
         "token_classification",
@@ -60,6 +63,7 @@
       ]
     },
     {
+      "unit_id": "u0004",
       "unit": "Article 35(3) of Regulation (EU) 2023/1114 taking due account of the views expressed by the relevant issuer.",
       "concepts": [
         "token_classification",
@@ -69,6 +73,7 @@
       ]
     },
     {
+      "unit_id": "u0005",
       "unit": "Article 3",
       "concepts": [
         "token_classification",
@@ -76,6 +81,7 @@
       ]
     },
     {
+      "unit_id": "u0006",
       "unit": "Article 4",
       "concepts": [
         "token_classification",
@@ -83,6 +89,7 @@
       ]
     },
     {
+      "unit_id": "u0007",
       "unit": "Article 34(1), (8) and (10) and Articles 36 to 39 of Regulation (EU) 2023/1114 within the following 12 months by",
       "concepts": [
         "token_classification",
@@ -94,6 +101,7 @@
       ]
     },
     {
+      "unit_id": "u0008",
       "unit": "Article 5",
       "concepts": [
         "token_classification",
@@ -104,6 +112,7 @@
       ]
     },
     {
+      "unit_id": "u0009",
       "unit": "Article 6",
       "concepts": [
         "token_classification",
@@ -113,6 +122,7 @@
       ]
     },
     {
+      "unit_id": "u0010",
       "unit": "Article 7",
       "concepts": [
         "token_classification",
@@ -121,6 +131,7 @@
       ]
     },
     {
+      "unit_id": "u0011",
       "unit": "Article 8",
       "concepts": [
         "token_classification",
@@ -129,6 +140,7 @@
       ]
     },
     {
+      "unit_id": "u0012",
       "unit": "Article 9",
       "concepts": [
         "token_classification",
@@ -136,6 +148,7 @@
       ]
     },
     {
+      "unit_id": "u0013",
       "unit": "Article 10",
       "concepts": [
         "token_classification",
@@ -148,6 +161,7 @@
       ]
     },
     {
+      "unit_id": "u0014",
       "unit": "Article 11",
       "concepts": [
         "supervision_and_perimeter",

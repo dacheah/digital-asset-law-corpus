@@ -34,6 +34,7 @@
   ],
   "tags": [
     {
+      "unit_id": "u0001",
       "unit": "preamble/chapeau",
       "concepts": [
         "scope_and_definitions",
@@ -50,6 +51,7 @@
       ]
     },
     {
+      "unit_id": "u0002",
       "unit": "Article 1",
       "concepts": [
         "token_classification",
@@ -61,6 +63,7 @@
       ]
     },
     {
+      "unit_id": "u0003",
       "unit": "Article 2",
       "concepts": [
         "scope_and_definitions",
@@ -72,6 +75,7 @@
       ]
     },
     {
+      "unit_id": "u0004",
       "unit": "Article 3",
       "concepts": [
         "scope_and_definitions",
@@ -86,6 +90,7 @@
       ]
     },
     {
+      "unit_id": "u0005",
       "unit": "Article 4",
       "concepts": [
         "scope_and_definitions",
@@ -98,6 +103,7 @@
       ]
     },
     {
+      "unit_id": "u0006",
       "unit": "Article 5",
       "concepts": [
         "token_classification",
@@ -105,6 +111,7 @@
       ]
     },
     {
+      "unit_id": "u0007",
       "unit": "Article 6",
       "concepts": [
         "token_classification",
@@ -115,6 +122,7 @@
       ]
     },
     {
+      "unit_id": "u0008",
       "unit": "Article 7",
       "concepts": [
         "token_classification",
@@ -126,6 +134,7 @@
       ]
     },
     {
+      "unit_id": "u0009",
       "unit": "Article 8",
       "concepts": [
         "scope_and_definitions",
@@ -136,6 +145,7 @@
       ]
     },
     {
+      "unit_id": "u0010",
       "unit": "Article 9",
       "concepts": [
         "token_classification",
@@ -144,6 +154,7 @@
       ]
     },
     {
+      "unit_id": "u0011",
       "unit": "Article 10",
       "concepts": [
         "token_classification",
@@ -151,6 +162,7 @@
       ]
     },
     {
+      "unit_id": "u0012",
       "unit": "Article 11",
       "concepts": [
         "token_classification",
@@ -159,6 +171,7 @@
       ]
     },
     {
+      "unit_id": "u0013",
       "unit": "Article 12",
       "concepts": [
         "scope_and_definitions",
@@ -168,6 +181,7 @@
       ]
     },
     {
+      "unit_id": "u0014",
       "unit": "Article 13",
       "concepts": [
         "token_classification",
@@ -176,6 +190,7 @@
       ]
     },
     {
+      "unit_id": "u0015",
       "unit": "Article 14",
       "concepts": [
         "token_classification",
@@ -184,6 +199,7 @@
       ]
     },
     {
+      "unit_id": "u0016",
       "unit": "Article 15",
       "concepts": [
         "token_classification",
@@ -193,6 +209,7 @@
       ]
     },
     {
+      "unit_id": "u0017",
       "unit": "Article 16",
       "concepts": [
         "token_classification",
@@ -202,6 +219,7 @@
       ]
     },
     {
+      "unit_id": "u0018",
       "unit": "Article 17",
       "concepts": [
         "scope_and_definitions",
@@ -214,6 +232,7 @@
       ]
     },
     {
+      "unit_id": "u0019",
       "unit": "Article 18",
       "concepts": [
         "scope_and_definitions",
@@ -228,6 +247,7 @@
       ]
     },
     {
+      "unit_id": "u0020",
       "unit": "Article 19",
       "concepts": [
         "token_classification",
@@ -239,6 +259,7 @@
       ]
     },
     {
+      "unit_id": "u0021",
       "unit": "Article 20",
       "concepts": [
         "token_classification",
@@ -247,6 +268,7 @@
       ]
     },
     {
+      "unit_id": "u0022",
       "unit": "Article 21",
       "concepts": [
         "token_classification",
@@ -256,6 +278,7 @@
       ]
     },
     {
+      "unit_id": "u0023",
       "unit": "Article 22",
       "concepts": [
         "token_classification",
@@ -267,6 +290,7 @@
       ]
     },
     {
+      "unit_id": "u0024",
       "unit": "Article 23",
       "concepts": [
         "token_classification",
@@ -275,6 +299,7 @@
       ]
     },
     {
+      "unit_id": "u0025",
       "unit": "Article 24",
       "concepts": [
         "token_classification",
@@ -284,6 +309,7 @@
       ]
     },
     {
+      "unit_id": "u0026",
       "unit": "Article 25",
       "concepts": [
         "token_classification",
@@ -297,6 +323,7 @@
       ]
     },
     {
+      "unit_id": "u0027",
       "unit": "Article 26",
       "concepts": [
         "token_classification",
@@ -306,6 +333,7 @@
       ]
     },
     {
+      "unit_id": "u0028",
       "unit": "Article 27",
       "concepts": [
         "token_classification",
@@ -314,6 +342,7 @@
       ]
     },
     {
+      "unit_id": "u0029",
       "unit": "Article 28",
       "concepts": [
         "token_classification",
@@ -323,6 +352,7 @@
       ]
     },
     {
+      "unit_id": "u0030",
       "unit": "Article 29",
       "concepts": [
         "token_classification",
@@ -333,6 +363,7 @@
       ]
     },
     {
+      "unit_id": "u0031",
       "unit": "Article 30",
       "concepts": [
         "token_classification",
@@ -342,6 +373,7 @@
       ]
     },
     {
+      "unit_id": "u0032",
       "unit": "Article 31",
       "concepts": [
         "token_classification",
@@ -350,6 +382,7 @@
       ]
     },
     {
+      "unit_id": "u0033",
       "unit": "Article 32",
       "concepts": [
         "token_classification",
@@ -360,6 +393,7 @@
       ]
     },
     {
+      "unit_id": "u0034",
       "unit": "Article 33",
       "concepts": [
         "token_classification",
@@ -367,6 +401,7 @@
       ]
     },
     {
+      "unit_id": "u0035",
       "unit": "Article 34",
       "concepts": [
         "token_classification",
@@ -382,6 +417,7 @@
       ]
     },
     {
+      "unit_id": "u0036",
       "unit": "Article 35",
       "concepts": [
         "token_classification",
@@ -392,6 +428,7 @@
       ]
     },
     {
+      "unit_id": "u0037",
       "unit": "Article 36",
       "concepts": [
         "token_classification",
@@ -405,6 +442,7 @@
       ]
     },
     {
+      "unit_id": "u0038",
       "unit": "Article 37",
       "concepts": [
         "scope_and_definitions",
@@ -418,6 +456,7 @@
       ]
     },
     {
+      "unit_id": "u0039",
       "unit": "Article 38",
       "concepts": [
         "token_classification",
@@ -430,6 +469,7 @@
       ]
     },
     {
+      "unit_id": "u0040",
       "unit": "Article 39",
       "concepts": [
         "token_classification",
@@ -441,6 +481,7 @@
       ]
     },
     {
+      "unit_id": "u0041",
       "unit": "Article 40",
       "concepts": [
         "token_classification",
@@ -448,6 +489,7 @@
       ]
     },
     {
+      "unit_id": "u0042",
       "unit": "Article 41",
       "concepts": [
         "token_classification",
@@ -457,6 +499,7 @@
       ]
     },
     {
+      "unit_id": "u0043",
       "unit": "Article 42",
       "concepts": [
         "token_classification",
@@ -466,6 +509,7 @@
       ]
     },
     {
+      "unit_id": "u0044",
       "unit": "Article 43",
       "concepts": [
         "token_classification",
@@ -478,6 +522,7 @@
       ]
     },
     {
+      "unit_id": "u0045",
       "unit": "Article 44",
       "concepts": [
         "token_classification",
@@ -486,6 +531,7 @@
       ]
     },
     {
+      "unit_id": "u0046",
       "unit": "Article 45",
       "concepts": [
         "scope_and_definitions",
@@ -499,6 +545,7 @@
       ]
     },
     {
+      "unit_id": "u0047",
       "unit": "Article 46",
       "concepts": [
         "token_classification",
@@ -509,6 +556,7 @@
       ]
     },
     {
+      "unit_id": "u0048",
       "unit": "Article 47",
       "concepts": [
         "token_classification",
@@ -521,6 +569,7 @@
       ]
     },
     {
+      "unit_id": "u0049",
       "unit": "Article 48",
       "concepts": [
         "scope_and_definitions",
@@ -530,6 +579,7 @@
       ]
     },
     {
+      "unit_id": "u0050",
       "unit": "Article 49",
       "concepts": [
         "scope_and_definitions",
@@ -539,6 +589,7 @@
       ]
     },
     {
+      "unit_id": "u0051",
       "unit": "Article 50",
       "concepts": [
         "token_classification",
@@ -546,6 +597,7 @@
       ]
     },
     {
+      "unit_id": "u0052",
       "unit": "Article 51",
       "concepts": [
         "token_classification",
@@ -557,6 +609,7 @@
       ]
     },
     {
+      "unit_id": "u0053",
       "unit": "Article 52",
       "concepts": [
         "token_classification",
@@ -566,6 +619,7 @@
       ]
     },
     {
+      "unit_id": "u0054",
       "unit": "Article 53",
       "concepts": [
         "token_classification",
@@ -576,6 +630,7 @@
       ]
     },
     {
+      "unit_id": "u0055",
       "unit": "Article 54",
       "concepts": [
         "token_classification",
@@ -585,6 +640,7 @@
       ]
     },
     {
+      "unit_id": "u0056",
       "unit": "Article 55",
       "concepts": [
         "scope_and_definitions",
@@ -595,6 +651,7 @@
       ]
     },
     {
+      "unit_id": "u0057",
       "unit": "Article 56",
       "concepts": [
         "token_classification",
@@ -605,6 +662,7 @@
       ]
     },
     {
+      "unit_id": "u0058",
       "unit": "Article 57",
       "concepts": [
         "token_classification",
@@ -613,6 +671,7 @@
       ]
     },
     {
+      "unit_id": "u0059",
       "unit": "Article 58",
       "concepts": [
         "scope_and_definitions",
@@ -624,6 +683,7 @@
       ]
     },
     {
+      "unit_id": "u0060",
       "unit": "Article 59",
       "concepts": [
         "issuance_and_authorisation",
@@ -632,6 +692,7 @@
       ]
     },
     {
+      "unit_id": "u0061",
       "unit": "Article 60",
       "concepts": [
         "token_classification",
@@ -644,6 +705,7 @@
       ]
     },
     {
+      "unit_id": "u0062",
       "unit": "Article 61",
       "concepts": [
         "scope_and_definitions",
@@ -652,6 +714,7 @@
       ]
     },
     {
+      "unit_id": "u0063",
       "unit": "Article 62",
       "concepts": [
         "token_classification",
@@ -665,6 +728,7 @@
       ]
     },
     {
+      "unit_id": "u0064",
       "unit": "Article 63",
       "concepts": [
         "issuance_and_authorisation",
@@ -675,6 +739,7 @@
       ]
     },
     {
+      "unit_id": "u0065",
       "unit": "Article 64",
       "concepts": [
         "issuance_and_authorisation",
@@ -683,12 +748,14 @@
       ]
     },
     {
+      "unit_id": "u0066",
       "unit": "Article 65",
       "concepts": [
         "issuance_and_authorisation"
       ]
     },
     {
+      "unit_id": "u0067",
       "unit": "Article 66",
       "concepts": [
         "market_conduct_and_platforms",
@@ -696,6 +763,7 @@
       ]
     },
     {
+      "unit_id": "u0068",
       "unit": "Article 67",
       "concepts": [
         "issuance_and_authorisation",
@@ -706,6 +774,7 @@
       ]
     },
     {
+      "unit_id": "u0069",
       "unit": "Article 68",
       "concepts": [
         "custody_and_safeguarding",
@@ -715,6 +784,7 @@
       ]
     },
     {
+      "unit_id": "u0071",
       "unit": "Article 70",
       "concepts": [
         "token_classification",
@@ -723,12 +793,14 @@
       ]
     },
     {
+      "unit_id": "u0072",
       "unit": "Article 71",
       "concepts": [
         "supervision_and_perimeter"
       ]
     },
     {
+      "unit_id": "u0073",
       "unit": "Article 72",
       "concepts": [
         "supervision_and_perimeter",
@@ -736,6 +808,7 @@
       ]
     },
     {
+      "unit_id": "u0074",
       "unit": "Article 73",
       "concepts": [
         "issuance_and_authorisation",
@@ -745,6 +818,7 @@
       ]
     },
     {
+      "unit_id": "u0076",
       "unit": "Article 75",
       "concepts": [
         "token_classification",
@@ -755,6 +829,7 @@
       ]
     },
     {
+      "unit_id": "u0077",
       "unit": "Article 76",
       "concepts": [
         "scope_and_definitions",
@@ -769,12 +844,14 @@
       ]
     },
     {
+      "unit_id": "u0078",
       "unit": "Article 77",
       "concepts": [
         "market_conduct_and_platforms"
       ]
     },
     {
+      "unit_id": "u0079",
       "unit": "Article 78",
       "concepts": [
         "custody_and_safeguarding",
@@ -782,6 +859,7 @@
       ]
     },
     {
+      "unit_id": "u0080",
       "unit": "Article 79",
       "concepts": [
         "issuance_and_authorisation",
@@ -790,12 +868,14 @@
       ]
     },
     {
+      "unit_id": "u0081",
       "unit": "Article 80",
       "concepts": [
         "market_conduct_and_platforms"
       ]
     },
     {
+      "unit_id": "u0082",
       "unit": "Article 81",
       "concepts": [
         "issuance_and_authorisation",
@@ -805,12 +885,14 @@
       ]
     },
     {
+      "unit_id": "u0083",
       "unit": "Article 82",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0084",
       "unit": "Article 83",
       "concepts": [
         "issuance_and_authorisation",
@@ -820,6 +902,7 @@
       ]
     },
     {
+      "unit_id": "u0085",
       "unit": "Article 84",
       "concepts": [
         "supervision_and_perimeter",
@@ -827,6 +910,7 @@
       ]
     },
     {
+      "unit_id": "u0086",
       "unit": "Article 85",
       "concepts": [
         "issuance_and_authorisation",
@@ -835,6 +919,7 @@
       ]
     },
     {
+      "unit_id": "u0087",
       "unit": "Article 86",
       "concepts": [
         "scope_and_definitions",
@@ -842,6 +927,7 @@
       ]
     },
     {
+      "unit_id": "u0088",
       "unit": "Article 87",
       "concepts": [
         "issuance_and_authorisation",
@@ -849,6 +935,7 @@
       ]
     },
     {
+      "unit_id": "u0089",
       "unit": "Article 88",
       "concepts": [
         "issuance_and_authorisation",
@@ -858,6 +945,7 @@
       ]
     },
     {
+      "unit_id": "u0090",
       "unit": "Article 89",
       "concepts": [
         "scope_and_definitions",
@@ -868,6 +956,7 @@
       ]
     },
     {
+      "unit_id": "u0091",
       "unit": "Article 90",
       "concepts": [
         "disclosure_and_reporting",
@@ -875,6 +964,7 @@
       ]
     },
     {
+      "unit_id": "u0092",
       "unit": "Article 91",
       "concepts": [
         "market_conduct_and_platforms",
@@ -883,6 +973,7 @@
       ]
     },
     {
+      "unit_id": "u0093",
       "unit": "Article 92",
       "concepts": [
         "market_conduct_and_platforms",
@@ -892,6 +983,7 @@
       ]
     },
     {
+      "unit_id": "u0095",
       "unit": "Article 94",
       "concepts": [
         "token_classification",
@@ -903,6 +995,7 @@
       ]
     },
     {
+      "unit_id": "u0096",
       "unit": "Article 95",
       "concepts": [
         "scope_and_definitions",
@@ -914,6 +1007,7 @@
       ]
     },
     {
+      "unit_id": "u0097",
       "unit": "Article 96",
       "concepts": [
         "market_conduct_and_platforms",
@@ -921,6 +1015,7 @@
       ]
     },
     {
+      "unit_id": "u0098",
       "unit": "Article 97",
       "concepts": [
         "scope_and_definitions",
@@ -929,6 +1024,7 @@
       ]
     },
     {
+      "unit_id": "u0099",
       "unit": "Article 98",
       "concepts": [
         "token_classification",
@@ -938,12 +1034,14 @@
       ]
     },
     {
+      "unit_id": "u0100",
       "unit": "Article 99",
       "concepts": [
         "supervision_and_perimeter"
       ]
     },
     {
+      "unit_id": "u0101",
       "unit": "Article 100",
       "concepts": [
         "scope_and_definitions",
@@ -953,6 +1051,7 @@
       ]
     },
     {
+      "unit_id": "u0103",
       "unit": "Article 102",
       "concepts": [
         "scope_and_definitions",
@@ -963,6 +1062,7 @@
       ]
     },
     {
+      "unit_id": "u0104",
       "unit": "Article 103",
       "concepts": [
         "token_classification",
@@ -971,6 +1071,7 @@
       ]
     },
     {
+      "unit_id": "u0105",
       "unit": "Article 104",
       "concepts": [
         "token_classification",
@@ -979,6 +1080,7 @@
       ]
     },
     {
+      "unit_id": "u0106",
       "unit": "Article 105",
       "concepts": [
         "token_classification",
@@ -988,12 +1090,14 @@
       ]
     },
     {
+      "unit_id": "u0107",
       "unit": "Article 106",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0108",
       "unit": "Article 107",
       "concepts": [
         "market_conduct_and_platforms",
@@ -1003,6 +1107,7 @@
       ]
     },
     {
+      "unit_id": "u0109",
       "unit": "Article 108",
       "concepts": [
         "token_classification",
@@ -1011,6 +1116,7 @@
       ]
     },
     {
+      "unit_id": "u0110",
       "unit": "Article 109",
       "concepts": [
         "token_classification",
@@ -1020,6 +1126,7 @@
       ]
     },
     {
+      "unit_id": "u0111",
       "unit": "Article 110",
       "concepts": [
         "issuance_and_authorisation",
@@ -1028,6 +1135,7 @@
       ]
     },
     {
+      "unit_id": "u0112",
       "unit": "Article 111",
       "concepts": [
         "issuance_and_authorisation",
@@ -1036,6 +1144,7 @@
       ]
     },
     {
+      "unit_id": "u0113",
       "unit": "Article 112",
       "concepts": [
         "supervision_and_perimeter",
@@ -1043,12 +1152,14 @@
       ]
     },
     {
+      "unit_id": "u0114",
       "unit": "Article 113",
       "concepts": [
         "issuance_and_authorisation"
       ]
     },
     {
+      "unit_id": "u0115",
       "unit": "Article 114",
       "concepts": [
         "disclosure_and_reporting",
@@ -1056,6 +1167,7 @@
       ]
     },
     {
+      "unit_id": "u0116",
       "unit": "Article 115",
       "concepts": [
         "disclosure_and_reporting",
@@ -1063,6 +1175,7 @@
       ]
     },
     {
+      "unit_id": "u0117",
       "unit": "Article 116",
       "concepts": [
         "scope_and_definitions",
@@ -1073,6 +1186,7 @@
       ]
     },
     {
+      "unit_id": "u0118",
       "unit": "Article 117",
       "concepts": [
         "token_classification",
@@ -1081,12 +1195,14 @@
       ]
     },
     {
+      "unit_id": "u0119",
       "unit": "Article 118",
       "concepts": [
         "supervision_and_perimeter"
       ]
     },
     {
+      "unit_id": "u0120",
       "unit": "Article 119",
       "concepts": [
         "token_classification",
@@ -1099,6 +1215,7 @@
       ]
     },
     {
+      "unit_id": "u0121",
       "unit": "Article 120",
       "concepts": [
         "token_classification",
@@ -1109,6 +1226,7 @@
       ]
     },
     {
+      "unit_id": "u0122",
       "unit": "Article 121",
       "concepts": [
         "issuance_and_authorisation",
@@ -1116,6 +1234,7 @@
       ]
     },
     {
+      "unit_id": "u0123",
       "unit": "Article 122",
       "concepts": [
         "token_classification",
@@ -1128,6 +1247,7 @@
       ]
     },
     {
+      "unit_id": "u0124",
       "unit": "Article 123",
       "concepts": [
         "scope_and_definitions",
@@ -1139,6 +1259,7 @@
       ]
     },
     {
+      "unit_id": "u0125",
       "unit": "Article 124",
       "concepts": [
         "token_classification",
@@ -1149,6 +1270,7 @@
       ]
     },
     {
+      "unit_id": "u0126",
       "unit": "Article 125",
       "concepts": [
         "token_classification",
@@ -1161,6 +1283,7 @@
       ]
     },
     {
+      "unit_id": "u0127",
       "unit": "Article 126",
       "concepts": [
         "scope_and_definitions",
@@ -1170,6 +1293,7 @@
       ]
     },
     {
+      "unit_id": "u0128",
       "unit": "Article 127",
       "concepts": [
         "supervision_and_perimeter",
@@ -1178,6 +1302,7 @@
       ]
     },
     {
+      "unit_id": "u0129",
       "unit": "Article 128",
       "concepts": [
         "token_classification",
@@ -1186,6 +1311,7 @@
       ]
     },
     {
+      "unit_id": "u0130",
       "unit": "Article 129",
       "concepts": [
         "scope_and_definitions",
@@ -1193,6 +1319,7 @@
       ]
     },
     {
+      "unit_id": "u0131",
       "unit": "Article 130",
       "concepts": [
         "token_classification",
@@ -1205,6 +1332,7 @@
       ]
     },
     {
+      "unit_id": "u0132",
       "unit": "Article 131",
       "concepts": [
         "token_classification",
@@ -1214,12 +1342,14 @@
       ]
     },
     {
+      "unit_id": "u0133",
       "unit": "Article 132",
       "concepts": [
         "enforcement_and_penalties"
       ]
     },
     {
+      "unit_id": "u0134",
       "unit": "Article 133",
       "concepts": [
         "supervision_and_perimeter",
@@ -1228,6 +1358,7 @@
       ]
     },
     {
+      "unit_id": "u0135",
       "unit": "Article 134",
       "concepts": [
         "token_classification",
@@ -1237,6 +1368,7 @@
       ]
     },
     {
+      "unit_id": "u0137",
       "unit": "Article 136",
       "concepts": [
         "supervision_and_perimeter",
@@ -1244,6 +1376,7 @@
       ]
     },
     {
+      "unit_id": "u0138",
       "unit": "Article 137",
       "concepts": [
         "token_classification",
@@ -1254,6 +1387,7 @@
       ]
     },
     {
+      "unit_id": "u0139",
       "unit": "Article 138",
       "concepts": [
         "scope_and_definitions",
@@ -1263,6 +1397,7 @@
       ]
     },
     {
+      "unit_id": "u0140",
       "unit": "Article 139",
       "concepts": [
         "supervision_and_perimeter",
@@ -1271,6 +1406,7 @@
       ]
     },
     {
+      "unit_id": "u0141",
       "unit": "Article 140",
       "concepts": [
         "scope_and_definitions",
@@ -1285,6 +1421,7 @@
       ]
     },
     {
+      "unit_id": "u0142",
       "unit": "Article 141",
       "concepts": [
         "token_classification",
@@ -1299,6 +1436,7 @@
       ]
     },
     {
+      "unit_id": "u0143",
       "unit": "Article 142",
       "concepts": [
         "token_classification",
@@ -1308,6 +1446,7 @@
       ]
     },
     {
+      "unit_id": "u0144",
       "unit": "Article 143",
       "concepts": [
         "scope_and_definitions",
@@ -1318,6 +1457,7 @@
       ]
     },
     {
+      "unit_id": "u0145",
       "unit": "Article 144",
       "concepts": [
         "scope_and_definitions",
@@ -1325,6 +1465,7 @@
       ]
     },
     {
+      "unit_id": "u0146",
       "unit": "Article 145",
       "concepts": [
         "scope_and_definitions",
@@ -1334,6 +1475,7 @@
       ]
     },
     {
+      "unit_id": "u0147",
       "unit": "Article 146",
       "concepts": [
         "token_classification",
@@ -1341,12 +1483,14 @@
       ]
     },
     {
+      "unit_id": "u0149",
       "unit": "Article 148",
       "concepts": [
         "supervision_and_perimeter"
       ]
     },
     {
+      "unit_id": "u0150",
       "unit": "Article 149",
       "concepts": [
         "scope_and_definitions",
@@ -1357,6 +1501,7 @@
       ]
     },
     {
+      "unit_id": "u0151",
       "unit": "Part C: Information about the operator of the trading platform in cases where it draws up the crypto-asset white paper 1. Name; 2. Legal form; 3. Registered address and head office, where different; 4. Date of the registration; 5. Legal entity identifier or another identifier required pursuant to applicable national law; 6. Where applicable, the name of the parent company; 7. The reason why that operator drew up the crypto-asset white paper; 8. Identity, business addresses and functions of persons that are members of the management body of the operator; 9. Business or professional activity of the operator and, where applicable, of its parent company. Part D: Information about the crypto-asset project 1. Name of the crypto-asset project and of the crypto-assets, if different from the name of the offeror or person seeking admission to trading, and abbreviation or ticker handler; 2. A brief description of the crypto-asset project; 3. Details of all natural or legal persons (including business addresses or domicile of the company) involved in the implementation of the crypto-asset project, such as advisors, development team and crypto-asset service providers; 4. Where the crypto-asset project concerns utility tokens, key features of the goods or services to be developed; 5. Information about the crypto-asset project, especially past and future milestones of the project and, where applicable, resources already allocated to the project; 6. Where applicable, planned use of any funds or other crypto-assets collected. Part E: Information about the offer to the public of crypto-assets or their admission to trading 1.",
       "concepts": [
         "token_classification",
@@ -1369,6 +1514,7 @@
       ]
     },
     {
+      "unit_id": "u0152",
       "unit": "Part D: Information on the rights and obligations attached to the asset-referenced token 1.",
       "concepts": [
         "token_classification",
@@ -1381,6 +1527,7 @@
       ]
     },
     {
+      "unit_id": "u0153",
       "unit": "Part C: Information about the offer to the public of the e-money token or its admission to trading 1. Indication as to whether the crypto-asset white paper concerns an offer to the public of the e-money token or its admission to trading; 2. Where applicable, the total number of units of the e-money token to be offered to the public or admitted to trading; 3. Where applicable, name of the trading platforms for crypto-assets where the admission to trading of the e-money token is sought; 4. The law applicable to the offer to the public of the e-money token, as well as the competent court. Part D: Information on the rights and obligations attached to e-money tokens 1. A detailed description of the rights and obligations, if any, that the holder of the e-money token has, including the right of redemption at par value as well as the procedure and conditions for the exercise of those rights; 2. A description of the conditions under which the rights and obligations may be modified; 3. A description of the rights of the holders when the issuer is not able to fulfil its obligations, including in insolvency; 4. A description of rights in the context of the implementation of the recovery plan; 5. A description of rights in the context of the implementation of the redemption plan; 6. The contact details for submitting complaints and description of the complaints-handling procedures and any dispute resolution mechanism or redress procedure established by the issuer of the e-money token; 7. Where applicable, a description of protection schemes protecting the value of the crypto-asset and of compensation schemes; 8. The law applicable to the e-money token as well as the competent court. Part E: Information on the underlying technology 1. Information on the technology used, including distributed ledger technology, as well as the protocols and technical standards used, allowing for the holding, storing and transfer of e-money tokens; 2. Information about the technical requirements that the purchaser has to fulfil to gain control over the e-money token; 3. The consensus mechanism, where applicable; 4. Incentive mechanisms to secure transactions and any fees applicable; 5. Where the e-money token is issued, transferred and stored using distributed ledger technology that is operated by the issuer or a third-party acting on its behalf, a detailed description of the functioning of such distributed ledger technology; 6. Information on the audit outcome of the technology used, if such an audit was conducted. Part F: Information on the risks 1. Description of the risks associated with the issuer of the e-money token; 2. Description of the risks associated with the e-money token; 3. Description of the risks associated with the technology used as well as mitigation measures, if any.",
       "concepts": [
         "token_classification",

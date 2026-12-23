@@ -33,12 +33,14 @@
   ],
   "tags": [
     {
+      "unit_id": "u0001",
       "unit": "preamble/chapeau",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0002",
       "unit": "Art. 1",
       "concepts": [
         "token_classification",
@@ -46,6 +48,7 @@
       ]
     },
     {
+      "unit_id": "u0003",
       "unit": "Art. 2",
       "concepts": [
         "scope_and_definitions",
@@ -55,48 +58,56 @@
       ]
     },
     {
+      "unit_id": "u0004",
       "unit": "Art. 3",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0005",
       "unit": "Art. 4",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0006",
       "unit": "Art. 5",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0007",
       "unit": "Art. 6",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0008",
       "unit": "Art. 7",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0009",
       "unit": "Art. 8",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0010",
       "unit": "Art. 9",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0011",
       "unit": "Art. 10",
       "concepts": [
         "token_classification",
@@ -104,6 +115,7 @@
       ]
     },
     {
+      "unit_id": "u0012",
       "unit": "Art. 11",
       "concepts": [
         "issuance_and_authorisation",
@@ -111,6 +123,7 @@
       ]
     },
     {
+      "unit_id": "u0013",
       "unit": "Art. 12",
       "concepts": [
         "token_classification",
@@ -118,6 +131,7 @@
       ]
     },
     {
+      "unit_id": "u0014",
       "unit": "Art. 13",
       "concepts": [
         "issuance_and_authorisation",
@@ -125,6 +139,7 @@
       ]
     },
     {
+      "unit_id": "u0015",
       "unit": "Art. 14",
       "concepts": [
         "token_classification",
@@ -134,6 +149,7 @@
       ]
     },
     {
+      "unit_id": "u0017",
       "unit": "Art. 16",
       "concepts": [
         "token_classification",
@@ -141,6 +157,7 @@
       ]
     },
     {
+      "unit_id": "u0018",
       "unit": "Art. 17",
       "concepts": [
         "token_classification",
@@ -153,6 +170,7 @@
       ]
     },
     {
+      "unit_id": "u0019",
       "unit": "Art. 18",
       "concepts": [
         "token_classification",
@@ -160,6 +178,7 @@
       ]
     },
     {
+      "unit_id": "u0020",
       "unit": "Art. 19",
       "concepts": [
         "token_classification",
@@ -169,6 +188,7 @@
       ]
     },
     {
+      "unit_id": "u0021",
       "unit": "Art. 2071",
       "concepts": [
         "issuance_and_authorisation",
@@ -176,6 +196,7 @@
       ]
     },
     {
+      "unit_id": "u0022",
       "unit": "Art. 21",
       "concepts": [
         "token_classification",
@@ -183,6 +204,7 @@
       ]
     },
     {
+      "unit_id": "u0023",
       "unit": "Art. 22",
       "concepts": [
         "token_classification",
@@ -191,6 +213,7 @@
       ]
     },
     {
+      "unit_id": "u0024",
       "unit": "Art. 23",
       "concepts": [
         "issuance_and_authorisation",
@@ -198,12 +221,14 @@
       ]
     },
     {
+      "unit_id": "u0026",
       "unit": "Art. 24",
       "concepts": [
         "issuance_and_authorisation"
       ]
     },
     {
+      "unit_id": "u0027",
       "unit": "Art. 25",
       "concepts": [
         "token_classification",
@@ -212,6 +237,7 @@
       ]
     },
     {
+      "unit_id": "u0028",
       "unit": "Art. 26",
       "concepts": [
         "token_classification",
@@ -221,18 +247,21 @@
       ]
     },
     {
+      "unit_id": "u0029",
       "unit": "Art. 27",
       "concepts": [
         "issuance_and_authorisation"
       ]
     },
     {
+      "unit_id": "u0030",
       "unit": "Art. 2886",
       "concepts": [
         "issuance_and_authorisation"
       ]
     },
     {
+      "unit_id": "u0031",
       "unit": "Art. 20 oder 21.",
       "concepts": [
         "token_classification",
@@ -240,12 +269,14 @@
       ]
     },
     {
+      "unit_id": "u0032",
       "unit": "Art. 2987",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0033",
       "unit": "Art. 30",
       "concepts": [
         "token_classification",
@@ -253,6 +284,7 @@
       ]
     },
     {
+      "unit_id": "u0034",
       "unit": "Art. 31",
       "concepts": [
         "token_classification",
@@ -260,6 +292,7 @@
       ]
     },
     {
+      "unit_id": "u0035",
       "unit": "Art. 32",
       "concepts": [
         "token_classification",
@@ -267,6 +300,7 @@
       ]
     },
     {
+      "unit_id": "u0036",
       "unit": "Art. 33",
       "concepts": [
         "token_classification",
@@ -275,18 +309,21 @@
       ]
     },
     {
+      "unit_id": "u0037",
       "unit": "Art. 34",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0038",
       "unit": "Art. 35",
       "concepts": [
         "supervision_and_perimeter"
       ]
     },
     {
+      "unit_id": "u0040",
       "unit": "Art. 37",
       "concepts": [
         "token_classification",
@@ -295,6 +332,7 @@
       ]
     },
     {
+      "unit_id": "u0041",
       "unit": "Art. 38",
       "concepts": [
         "token_classification",
@@ -303,12 +341,14 @@
       ]
     },
     {
+      "unit_id": "u0042",
       "unit": "Art. 39",
       "concepts": [
         "supervision_and_perimeter"
       ]
     },
     {
+      "unit_id": "u0043",
       "unit": "Art. 40",
       "concepts": [
         "token_classification",
@@ -316,12 +356,14 @@
       ]
     },
     {
+      "unit_id": "u0044",
       "unit": "Art. 41",
       "concepts": [
         "supervision_and_perimeter"
       ]
     },
     {
+      "unit_id": "u0045",
       "unit": "Art. 42",
       "concepts": [
         "token_classification",
@@ -329,6 +371,7 @@
       ]
     },
     {
+      "unit_id": "u0046",
       "unit": "Art. 43",
       "concepts": [
         "token_classification",
@@ -337,18 +380,21 @@
       ]
     },
     {
+      "unit_id": "u0047",
       "unit": "Art. 44",
       "concepts": [
         "supervision_and_perimeter"
       ]
     },
     {
+      "unit_id": "u0049",
       "unit": "Art. 46",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0050",
       "unit": "Art. 47",
       "concepts": [
         "token_classification",
@@ -359,12 +405,14 @@
       ]
     },
     {
+      "unit_id": "u0051",
       "unit": "Art. 48",
       "concepts": [
         "enforcement_and_penalties"
       ]
     },
     {
+      "unit_id": "u0052",
       "unit": "Art. 49",
       "concepts": [
         "token_classification",
@@ -372,6 +420,7 @@
       ]
     },
     {
+      "unit_id": "u0053",
       "unit": "Art. 50",
       "concepts": [
         "token_classification",
@@ -379,6 +428,7 @@
       ]
     },
     {
+      "unit_id": "u0054",
       "unit": "Art. 51",
       "concepts": [
         "token_classification",
@@ -386,6 +436,7 @@
       ]
     },
     {
+      "unit_id": "u0055",
       "unit": "Art. 24 sind innert einer Frist von drei Monaten nach Inkrafttreten dieses",
       "concepts": [
         "token_classification",
@@ -393,6 +444,7 @@
       ]
     },
     {
+      "unit_id": "u0056",
       "unit": "Art. 17 Abs. 1 Bst. b erfüllen;",
       "concepts": [
         "token_classification",
@@ -400,6 +452,7 @@
       ]
     },
     {
+      "unit_id": "u0057",
       "unit": "Art. 16 Abs. 1 Bst. c oder Abs. 4 sowie Art. 17 Abs. 1 Bst. f Ziff. 1 und",
       "concepts": [
         "token_classification",

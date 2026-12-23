@@ -10,21 +10,25 @@
   "unit_count": 4,
   "units": [
     {
+      "unit_id": "u0001",
       "number": null,
       "label": "preamble/chapeau",
       "text": "General Notices • Algemene Kennisgewings\n\nFINANCIAL\n                               FINANCIAL SECTOR CONDUCT AUTHORITY\n                                         SECTOR CONDUCT AUTHORITY\n\nGENERALNOTICE\n                                      GENERAL NOTICE1350 OF\n                                                         OF 2022\n\nFINANCIAL ADVISORY AND INTERMEDIARY SERVICES ACT, 2002\n\nDECLARATION OF A CRYPTO ASSET AS A FINANCIAL PRODUCT UNDER THE FINANCIAL\n                      ADVISORY AND INTERMEDIARY SERVICES ACT"
     },
     {
+      "unit_id": "u0002",
       "number": "1",
       "label": "Paragraph 1",
       "text": "1.   Definitions\n\nIn this Notice, “the Act” means the Financial Advisory and Intermediary Services Act, 2002 (Act No.\n     37 of 2002), any word or expression to which a meaning is assigned in the Act shall have that meaning,\n     and –\n\n“crypto asset” means a digital representation of value that –\n     (a) is not issued by a central bank, but is capable of being traded, transferred or stored electronically\n          by natural and legal persons for the purpose of payment, investment and other forms of utility;\n     (b) applies cryptographic techniques; and\n     (c) uses distributed ledger technology."
     },
     {
+      "unit_id": "u0003",
       "number": "2",
       "label": "Paragraph 2",
       "text": "2.   Declaration\n\nThe Authority, under paragraph (h) of the definition of “ financial product” as defined in section 1 of\n     the Act, hereby declares a crypto asset as a financial product for purpose of that definition."
     },
     {
+      "unit_id": "u0004",
       "number": "3",
       "label": "Paragraph 3",
       "text": "3. Short title and commencement\n\n(1)   This Notice is called the Declaration of a crypto asset as a financial product under the Financial\n           Advisory and Intermediary Services Act, 2022.\n\n(2)   This Declaration takes effect on the date of publication.\n\nUNATHI KAMLANA\nCOMMISSIONER\nFINANCIAL SECTOR CONDUCT AUTHORITY\n\nThis gazette is also available free online at www.gpwonline.co.za"

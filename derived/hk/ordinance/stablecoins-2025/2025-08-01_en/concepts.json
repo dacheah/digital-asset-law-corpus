@@ -34,6 +34,7 @@
   ],
   "tags": [
     {
+      "unit_id": "u0001",
       "unit": "preamble/chapeau",
       "concepts": [
         "token_classification",
@@ -42,6 +43,7 @@
       ]
     },
     {
+      "unit_id": "u0002",
       "unit": "Part 1",
       "concepts": [
         "scope_and_definitions",
@@ -56,12 +58,14 @@
       ]
     },
     {
+      "unit_id": "u0004",
       "unit": "Part 2",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0005",
       "unit": "Division 1—Restrictions on Activities Involving Specified Stablecoins",
       "concepts": [
         "scope_and_definitions",
@@ -71,6 +75,7 @@
       ]
     },
     {
+      "unit_id": "u0006",
       "unit": "Schedule 1 to the Anti-Money Laundering and Counter- Terrorist Financing Ordinance (Cap. 615) (AMLO)) that is granted a licence under section 53ZRK of the AMLO to provide a VA service (as defined by section 53ZR of the AMLO);",
       "concepts": [
         "scope_and_definitions",
@@ -83,6 +88,7 @@
       ]
     },
     {
+      "unit_id": "u0007",
       "unit": "Division 2—Licensing",
       "concepts": [
         "scope_and_definitions",
@@ -97,6 +103,7 @@
       ]
     },
     {
+      "unit_id": "u0008",
       "unit": "Division 3—Ownership and Management of Licensee",
       "concepts": [
         "scope_and_definitions",
@@ -109,6 +116,7 @@
       ]
     },
     {
+      "unit_id": "u0009",
       "unit": "Division 4—Control over Licensee",
       "concepts": [
         "token_classification",
@@ -117,6 +125,7 @@
       ]
     },
     {
+      "unit_id": "u0010",
       "unit": "Schedule 4 exists.",
       "concepts": [
         "issuance_and_authorisation",
@@ -126,6 +135,7 @@
       ]
     },
     {
+      "unit_id": "u0011",
       "unit": "Division 5—Miscellaneous",
       "concepts": [
         "token_classification",
@@ -136,6 +146,7 @@
       ]
     },
     {
+      "unit_id": "u0012",
       "unit": "Part 3",
       "concepts": [
         "token_classification",
@@ -146,6 +157,7 @@
       ]
     },
     {
+      "unit_id": "u0013",
       "unit": "Part 4",
       "concepts": [
         "scope_and_definitions",
@@ -158,6 +170,7 @@
       ]
     },
     {
+      "unit_id": "u0014",
       "unit": "Part 5",
       "concepts": [
         "scope_and_definitions",
@@ -170,6 +183,7 @@
       ]
     },
     {
+      "unit_id": "u0015",
       "unit": "Part 6",
       "concepts": [
         "token_classification",
@@ -181,6 +195,7 @@
       ]
     },
     {
+      "unit_id": "u0016",
       "unit": "Part 7",
       "concepts": [
         "scope_and_definitions",
@@ -192,6 +207,7 @@
       ]
     },
     {
+      "unit_id": "u0017",
       "unit": "Part 8",
       "concepts": [
         "scope_and_definitions",
@@ -202,6 +218,7 @@
       ]
     },
     {
+      "unit_id": "u0018",
       "unit": "Part 9",
       "concepts": [
         "scope_and_definitions",
@@ -216,6 +233,7 @@
       ]
     },
     {
+      "unit_id": "u0019",
       "unit": "Part 10",
       "concepts": [
         "scope_and_definitions",
@@ -231,12 +249,14 @@
       ]
     },
     {
+      "unit_id": "u0021",
       "unit": "Schedule 7, which contains transitional provisions, has effect.",
       "concepts": [
         "enforcement_and_penalties"
       ]
     },
     {
+      "unit_id": "u0022",
       "unit": "Schedule 1 [ss. 2 & 173]",
       "concepts": [
         "issuance_and_authorisation",
@@ -245,6 +265,7 @@
       ]
     },
     {
+      "unit_id": "u0024",
       "unit": "Part 1",
       "concepts": [
         "scope_and_definitions",
@@ -256,6 +277,7 @@
       ]
     },
     {
+      "unit_id": "u0025",
       "unit": "Part 2",
       "concepts": [
         "scope_and_definitions",
@@ -269,12 +291,14 @@
       ]
     },
     {
+      "unit_id": "u0026",
       "unit": "Schedule 3 [ss. 22 & 173]",
       "concepts": [
         "issuance_and_authorisation"
       ]
     },
     {
+      "unit_id": "u0027",
       "unit": "Schedule 4 [ss. 28, 32, 33, 77 & 173]",
       "concepts": [
         "token_classification",
@@ -285,6 +309,7 @@
       ]
     },
     {
+      "unit_id": "u0028",
       "unit": "Schedule 5 [ss. 86 & 173]",
       "concepts": [
         "token_classification",
@@ -295,6 +320,7 @@
       ]
     },
     {
+      "unit_id": "u0030",
       "unit": "Part 1",
       "concepts": [
         "scope_and_definitions",
@@ -304,6 +330,7 @@
       ]
     },
     {
+      "unit_id": "u0031",
       "unit": "Part 2",
       "concepts": [
         "issuance_and_authorisation",
@@ -311,6 +338,7 @@
       ]
     },
     {
+      "unit_id": "u0033",
       "unit": "Part 1",
       "concepts": [
         "scope_and_definitions",
@@ -318,6 +346,7 @@
       ]
     },
     {
+      "unit_id": "u0034",
       "unit": "Part 2",
       "concepts": [
         "token_classification",
@@ -325,6 +354,7 @@
       ]
     },
     {
+      "unit_id": "u0035",
       "unit": "Part 3",
       "concepts": [
         "token_classification",
@@ -333,6 +363,7 @@
       ]
     },
     {
+      "unit_id": "u0037",
       "unit": "Part 1 Banking Ordinance (Cap. 155)",
       "concepts": [
         "scope_and_definitions",
@@ -343,6 +374,7 @@
       ]
     },
     {
+      "unit_id": "u0038",
       "unit": "Part 2",
       "concepts": [
         "scope_and_definitions",
@@ -353,6 +385,7 @@
       ]
     },
     {
+      "unit_id": "u0039",
       "unit": "Part 3",
       "concepts": [
         "scope_and_definitions",

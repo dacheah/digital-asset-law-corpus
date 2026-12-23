@@ -33,12 +33,14 @@
   ],
   "tags": [
     {
+      "unit_id": "u0001",
       "unit": "preamble/chapeau",
       "concepts": [
         "supervision_and_perimeter"
       ]
     },
     {
+      "unit_id": "u0002",
       "unit": "Article 51(10) third subparagraph, thereof,",
       "concepts": [
         "token_classification",
@@ -49,12 +51,14 @@
       ]
     },
     {
+      "unit_id": "u0003",
       "unit": "Article 1",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0004",
       "unit": "Article 2",
       "concepts": [
         "issuance_and_authorisation",
@@ -63,6 +67,7 @@
       ]
     },
     {
+      "unit_id": "u0007",
       "unit": "Article 4",
       "concepts": [
         "scope_and_definitions",
@@ -75,6 +80,7 @@
       ]
     },
     {
+      "unit_id": "u0008",
       "unit": "Article 3(1), point (27), of Regulation (EU) 2023/1114,",
       "concepts": [
         "issuance_and_authorisation",
@@ -84,12 +90,14 @@
       ]
     },
     {
+      "unit_id": "u0009",
       "unit": "Part C- Information about the operator of the trading platform in cases where it draws up the crypto-asset white paper and information about other persons drawing the crypto-asset white paper pursuant to",
       "concepts": [
         "market_conduct_and_platforms"
       ]
     },
     {
+      "unit_id": "u0010",
       "unit": "Article 6(1), second subparagraph, of Regulation (EU) 2023/1114",
       "concepts": [
         "issuance_and_authorisation",
@@ -99,6 +107,7 @@
       ]
     },
     {
+      "unit_id": "u0011",
       "unit": "Part D- Information about the crypto-asset project",
       "concepts": [
         "token_classification",
@@ -111,6 +120,7 @@
       ]
     },
     {
+      "unit_id": "u0012",
       "unit": "Part I – Information on risks",
       "concepts": [
         "issuance_and_authorisation",
@@ -119,6 +129,7 @@
       ]
     },
     {
+      "unit_id": "u0013",
       "unit": "Article 19(11), fourth subparagraph, Article 51(15),",
       "concepts": [
         "token_classification",
@@ -127,6 +138,7 @@
       ]
     },
     {
+      "unit_id": "u0014",
       "unit": "Article 19(5) of Regulation (EU) 2023/1114    Regulation (EU) 2023/1114 of the European Parliament and of",
       "concepts": [
         "token_classification",
@@ -138,6 +150,7 @@
       ]
     },
     {
+      "unit_id": "u0015",
       "unit": "Article 19(1), second subparagraph, of",
       "concepts": [
         "token_classification",
@@ -146,6 +159,7 @@
       ]
     },
     {
+      "unit_id": "u0016",
       "unit": "Article 19(1), second subparagraph, of          than the issuer offering to the public or seeking admission to",
       "concepts": [
         "token_classification",
@@ -154,6 +168,7 @@
       ]
     },
     {
+      "unit_id": "u0017",
       "unit": "Article 19(1), second subparagraph, of",
       "concepts": [
         "token_classification",
@@ -165,6 +180,7 @@
       ]
     },
     {
+      "unit_id": "u0018",
       "unit": "Part C - Information about the offer to the public of the asset-referenced token or its admission to trading",
       "concepts": [
         "token_classification",
@@ -175,6 +191,7 @@
       ]
     },
     {
+      "unit_id": "u0019",
       "unit": "Part D - Information on the rights and obligations attached to the asset-referenced token",
       "concepts": [
         "token_classification",
@@ -185,6 +202,7 @@
       ]
     },
     {
+      "unit_id": "u0020",
       "unit": "Article 39(2) of Regulation (EU) 2023/1114, may have against",
       "concepts": [
         "token_classification",
@@ -198,6 +216,7 @@
       ]
     },
     {
+      "unit_id": "u0021",
       "unit": "Article 66(6), fourth subparagraph of Regulation",
       "concepts": [
         "token_classification",
@@ -207,6 +226,7 @@
       ]
     },
     {
+      "unit_id": "u0022",
       "unit": "Article 51(3) of Regulation          authority in any Member State of the European Union. The issuer of the",
       "concepts": [
         "token_classification",
@@ -215,6 +235,7 @@
       ]
     },
     {
+      "unit_id": "u0023",
       "unit": "Article 51(4), points (a) and (b),   under Directive 97/9/EC of the European Parliament and of the Council or",
       "concepts": [
         "disclosure_and_reporting",
@@ -222,6 +243,7 @@
       ]
     },
     {
+      "unit_id": "u0024",
       "unit": "Article 51(6), second            This summary should be read as an introduction to the crypto-asset white",
       "concepts": [
         "token_classification",
@@ -234,6 +256,7 @@
       ]
     },
     {
+      "unit_id": "u0025",
       "unit": "Article 51(1), second",
       "concepts": [
         "token_classification",
@@ -244,6 +267,7 @@
       ]
     },
     {
+      "unit_id": "u0026",
       "unit": "Part C - Information about the offer to the public of the e-money token or its admission to trading",
       "concepts": [
         "token_classification",
@@ -251,6 +275,7 @@
       ]
     },
     {
+      "unit_id": "u0027",
       "unit": "Part D - Information on the rights and obligations attached to e-money tokens",
       "concepts": [
         "token_classification",

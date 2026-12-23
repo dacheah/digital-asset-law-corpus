@@ -31,6 +31,7 @@
   ],
   "tags": [
     {
+      "unit_id": "u0001",
       "unit": "preamble/chapeau",
       "concepts": [
         "token_classification",
@@ -42,6 +43,7 @@
       ]
     },
     {
+      "unit_id": "u0002",
       "unit": "Article 1",
       "concepts": [
         "scope_and_definitions",
@@ -50,12 +52,14 @@
       ]
     },
     {
+      "unit_id": "u0003",
       "unit": "Article 35(4) of Regulation (EU) 2023/1114;",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0004",
       "unit": "Article 2",
       "concepts": [
         "scope_and_definitions",
@@ -69,6 +73,7 @@
       ]
     },
     {
+      "unit_id": "u0005",
       "unit": "Article 3",
       "concepts": [
         "token_classification",
@@ -78,6 +83,7 @@
       ]
     },
     {
+      "unit_id": "u0006",
       "unit": "Article 4",
       "concepts": [
         "scope_and_definitions",
@@ -89,6 +95,7 @@
       ]
     },
     {
+      "unit_id": "u0007",
       "unit": "Article 5",
       "concepts": [
         "token_classification",
@@ -98,6 +105,7 @@
       ]
     },
     {
+      "unit_id": "u0008",
       "unit": "Article 6",
       "concepts": [
         "supervision_and_perimeter",

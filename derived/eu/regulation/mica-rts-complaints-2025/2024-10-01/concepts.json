@@ -28,6 +28,7 @@
   ],
   "tags": [
     {
+      "unit_id": "u0001",
       "unit": "preamble/chapeau",
       "concepts": [
         "supervision_and_perimeter",
@@ -35,12 +36,14 @@
       ]
     },
     {
+      "unit_id": "u0002",
       "unit": "Article 68(6) of Regulation (EU) 2023/1114, crypto-asset service providers’ management body should endorse and",
       "concepts": [
         "supervision_and_perimeter"
       ]
     },
     {
+      "unit_id": "u0004",
       "unit": "Article 1",
       "concepts": [
         "market_conduct_and_platforms",
@@ -49,12 +52,14 @@
       ]
     },
     {
+      "unit_id": "u0005",
       "unit": "Article 2",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0009",
       "unit": "Article 5",
       "concepts": [
         "supervision_and_perimeter",
@@ -62,6 +67,7 @@
       ]
     },
     {
+      "unit_id": "u0013",
       "unit": "Article 9",
       "concepts": [
         "issuance_and_authorisation",

@@ -30,6 +30,7 @@
   ],
   "tags": [
     {
+      "unit_id": "u0001",
       "unit": "Art. 73 a  Definizione",
       "concepts": [
         "custody_and_safeguarding",
@@ -38,6 +39,7 @@
       ]
     },
     {
+      "unit_id": "u0002",
       "unit": "Art. 73 b  Applicabilità di determinati requisiti stabiliti per le sedi di negoziazione",
       "concepts": [
         "market_conduct_and_platforms",
@@ -45,6 +47,7 @@
       ]
     },
     {
+      "unit_id": "u0003",
       "unit": "Art. 73 c  Ammissione di partecipanti e loro obblighi",
       "concepts": [
         "market_conduct_and_platforms",
@@ -53,6 +56,7 @@
       ]
     },
     {
+      "unit_id": "u0004",
       "unit": "Art. 73 d  Ammissione di valori mobiliari TRD e di altri valori patrimoniali",
       "concepts": [
         "issuance_and_authorisation",
@@ -60,6 +64,7 @@
       ]
     },
     {
+      "unit_id": "u0005",
       "unit": "Art. 73 e  Ulteriori requisiti",
       "concepts": [
         "custody_and_safeguarding",
@@ -69,6 +74,7 @@
       ]
     },
     {
+      "unit_id": "u0006",
       "unit": "Art. 73 f  Agevolazioni per piccoli sistemi di negoziazione TRD",
       "concepts": [
         "issuance_and_authorisation",

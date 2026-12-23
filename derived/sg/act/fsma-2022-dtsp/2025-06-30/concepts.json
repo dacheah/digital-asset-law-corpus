@@ -34,12 +34,14 @@
   ],
   "tags": [
     {
+      "unit_id": "u0001",
       "unit": "preamble/chapeau",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0002",
       "unit": "Division 1 — Preliminary",
       "concepts": [
         "scope_and_definitions",
@@ -49,6 +51,7 @@
       ]
     },
     {
+      "unit_id": "u0003",
       "unit": "Division 2 — Licensing of digital token service providers",
       "concepts": [
         "scope_and_definitions",
@@ -65,6 +68,7 @@
       ]
     },
     {
+      "unit_id": "u0004",
       "unit": "Division 3 — Offences",
       "concepts": [
         "scope_and_definitions",

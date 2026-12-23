@@ -32,6 +32,7 @@
   ],
   "tags": [
     {
+      "unit_id": "u0001",
       "unit": "Art. 73 a  Begriffe",
       "concepts": [
         "scope_and_definitions",
@@ -39,6 +40,7 @@
       ]
     },
     {
+      "unit_id": "u0002",
       "unit": "Art. 73 b  Geltung bestimmter für Handelsplätze aufgestellter Anforderungen",
       "concepts": [
         "market_conduct_and_platforms",
@@ -46,6 +48,7 @@
       ]
     },
     {
+      "unit_id": "u0003",
       "unit": "Art. 73 c  Zulassung von Teilnehmern und deren Pflichten",
       "concepts": [
         "issuance_and_authorisation",
@@ -56,6 +59,7 @@
       ]
     },
     {
+      "unit_id": "u0004",
       "unit": "Art. 73 d  Zulassung von DLT-Effekten und weiteren Vermögenswerten",
       "concepts": [
         "token_classification",
@@ -65,6 +69,7 @@
       ]
     },
     {
+      "unit_id": "u0005",
       "unit": "Art. 73 e  Weitere Anforderungen",
       "concepts": [
         "custody_and_safeguarding",
@@ -74,6 +79,7 @@
       ]
     },
     {
+      "unit_id": "u0006",
       "unit": "Art. 73 f  Erleichterungen für kleine DLT-Handelssysteme",
       "concepts": [
         "issuance_and_authorisation",

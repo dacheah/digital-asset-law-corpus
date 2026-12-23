@@ -29,18 +29,21 @@
   ],
   "tags": [
     {
+      "unit_id": "u0008",
       "unit": "Paragraph 6",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0027",
       "unit": "Paragraph 1",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0028",
       "unit": "Paragraph 2",
       "concepts": [
         "token_classification",
@@ -48,18 +51,21 @@
       ]
     },
     {
+      "unit_id": "u0037",
       "unit": "Paragraph 3",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0040",
       "unit": "Paragraph 3",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0047",
       "unit": "Paragraph 3",
       "concepts": [
         "token_classification",
@@ -67,12 +73,14 @@
       ]
     },
     {
+      "unit_id": "u0048",
       "unit": "Paragraph 1",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0049",
       "unit": "Paragraph 2",
       "concepts": [
         "token_classification",
@@ -80,6 +88,7 @@
       ]
     },
     {
+      "unit_id": "u0050",
       "unit": "Paragraph 3",
       "concepts": [
         "token_classification",
@@ -87,24 +96,28 @@
       ]
     },
     {
+      "unit_id": "u0051",
       "unit": "Paragraph 1",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0052",
       "unit": "Paragraph 2",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0057",
       "unit": "Paragraph 2",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0064",
       "unit": "Paragraph 5",
       "concepts": [
         "token_classification",
@@ -112,6 +125,7 @@
       ]
     },
     {
+      "unit_id": "u0070",
       "unit": "Paragraph 2",
       "concepts": [
         "token_classification",
@@ -120,6 +134,7 @@
       ]
     },
     {
+      "unit_id": "u0071",
       "unit": "Paragraph 3",
       "concepts": [
         "market_conduct_and_platforms",
@@ -129,6 +144,7 @@
       ]
     },
     {
+      "unit_id": "u0074",
       "unit": "Paragraph 3",
       "concepts": [
         "market_conduct_and_platforms",
@@ -137,6 +153,7 @@
       ]
     },
     {
+      "unit_id": "u0079",
       "unit": "Paragraph 3",
       "concepts": [
         "disclosure_and_reporting",
@@ -144,6 +161,7 @@
       ]
     },
     {
+      "unit_id": "u0083",
       "unit": "Paragraph 3",
       "concepts": [
         "market_conduct_and_platforms",
@@ -151,12 +169,14 @@
       ]
     },
     {
+      "unit_id": "u0085",
       "unit": "Paragraph 2",
       "concepts": [
         "aml_vasp_interface"
       ]
     },
     {
+      "unit_id": "u0089",
       "unit": "Paragraph 4",
       "concepts": [
         "market_conduct_and_platforms",
@@ -164,36 +184,42 @@
       ]
     },
     {
+      "unit_id": "u0100",
       "unit": "Paragraph 2",
       "concepts": [
         "token_classification"
       ]
     },
     {
+      "unit_id": "u0105",
       "unit": "Paragraph 2",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0107",
       "unit": "Paragraph 2",
       "concepts": [
         "prudential_and_risk"
       ]
     },
     {
+      "unit_id": "u0112",
       "unit": "Paragraph 3",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0115",
       "unit": "Paragraph 3",
       "concepts": [
         "aml_vasp_interface"
       ]
     },
     {
+      "unit_id": "u0116",
       "unit": "Paragraph 1",
       "concepts": [
         "token_classification",
@@ -201,12 +227,14 @@
       ]
     },
     {
+      "unit_id": "u0117",
       "unit": "Paragraph 2",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0118",
       "unit": "Paragraph 3",
       "concepts": [
         "token_classification",
@@ -214,36 +242,42 @@
       ]
     },
     {
+      "unit_id": "u0122",
       "unit": "Paragraph 4",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0128",
       "unit": "Paragraph 3",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0185",
       "unit": "Paragraph 6",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0188",
       "unit": "Paragraph 3",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0207",
       "unit": "Paragraph 6",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0208",
       "unit": "Paragraph 1",
       "concepts": [
         "token_classification",
@@ -251,12 +285,14 @@
       ]
     },
     {
+      "unit_id": "u0209",
       "unit": "Paragraph 2",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0214",
       "unit": "Paragraph 3",
       "concepts": [
         "token_classification",
@@ -264,18 +300,21 @@
       ]
     },
     {
+      "unit_id": "u0223",
       "unit": "Paragraph 4",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0226",
       "unit": "Paragraph 3",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0228",
       "unit": "Paragraph 2",
       "concepts": [
         "token_classification",
@@ -283,12 +322,14 @@
       ]
     },
     {
+      "unit_id": "u0231",
       "unit": "Paragraph 5",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0232",
       "unit": "Paragraph 1",
       "concepts": [
         "token_classification",
@@ -296,6 +337,7 @@
       ]
     },
     {
+      "unit_id": "u0233",
       "unit": "Paragraph 2",
       "concepts": [
         "token_classification",
@@ -303,30 +345,35 @@
       ]
     },
     {
+      "unit_id": "u0238",
       "unit": "Paragraph 3",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0253",
       "unit": "Paragraph 5",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0256",
       "unit": "Paragraph 3",
       "concepts": [
         "aml_vasp_interface"
       ]
     },
     {
+      "unit_id": "u0260",
       "unit": "Paragraph 7",
       "concepts": [
         "prudential_and_risk"
       ]
     },
     {
+      "unit_id": "u0299",
       "unit": "Paragraph 14",
       "concepts": [
         "token_classification",
@@ -334,12 +381,14 @@
       ]
     },
     {
+      "unit_id": "u0300",
       "unit": "Paragraph 2",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0301",
       "unit": "Paragraph 3",
       "concepts": [
         "token_classification",
@@ -347,36 +396,42 @@
       ]
     },
     {
+      "unit_id": "u0302",
       "unit": "Paragraph 4",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0309",
       "unit": "Paragraph 18",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0315",
       "unit": "Paragraph 20",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0364",
       "unit": "Paragraph 16",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0371",
       "unit": "Paragraph 18",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0415",
       "unit": "Paragraph 13",
       "concepts": [
         "token_classification",
@@ -384,12 +439,14 @@
       ]
     },
     {
+      "unit_id": "u0416",
       "unit": "Paragraph 2",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0417",
       "unit": "Paragraph 3",
       "concepts": [
         "token_classification",
@@ -397,18 +454,21 @@
       ]
     },
     {
+      "unit_id": "u0418",
       "unit": "Paragraph 4",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0424",
       "unit": "Paragraph 16",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0426",
       "unit": "Paragraph 2",
       "concepts": [
         "token_classification",
@@ -416,12 +476,14 @@
       ]
     },
     {
+      "unit_id": "u0430",
       "unit": "Paragraph 18",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0471",
       "unit": "Paragraph 12",
       "concepts": [
         "token_classification",
@@ -429,6 +491,7 @@
       ]
     },
     {
+      "unit_id": "u0472",
       "unit": "Paragraph 2",
       "concepts": [
         "token_classification",
@@ -436,66 +499,77 @@
       ]
     },
     {
+      "unit_id": "u0480",
       "unit": "Paragraph 17",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0486",
       "unit": "Paragraph 19",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0498",
       "unit": "Paragraph 25",
       "concepts": [
         "prudential_and_risk"
       ]
     },
     {
+      "unit_id": "u0518",
       "unit": "Paragraph 16",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0519",
       "unit": "Paragraph 17",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0563",
       "unit": "Paragraph 17",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0581",
       "unit": "Paragraph 18",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0606",
       "unit": "Paragraph 25",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0607",
       "unit": "Paragraph 26",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0625",
       "unit": "Paragraph 18",
       "concepts": [
         "disclosure_and_reporting"
       ]
     },
     {
+      "unit_id": "u0626",
       "unit": "Paragraph 19",
       "concepts": [
         "disclosure_and_reporting"

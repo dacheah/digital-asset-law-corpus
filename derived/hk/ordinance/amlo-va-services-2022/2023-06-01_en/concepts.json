@@ -33,6 +33,7 @@
   ],
   "tags": [
     {
+      "unit_id": "u0002",
       "unit": "Division 1—Interpretation",
       "concepts": [
         "scope_and_definitions",
@@ -47,6 +48,7 @@
       ]
     },
     {
+      "unit_id": "u0003",
       "unit": "Division 2—Restriction on Carrying on Activities Involving",
       "concepts": [
         "scope_and_definitions",
@@ -57,6 +59,7 @@
       ]
     },
     {
+      "unit_id": "u0004",
       "unit": "Division 3—Register and Application for, and Grant of,",
       "concepts": [
         "scope_and_definitions",
@@ -72,6 +75,7 @@
       ]
     },
     {
+      "unit_id": "u0005",
       "unit": "Division 4—Approvals by Commission",
       "concepts": [
         "scope_and_definitions",
@@ -82,6 +86,7 @@
       ]
     },
     {
+      "unit_id": "u0006",
       "unit": "Division 5—Provisions Supplementary to Divisions 3 and 4",
       "concepts": [
         "issuance_and_authorisation",
@@ -90,6 +95,7 @@
       ]
     },
     {
+      "unit_id": "u0007",
       "unit": "Division 7—Licensed Persons’ Obligations Regarding",
       "concepts": [
         "issuance_and_authorisation",
@@ -99,6 +105,7 @@
       ]
     },
     {
+      "unit_id": "u0008",
       "unit": "Division 8—Licensed Provider and its Associated Entities",
       "concepts": [
         "scope_and_definitions",
@@ -110,6 +117,7 @@
       ]
     },
     {
+      "unit_id": "u0009",
       "unit": "Division 9—Discipline, Intervention and Other Powers",
       "concepts": [
         "scope_and_definitions",
@@ -121,6 +129,7 @@
       ]
     },
     {
+      "unit_id": "u0010",
       "unit": "Division 10—Miscellaneous",
       "concepts": [
         "scope_and_definitions",

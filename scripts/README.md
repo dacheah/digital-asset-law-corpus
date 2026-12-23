@@ -83,6 +83,26 @@ The root hash is derived exactly as `verify_integrity.py` re-derives it, so the 
 Run it **after** any deliberate change to a covered file: that is the moment the corpus's root hash is
 restated. Then run `verify_integrity.py`, or let CI run it, and expect GREEN.
 
+## Derived concept checks (2026-12-23)
+
+`scripts/verify_derived.py` is repository-owned (not vendored) and read-only. It checks the
+`unit_id` links across `derived/**/structure.json`, `derived/**/concepts.json`, the canonical-only
+`derived/concept-index.json` and `data/provisions.jsonl`. It runs in `validate-corpus.yml` after
+`validate_corpus.py` and is outside the corpus manifest.
+
+`scripts/export_hf_dataset.py` was also vendored byte-for-byte from the `provenance-corpus-builder`
+skill on 2026-12-23 after fixing its legacy tag alignment (`_align_tags`: explicit `unit_id` lookup,
+with ordered normalised-label fallback instead of the old `_key` prefix collapse):
+
+| Repository path | Source path | SHA-256 |
+|---|---|---|
+| `scripts/export_hf_dataset.py` | `scripts/export_hf_dataset.py` | `777969c157815b5258cc003d940bdea1736f00e3be55a4dc4b7fc3ea2ab980e4` |
+
+Regenerate the flat export after a derived change with
+`python3 scripts/export_hf_dataset.py --out <scratch-dir>` and copy only `data/provisions.jsonl`
+(and `data/documents.jsonl` if it changed). The script's default README/card is a generic skill
+template; the committed repository README is maintained by hand.
+
 ## Vendored AKN validation toolchain (2026-12-23)
 
 To make schema and AKN identifier checks runnable from a fresh clone (commit `0474b85` added the

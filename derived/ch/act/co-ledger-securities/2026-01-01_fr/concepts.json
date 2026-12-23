@@ -27,24 +27,28 @@
   ],
   "tags": [
     {
+      "unit_id": "u0001",
       "unit": "Art. 973 d Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1 er fév. 2021 ( RO 2021 33 ; FF 2020 223 ).",
       "concepts": [
         "scope_and_definitions"
       ]
     },
     {
+      "unit_id": "u0002",
       "unit": "Art. 973 e Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1 er fév. 2021 ( RO 2021 33 ; FF 2020 223 ).",
       "concepts": [
         "issuance_and_authorisation"
       ]
     },
     {
+      "unit_id": "u0003",
       "unit": "Art. 973 f Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1 er fév. 2021 ( RO 2021 33 ; FF 2020 223 ).",
       "concepts": [
         "market_conduct_and_platforms"
       ]
     },
     {
+      "unit_id": "u0006",
       "unit": "Art. 973 i Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1 er fév. 2021 ( RO 2021 33 ; FF 2020 223 ).",
       "concepts": [
         "reserves_and_redemption"

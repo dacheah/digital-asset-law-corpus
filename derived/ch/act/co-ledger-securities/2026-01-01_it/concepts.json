@@ -27,6 +27,7 @@
   ],
   "tags": [
     {
+      "unit_id": "u0001",
       "unit": "Art. 973 d Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ( RU 2021 33 ; FF 2020 221 ).",
       "concepts": [
         "scope_and_definitions",
@@ -35,12 +36,14 @@
       ]
     },
     {
+      "unit_id": "u0002",
       "unit": "Art. 973 e Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ( RU 2021 33 ; FF 2020 221 ).",
       "concepts": [
         "issuance_and_authorisation"
       ]
     },
     {
+      "unit_id": "u0003",
       "unit": "Art. 973 f Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ( RU 2021 33 ; FF 2020 221 ).",
       "concepts": [
         "issuance_and_authorisation",
@@ -48,18 +51,21 @@
       ]
     },
     {
+      "unit_id": "u0004",
       "unit": "Art. 973 g Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ( RU 2021 33 ; FF 2020 221 ).",
       "concepts": [
         "issuance_and_authorisation"
       ]
     },
     {
+      "unit_id": "u0005",
       "unit": "Art. 973 h Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ( RU 2021 33 ; FF 2020 221 ).",
       "concepts": [
         "issuance_and_authorisation"
       ]
     },
     {
+      "unit_id": "u0006",
       "unit": "Art. 973 i Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ( RU 2021 33 ; FF 2020 221 ).",
       "concepts": [
         "issuance_and_authorisation"
