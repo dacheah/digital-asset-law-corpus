@@ -1,6 +1,8 @@
 # Changelog
 
-## Unreleased — v1.2.0 concept layer (in progress)
+## v1.2.0 — 2026-12-23
+
+Concept-layer tooling, documentation and keyword-matcher release. No authoritative text, instrument count or dated-record set changed (still 57 instruments across 21 jurisdictions; 67 dated authoritative records).
 
 - Added `scripts/build_derived.py` and its domain configuration `scripts/concepts.py`; the builder
   rebuilds concept tags, `derived/concept-index.json`, `derived/concept-index.md` and
@@ -10,8 +12,9 @@
   records in Arabic, Simplified Chinese, Japanese, Korean, Thai and Vietnamese remain untagged,
   and the concept index stays canonical-language-only under its existing 48-version map.
 - Tag coverage changed materially when the configured keyword list was applied across all records
-  instead of the old tags: 50 of 67 concept files changed; tag assignments went from 3,830 to
-  3,896 (canonical versions 3,036 to 2,758). Brazilian and Indonesian records lost most tags
+  instead of the old tags: 50 of 67 concept files changed in parsed content (17 further files
+  differ only by an added trailing newline); tag assignments went from 3,830 to 3,896
+  (canonical-index entries 3,036 to 2,758). Brazilian and Indonesian records lost most tags
   because the keyword list has little Portuguese or Indonesian vocabulary; non-canonical
   Traditional Chinese Hong Kong records gained tags. Treat this as an unreviewed keyword baseline,
   not a reviewed classification.
