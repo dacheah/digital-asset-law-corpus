@@ -7,7 +7,13 @@
   records in Arabic, Simplified Chinese, Japanese, Korean, Thai and Vietnamese are intentionally
   outside concept-index coverage. The generated vocabulary doc names the excluded records, and
   empty `tags` are documented as “out of scope”. No concept tags, authoritative texts or derived
-  records changed; F4 remains open.
+  records changed.
+- Recorded the F4 canonical-language policy (Option A, decided 2026-12-23): tags are
+  language-specific and not comparable across versions; the canonical concept index keeps
+  German for the Swiss multilingual instruments and English for the Hong Kong and Maltese
+  instruments. Parallel versions remain in their records but outside the index, and tags are
+  not propagated between versions. No concept tags, authoritative texts or derived records
+  changed.
 
 ## v1.2.0 — 2026-12-23
 

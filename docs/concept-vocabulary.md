@@ -41,6 +41,17 @@ Concept tagging and the canonical concept index include only records whose langu
 - `vi`: `vn/law/digital-technology-industry-2025`
 - `zh-Hans`: `cn/notice/virtual-currency-risks-2026`, `cn/notice/virtual-currency-trading-2021`
 
+### F4 canonical-language policy (Option A, decided 2026-12-23)
+
+Tags are language-specific: they describe keyword matches in one recorded language version and are not comparable across languages. The concept index remains canonical-language-only, using the single version per corpus ID recorded in `CANONICAL_VERSION`. Where an instrument has parallel authentic-language versions, the canonical edition is listed below; other language versions remain in their record files and may carry their own keyword tags, but are outside the canonical index. Tags are not propagated between versions; changing the canonical map or propagating tags requires a new documented policy decision, alignment evidence and review.
+
+- `ch/act/co-ledger-securities`: canonical German (`de`, version `2026-10-01_de`); parallel languages: `fr`, `it`.
+- `ch/act/dlt-2020`: canonical German (`de`, version `2020-09-25_de`); parallel languages: `fr`, `it`.
+- `ch/act/finfrag-dlt-facility`: canonical German (`de`, version `2024-02-01_de`); parallel languages: `fr`, `it`.
+- `hk/ordinance/amlo-va-services-2022`: canonical English (`en`, version `2026-09-24_en`); parallel languages: `zh-Hant`.
+- `hk/ordinance/stablecoins-2025`: canonical English (`en`, version `2026-09-10_en`); parallel languages: `zh-Hant`.
+- `mt/act/vfaa-2018`: canonical English (`en`, version `2025-05-16_en`); parallel languages: `mt`.
+
 ## Known limitations
 
 The keyword list has substantial English, German, French, Italian and Chinese coverage, but little Portuguese or Indonesian coverage; rebuilding with it materially reduces tag coverage on Brazilian and Indonesian records and can increase it on non-canonical Traditional Chinese records. The list is recall-oriented and unreviewed; expect misses and false positives. A rebuild only rewrites a record's metadata date when its concept output changes.

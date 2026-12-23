@@ -20,6 +20,17 @@ Thai and Vietnamese are intentionally outside concept-index coverage: they are r
 without tags and excluded from the index. Their empty tags mean "out of scope", not
 missing data. Expanding coverage requires a new documented policy decision and review;
 ``UNTAGGED_LANGUAGES`` keeps a rebuild from silently broadening the index.
+
+F4 canonical-language policy (Option A, decided 2026-12-23)
+------------------------------------------------------------
+Tags are language-specific: they describe keyword matches in one recorded language version
+and are not comparable across languages. The canonical concept index uses one canonical
+language per instrument through ``CANONICAL_VERSION`` — German for the Swiss multilingual
+instruments, English for the Hong Kong and Maltese instruments, and the sole recorded
+language for single-language instruments. Parallel language versions remain in their record
+files and may carry their own keyword tags, but stay outside the canonical index; tags are
+not propagated between versions. Changing the canonical map or propagating tags requires a
+new documented policy decision, alignment evidence and review.
 """
 
 VOCAB = {
@@ -95,7 +106,9 @@ KW = {
 # intentionally outside concept-index coverage; empty tags mean "out of scope", not missing.
 UNTAGGED_LANGUAGES = {"ar", "zh-Hans", "ja", "ko", "th", "vi"}
 
-# Canonical version per corpus ID for the single-language concept index (F4 remains open).
+# F4 canonical-language policy (Option A, decided 2026-12-23): tags are language-specific
+# and not comparable across versions; this map selects the single canonical-language index.
+# German for the Swiss multilingual instruments; English for Hong Kong and Malta.
 CANONICAL_VERSION = {
     "ae/decision/cabinet-va-2022": "2022-12-12",
     "ae/decision/cma-virtual-assets-2026": "2026-03-08",

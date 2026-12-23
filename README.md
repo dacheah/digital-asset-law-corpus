@@ -28,6 +28,8 @@ records whose terms are still to be confirmed are held back pending confirmation
 
 Concept tags cover 53 of 67 derived records; the canonical-only concept index covers 34 of the 48 canonical records. Under the **F1 coverage policy (Option A, decided 2026-12-23)**, the 14 canonical records in Arabic, Simplified Chinese, Japanese, Korean, Thai and Vietnamese are intentionally outside concept-index coverage: their `concepts.json` files contain no tags, and they do not appear in `derived/concept-index.*`. No claim of whole-corpus concept coverage is made; expanding coverage requires a new documented policy decision and review. See [docs/concept-vocabulary.md](docs/concept-vocabulary.md) for the excluded records, matching method and limitations.
 
+**F4 canonical-language policy (Option A, decided 2026-12-23).** Concept tags are language-specific: they describe keyword matches in one recorded language version and are not comparable across languages. The concept index remains canonical-language-only — German for the three Swiss multilingual instruments, English for the two Hong Kong instruments and the Maltese VFAA. Parallel French, Italian, Traditional Chinese and Maltese versions remain in their record files and may carry their own keyword tags, but are excluded from the canonical index; tags are not propagated between versions. See [docs/concept-vocabulary.md](docs/concept-vocabulary.md) for the canonical-language list.
+
 ## Layout
 
 ```

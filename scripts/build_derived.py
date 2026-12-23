@@ -227,7 +227,8 @@ def render_index_md(index):
         f"corpus IDs have tagged provisions and appear here; "
         f"{len(concepts.CANONICAL_VERSION) - len(present_ids)} are intentionally out of concept-index "
         "scope under the F1 coverage policy (see `docs/concept-vocabulary.md`). Parallel and "
-        "superseded versions are excluded.",
+        "superseded versions are excluded; tags are language-specific and not comparable across "
+        "language versions (F4 Option A; see `docs/concept-vocabulary.md`).",
         "",
         "Every entry carries `corpus_id`, `version_id`, `unit_id` and the structural unit label. "
         "Concepts describe what a provision is *about*; they take no position on any doctrine or policy.",
@@ -276,6 +277,31 @@ def render_vocab_md(records, languages, index):
         + ", ".join(f"`{cid}`" for cid in sorted(cids))
         for language, cids in sorted(by_language.items())
     ]
+    language_names = {
+        "de": "German",
+        "en": "English",
+        "fr": "French",
+        "it": "Italian",
+        "mt": "Maltese",
+        "zh-Hant": "Traditional Chinese",
+    }
+    versions_by_id = {}
+    for cid, version in records:
+        versions_by_id.setdefault(cid, []).append(version)
+    multilingual_lines = []
+    for cid in sorted(versions_by_id):
+        langs = sorted({languages.get((cid, v), "unknown") for v in versions_by_id[cid]})
+        if len(langs) < 2:
+            continue
+        canonical = concepts.CANONICAL_VERSION.get(cid)
+        canonical_lang = languages.get((cid, canonical), "unknown")
+        parallel = [lang for lang in langs if lang != canonical_lang]
+        multilingual_lines.append(
+            f"- `{cid}`: canonical {language_names.get(canonical_lang, canonical_lang)} "
+            f"(`{canonical_lang}`, version `{canonical}`); parallel languages: "
+            + ", ".join(f"`{lang}`" for lang in parallel)
+            + "."
+        )
     lines = [
         "# Concept Vocabulary",
         "",
@@ -327,6 +353,19 @@ def render_vocab_md(records, languages, index):
         "decision and review.",
         "",
         *excluded_lines,
+        "",
+        "### F4 canonical-language policy (Option A, decided 2026-12-23)",
+        "",
+        "Tags are language-specific: they describe keyword matches in one recorded language "
+        "version and are not comparable across languages. The concept index remains "
+        "canonical-language-only, using the single version per corpus ID recorded in "
+        "`CANONICAL_VERSION`. Where an instrument has parallel authentic-language versions, "
+        "the canonical edition is listed below; other language versions remain in their record "
+        "files and may carry their own keyword tags, but are outside the canonical index. Tags "
+        "are not propagated between versions; changing the canonical map or propagating tags "
+        "requires a new documented policy decision, alignment evidence and review.",
+        "",
+        *multilingual_lines,
         "",
         "## Known limitations",
         "",

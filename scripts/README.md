@@ -81,9 +81,13 @@ The F1 coverage policy is explicit in `scripts/concepts.py` (Option A, decided 2
 Korean, Thai and Vietnamese intentionally outside concept-index coverage — recorded with
 empty tags and excluded from the index (empty tags mean “out of scope”, not missing data).
 No claim of whole-corpus concept coverage is made; expanding coverage requires a new documented
-policy decision and review. F4 (canonical-language indexing) remains open: `CANONICAL_VERSION`
-keeps the single canonical-language concept index, and changing it requires a documented
-rebuild and review. After an export change, copy `data/provisions.jsonl` from a scratch
+policy decision and review. F4 canonical-language indexing is also decided (Option A,
+2026-12-23): tags are language-specific and not comparable across versions, and
+`CANONICAL_VERSION` keeps the single canonical-language concept index — German for the Swiss
+multilingual instruments and English for Hong Kong and Malta. Parallel versions remain in
+their records but outside the index, with no propagation; changing the map or propagating
+tags requires a new documented decision, alignment evidence and review. After an export
+change, copy `data/provisions.jsonl` from a scratch
 export as described in “Derived concept checks” below.
 
 ## Outside the corpus manifest

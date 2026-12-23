@@ -4,14 +4,14 @@
   "generated": "2026-12-23",
   "records": 67,
   "jurisdictions": 21,
-  "root_hash": "sha256:1aac4386bfa9a51ec0da1e5fbac86bc1201bf52723db2f23f8192789e48ef636",
+  "root_hash": "sha256:b264a6b22c08fb05df5eb23b5bd070180e692c17cc98afa03f71d96a4d6afe9d",
   "files": {
     ".gitattributes": "sha256:30a1244c4e42e2fcf0f098e4432434aa61fd31f769a317d5fef89e3de67689ea",
-    "CHANGELOG.md": "sha256:029b2c17187477a5b0932259b67378c01bd3ee8aa4dfd0fde1a70cffca968ad9",
+    "CHANGELOG.md": "sha256:4e584b55e9a80f13bbac38848286d1b60df80a651630ee976bdf0ed1c2b5d2e6",
     "CITATION.cff": "sha256:181fe227b89a7563063fb7df3a599f1fd46844b7f2cfe2a960906fc93dc499fd",
     "LICENSE": "sha256:4bc3e06405a199798296b09cdb367226e8a989a4b65963ed5a82ea01408741aa",
     "NOTICE": "sha256:cc850fc3241e33200c6bd588991c92a82d5e2183a6b2b277dbcf7621d2cc9a38",
-    "README.md": "sha256:065b45f1ccc1d2081f04b1be98856a6d91921d7325d17c9248c177386dff5478",
+    "README.md": "sha256:55d6f6f8e65f50f10ee2932f9b2e0308109c9bff2cd97318a9efe65832084a75",
     "authoritative/ae/decision/cabinet-va-2022/2022-12-12/metadata.yaml": "sha256:20e5972722c88017b7221c1703340a17351db1a86b3a967cb63a6dcef82dadcb",
     "authoritative/ae/decision/cabinet-va-2022/2022-12-12/original.pdf": "sha256:eff9a21e83fe3102f1731b5950597777d6b078af080cf10ffbbd594c137d41cb",
     "authoritative/ae/decision/cabinet-va-2022/2022-12-12/text.txt": "sha256:0f8477f324f418e2108c5e847237f4016d66b3c6fda41acfbfd6c60f00465d19",
@@ -423,6 +423,6 @@
     "derived/hk/ordinance/stablecoins-2025/2026-09-10_zh-Hant/concepts.json": "sha256:023de002cd76aedcf69153e35035c370b8e3048e5fbcb1750a2ed5be8313f4fe",
     "derived/hk/ordinance/stablecoins-2025/2026-09-10_zh-Hant/derived-metadata.yaml": "sha256:6172c4a2431b070f98fda827dae565eff97214f699d9ad8218ead548e460a1ae",
     "schema/akn-registry.json": "sha256:a10d6b6944ec8873d5c5d3f70e7eb94e0c5824a749a9e6c297aac6a5d3160d7f",
-    "derived/concept-index.md": "sha256:227a98c372e0859af521947ab0f3004123921467536b7902d9f25bf7d83185b1"
+    "derived/concept-index.md": "sha256:f5ab083be235baaceefdf50fd08d08ce5e624cf9cb2664df14698796d498b59d"
   }
 }
