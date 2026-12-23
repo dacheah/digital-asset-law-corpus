@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased — 2026-12-23
+
+Currency refresh of the ten stale manual-source records; no new instruments (still 57 instruments across 21 jurisdictions; 67 dated authoritative records).
+
+- Switzerland: added Fedlex consolidations of the Code of Obligations (SR 220, Art. 973d–973i) at 1 October 2026 (de/fr/it) and FinfraG (SR 958.1, Art. 73a–73f) at 1 February 2024 (de/fr/it), superseding the 2026-01-01 and 2024-01-01 records. Missing marginal/article headings restored.
+- Hong Kong: added HKeL verified-copy records for Cap. 615 Part 5B at 24 September 2026 (en, zh-Hant; full Part 5B, 80 sections) and Cap. 656 at 10 September 2026 (en, zh-Hant; E.R. 2 of 2026 omissions reflected), superseding the 2023-06-01 and 2025-08-01 records. Traditional Chinese source URLs now use the resolving `!zh-Hant-HK` form.
+- Supersession links (`supersedes` / `superseded_by`) recorded on both old and new version metadata; derived structure/concept metadata generated for the new versions; `data/` exports regenerated; the concept index indexes the current canonical version once per instrument; `monitoring/sources.json` notes updated to the held versions.
+- Integrity: `corpus_manifest.json` regenerated; `verify_integrity.py` → GREEN (416 files, root hash reproduces).
+
 ## v1.0.1 — 2026-07-11
 
 Tooling and metadata patch. No change to the corpus contents (still 57 instruments across 21 jurisdictions).

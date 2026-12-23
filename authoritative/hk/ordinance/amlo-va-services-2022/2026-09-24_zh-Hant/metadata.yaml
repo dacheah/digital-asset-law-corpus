@@ -1,0 +1,76 @@
+corpus_id: hk/ordinance/amlo-va-services-2022
+version_id: 2026-09-24_zh-Hant
+title: 《打擊洗錢及恐怖分子資金籌集條例》(第615章) — 第5B部 (規管涉及虛擬資產的活動)
+short_title: Hong Kong AMLO (Cap. 615) Part 5B — VA services / VATP licensing (Traditional Chinese)
+jurisdiction: HKG
+document_type: ordinance
+official_citation: 《打擊洗錢及恐怖分子資金籌集條例》(第615章)第5B部（虛擬資產服務的規管），由2022年第15號第4條加入；2023年6月1日起實施；經核證文本日期：2026年9月24日
+authentic_languages:
+- en
+- zh-Hant
+adoption_date: '2022-12-07'
+entry_into_force_date: '2023-06-01'
+source_url: https://www.elegislation.gov.hk/hk/cap615!zh-Hant-HK
+source_publisher: Hong Kong SAR — Department of Justice (e-Legislation); also open data on data.gov.hk
+source_is_official: true
+retrieval_date: '2026-12-23'
+retrieved_by: Project maintainer — official HKeL verified-copy PDF/X and current-version HKeL XML
+original_format: pdf
+original_filename: original.pdf
+content_hash: sha256:af66f71ac528dff13476a8337f2d27b12b802fbedd0edff900fe205e574e2117
+original_sha256: sha256:6853748c7e7513f11cf5f5d54dbff7cffcb2309fca7669a43bde40c042f2fb65
+text_sha256: sha256:af66f71ac528dff13476a8337f2d27b12b802fbedd0edff900fe205e574e2117
+text_fidelity: extracted_verified
+language: zh-Hant
+authoritative_status: official_consolidation
+license: hk-data-gov-psi
+rights_note: 'Hong Kong Government copyright (Copyright Ordinance, Cap. 528). Reuse RESOLVED (JC-032):
+  the Department of Justice publishes HKeL legislation as official open data on data.gov.hk; reproduction/redistribution
+  for commercial and non-commercial use with attribution. Traditional Chinese and English are both authentic
+  (JC-011/013).'
+capture_history:
+- date: '2026-07-10'
+  source_url: https://www.elegislation.gov.hk/hk/cap615!zh-Hant
+  original_sha256: sha256:66d2e04dca649862a4df4512cd6c1ceb8fa92aeb641b97555b125d5d928a5286
+  note: Official HKeL PDF of Cap. 615; text.txt is Part 5B (pages 48–96, sliced from the 第5B部 heading).
+    original.pdf is the whole Cap. 615 PDF (byte-exact anchor).
+- date: '2026-12-23'
+  source_url: https://www.elegislation.gov.hk/hk/cap615!zh-Hant-HK
+  original_sha256: sha256:6853748c7e7513f11cf5f5d54dbff7cffcb2309fca7669a43bde40c042f2fb65
+  note: HKeL verified-copy Whole Chapter PDF/X of Cap. 615 (version dated 24 September 2026; 456 pp),
+    downloaded through the e-Legislation Verified Copy dialog; text.txt is the Part 5B extract rendered
+    from the official HKeL XML (data.gov.hk current-version dataset, cap_615_20260924000000_zh-Hant_c.xml);
+    original.pdf is the whole verified-copy PDF (byte-exact anchor).
+supersedes: hk/ordinance/amlo-va-services-2022/2023-06-01_zh-Hant
+superseded_by: null
+related_documents:
+- hk/ordinance/stablecoins-2025
+provenance_note: 'Traditional Chinese authentic text of Part 5B (虛擬資產服務的規管) of the Anti-Money Laundering
+  and Counter-Terrorist Financing Ordinance (Cap. 615) — the SFC virtual-asset-service (VATP) licensing
+  regime, in operation since 1 June 2023. Parallel authentic-language version of the English Part 5B (the
+  Chinese text prevails equally; JC-013). Scope note (JC-004): only the Track-A market-structure Part
+  5B is stored; AML/CDD duties elsewhere in Cap. 615 belong to Project Origin. text.txt is the Part 5B
+  extract from the official HKeL copy; original.pdf is the whole Cap. 615 (byte-exact anchor). AUTHORITATIVENESS:
+  official_consolidation. LICENCE: hk-data-gov-psi. Recorded neutrally. This version supersedes 2023-06-01.
+  Part 5B was re-extracted from the official HKeL XML and anchored to the verified-copy Whole Chapter
+  PDF/X dated 24 September 2026. The superseded extract ended within s. 53ZTW and omitted s. 53ZTW(k)-(l),
+  s. 53ZTX and s. 53ZTY; the new text carries the full Part 5B (80 sections, through s. 53ZTY). Provision
+  wording is otherwise unchanged. The superseded Traditional Chinese capture recorded the non-resolving
+  !zh-Hant URL; the new record uses !zh-Hant-HK.'
+verification:
+  status: verified
+  method: text.txt is Part 5B (ss. 53ZR–53ZTY) rendered from the official HKeL XML current version dated
+    24 September 2026 (data.gov.hk); original.pdf is the official HKeL verified-copy Whole Chapter PDF/X
+    dated 24 September 2026 (masked as to legal status; 456 pp). Every token of text.txt was checked against
+    the pdftotext -raw text layer of the verified-copy PDF (pages 136–246).
+  verified_by: Project maintainer (HKeL XML rendering; cross-checked against the verified-copy PDF)
+  verified_date: '2026-12-23'
+  note: 'Completeness: character/word multiset delta between the rendered Part 5B and the HKeL XML = 0
+    missing / 0 extra; 0 tokens of text.txt missing from the verified-copy PDF (PDF-only tokens are running
+    headers, footers and page labels only). Structure: 80 sections; 10 Divisions. Compared with superseded
+    2023-06-01_zh-Hant: wording unchanged; the old extract was truncated within s. 53ZTW(j) and omitted
+    s. 53ZTW(k)–(l), s. 53ZTX and s. 53ZTY, now restored.'
+akn_expression_uri: /akn/hk/act/ordinance/2026-09-24/amlo-va-services-2022/zho
+akn_uri: /akn/hk/act/ordinance/2026-09-24/amlo-va-services-2022
+akn_uri_basis: iso3166
+akn_uri_note: ''

@@ -1,16 +1,16 @@
 {
  "concepts": {
-  "aml_vasp_interface": 79,
-  "custody_and_safeguarding": 229,
-  "disclosure_and_reporting": 394,
-  "enforcement_and_penalties": 284,
-  "issuance_and_authorisation": 649,
-  "market_conduct_and_platforms": 378,
-  "prudential_and_risk": 142,
-  "reserves_and_redemption": 127,
-  "scope_and_definitions": 259,
-  "supervision_and_perimeter": 393,
-  "token_classification": 435
+  "aml_vasp_interface": 75,
+  "custody_and_safeguarding": 224,
+  "disclosure_and_reporting": 392,
+  "enforcement_and_penalties": 270,
+  "issuance_and_authorisation": 626,
+  "market_conduct_and_platforms": 366,
+  "prudential_and_risk": 141,
+  "reserves_and_redemption": 121,
+  "scope_and_definitions": 255,
+  "supervision_and_perimeter": 391,
+  "token_classification": 423
  },
  "index": {
   "aml_vasp_interface": [
@@ -111,14 +111,6 @@
     "unit": "Paragraph 3"
    },
    {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 c  Admission et obligations des participants"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 d  Admission de valeurs mobilières fondées sur la TRD"
-   },
-   {
     "corpus_id": "ch/act/dlt-2020",
     "unit": "Art. 67 Abs. 2"
    },
@@ -145,38 +137,6 @@
    {
     "corpus_id": "ph/circular/bsp-vasp-1108-2021",
     "unit": "Paragraph 3"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 1 to the Anti-Money Laundering and Counter- Terrorist Financing Ordinance (Cap. 615) (AMLO)) that is granted a licence under section 53ZRK of the AMLO to provide a VA service (as defined by section 53ZR of the AMLO);"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 6"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 9"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 1 [ss. 2 & 173]"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 2"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 3"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 3—Register and Application for, and Grant of,"
    },
    {
     "corpus_id": "eu/regulation/mica-2023",
@@ -329,6 +289,30 @@
    {
     "corpus_id": "mt/act/vfaa-2018",
     "unit": "Paragraph 7"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 3—Register and Application for, and Grant of, Licences for VA Service"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 9"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Schedule 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
    }
   ],
   "custody_and_safeguarding": [
@@ -629,30 +613,6 @@
     "unit": "Part 10.83—Transitional provisions relating to the Corporations Amendment (Digital Assets Framework) Act 2026"
    },
    {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 a  Définitions"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 e  Autres exigences"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 e  Weitere Anforderungen"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 a  Definizione"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 e  Ulteriori requisiti"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 f  Agevolazioni per piccoli sistemi di negoziazione TRD"
-   },
-   {
     "corpus_id": "ch/act/dlt-2020",
     "unit": "Art. 622 Abs. 1 und 1bis"
    },
@@ -841,76 +801,8 @@
     "unit": "Art. 89, al. 1 et 2, phrase introductive"
    },
    {
-    "corpus_id": "ch/act/co-ledger-securities",
-    "unit": "Art. 973 d Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ( RU 2021 33 ; FF 2020 221 )."
-   },
-   {
     "corpus_id": "ph/circular/bsp-vasp-1108-2021",
     "unit": "preamble/chapeau"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 2—Licensing"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 3—Ownership and Management of Licensee"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 4—Control over Licensee"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 10"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 2"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 4 [ss. 28, 32, 33, 77 & 173]"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 5 [ss. 86 & 173]"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 2"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "(whole text)"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 1—Interpretation"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 3—Register and Application for, and Grant of,"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 5—Provisions Supplementary to Divisions 3 and 4"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 7—Licensed Persons’ Obligations Regarding"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 8—Licensed Provider and its Associated Entities"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 9—Discipline, Intervention and Other Powers"
    },
    {
     "corpus_id": "eu/regulation/mica-rts-conflicts-2025",
@@ -1247,6 +1139,78 @@
    {
     "corpus_id": "mt/act/vfaa-2018",
     "unit": "Provision 5"
+   },
+   {
+    "corpus_id": "ch/act/finfrag-dlt-facility",
+    "unit": "Art. 73 e  Weitere Anforderungen"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 1—Interpretation"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 2—Restriction on Carrying on Activities Involving Virtual Assets"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 3—Register and Application for, and Grant of, Licences for VA Service"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 6—Client Assets"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 7—Licensed Persons’ Obligations Regarding Notification, Annual Fees and Annual Returns"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 8—Licensed Provider and its Associated Entities Required to Submit Audited Accounts etc."
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 9—Discipline, Intervention and Other Powers"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 10—Miscellaneous"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 3"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 6"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 7"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 10"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Schedule 5"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
    }
   ],
   "disclosure_and_reporting": [
@@ -2011,18 +1975,6 @@
     "unit": "Part 6—Exemptions"
    },
    {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 f  Allégements pour les petits systèmes de négociation fondés"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 c  Zulassung von Teilnehmern und deren Pflichten"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 c  Ammissione di partecipanti e loro obblighi"
-   },
-   {
     "corpus_id": "ch/act/dlt-2020",
     "unit": "Art. 73c Zulassung von Teilnehmern und deren Pflichten"
    },
@@ -2101,98 +2053,6 @@
    {
     "corpus_id": "ph/circular/bsp-vasp-1108-2021",
     "unit": "Paragraph 3"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 1 to the Anti-Money Laundering and Counter- Terrorist Financing Ordinance (Cap. 615) (AMLO)) that is granted a licence under section 53ZRK of the AMLO to provide a VA service (as defined by section 53ZR of the AMLO);"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 2—Licensing"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 3—Ownership and Management of Licensee"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 3"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 4"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 5"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 6"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 7"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 8"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 9"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 10"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 1 [ss. 2 & 173]"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 2"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 4 [ss. 28, 32, 33, 77 & 173]"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "(whole text)"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 1—Interpretation"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 2—Restriction on Carrying on Activities Involving"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 3—Register and Application for, and Grant of,"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 4—Approvals by Commission"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 8—Licensed Provider and its Associated Entities"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 9—Discipline, Intervention and Other Powers"
    },
    {
     "corpus_id": "eu/regulation/mica-rts-conflicts-2025",
@@ -2825,6 +2685,102 @@
    {
     "corpus_id": "mt/act/vfaa-2018",
     "unit": "Provision 15"
+   },
+   {
+    "corpus_id": "ch/act/finfrag-dlt-facility",
+    "unit": "Art. 73 c  Zulassung von Teilnehmern und deren Pflichten"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 1—Interpretation"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 2—Restriction on Carrying on Activities Involving Virtual Assets"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 3—Register and Application for, and Grant of, Licences for VA Service"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 5—Provisions Supplementary to Divisions 3 and 4"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 6—Client Assets"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 7—Licensed Persons’ Obligations Regarding Notification, Annual Fees and Annual Returns"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 8—Licensed Provider and its Associated Entities Required to Submit Audited Accounts etc."
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 9—Discipline, Intervention and Other Powers"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 10—Miscellaneous"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 3"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 4"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 5"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 6"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 7"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 8"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 9"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 10"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
    }
   ],
   "enforcement_and_penalties": [
@@ -3401,30 +3357,6 @@
     "unit": "Part 10.83—Transitional provisions relating to the Corporations Amendment (Digital Assets Framework) Act 2026"
    },
    {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 a  Définitions"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 c  Admission et obligations des participants"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 d  Admission de valeurs mobilières fondées sur la TRD"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 c  Zulassung von Teilnehmern und deren Pflichten"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 d  Zulassung von DLT-Effekten und weiteren Vermögenswerten"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 a  Definizione"
-   },
-   {
     "corpus_id": "ch/act/dlt-2020",
     "unit": "Art. 73c Zulassung von Teilnehmern und deren Pflichten"
    },
@@ -3475,134 +3407,6 @@
    {
     "corpus_id": "ph/circular/bsp-vasp-1108-2021",
     "unit": "Paragraph 3"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "preamble/chapeau"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 1—Restrictions on Activities Involving Specified Stablecoins"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 1 to the Anti-Money Laundering and Counter- Terrorist Financing Ordinance (Cap. 615) (AMLO)) that is granted a licence under section 53ZRK of the AMLO to provide a VA service (as defined by section 53ZR of the AMLO);"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 2—Licensing"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 3—Ownership and Management of Licensee"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 4 exists."
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 5—Miscellaneous"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 3"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 4"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 5"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 6"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 7"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 8"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 9"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 10"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 7, which contains transitional provisions, has effect."
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 4 [ss. 28, 32, 33, 77 & 173]"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 2"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 3"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1 Banking Ordinance (Cap. 155)"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 2"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 3"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "(whole text)"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 1—Interpretation"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 2—Restriction on Carrying on Activities Involving"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 3—Register and Application for, and Grant of,"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 4—Approvals by Commission"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 7—Licensed Persons’ Obligations Regarding"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 8—Licensed Provider and its Associated Entities"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 9—Discipline, Intervention and Other Powers"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 10—Miscellaneous"
    },
    {
     "corpus_id": "eu/regulation/mica-rts-conflicts-2025",
@@ -3963,6 +3767,102 @@
    {
     "corpus_id": "mt/act/vfaa-2018",
     "unit": "Paragraph 53"
+   },
+   {
+    "corpus_id": "ch/act/finfrag-dlt-facility",
+    "unit": "Art. 73 c  Zulassung von Teilnehmern und deren Pflichten"
+   },
+   {
+    "corpus_id": "ch/act/finfrag-dlt-facility",
+    "unit": "Art. 73 d  Zulassung von DLT-Effekten und weiteren Vermögenswerten"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 1—Interpretation"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 2—Restriction on Carrying on Activities Involving Virtual Assets"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 3—Register and Application for, and Grant of, Licences for VA Service"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 4—Approvals by Commission"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 7—Licensed Persons’ Obligations Regarding Notification, Annual Fees and Annual Returns"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 8—Licensed Provider and its Associated Entities Required to Submit Audited Accounts etc."
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 9—Discipline, Intervention and Other Powers"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 10—Miscellaneous"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "preamble/chapeau"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 3"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 4"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 5"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 6"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 7"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 8"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 9"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 10"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Schedule 4"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 3"
    }
   ],
   "issuance_and_authorisation": [
@@ -4771,34 +4671,6 @@
     "unit": "Part 10.83—Transitional provisions relating to the Corporations Amendment (Digital Assets Framework) Act 2026"
    },
    {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 d  Admission de valeurs mobilières fondées sur la TRD"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 f  Allégements pour les petits systèmes de négociation fondés"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 c  Zulassung von Teilnehmern und deren Pflichten"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 d  Zulassung von DLT-Effekten und weiteren Vermögenswerten"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 f  Erleichterungen für kleine DLT-Handelssysteme"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 d  Ammissione di valori mobiliari TRD e di altri valori patrimoniali"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 f  Agevolazioni per piccoli sistemi di negoziazione TRD"
-   },
-   {
     "corpus_id": "ch/act/dlt-2020",
     "unit": "Art. 973d"
    },
@@ -4991,224 +4863,12 @@
     "unit": "Art. 154, al. 1, let. a et c, ainsi que 3 et 4"
    },
    {
-    "corpus_id": "ch/act/co-ledger-securities",
-    "unit": "Art. 973 d Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ( RU 2021 33 ; FF 2020 221 )."
-   },
-   {
-    "corpus_id": "ch/act/co-ledger-securities",
-    "unit": "Art. 973 e Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ( RU 2021 33 ; FF 2020 221 )."
-   },
-   {
-    "corpus_id": "ch/act/co-ledger-securities",
-    "unit": "Art. 973 f Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ( RU 2021 33 ; FF 2020 221 )."
-   },
-   {
-    "corpus_id": "ch/act/co-ledger-securities",
-    "unit": "Art. 973 g Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ( RU 2021 33 ; FF 2020 221 )."
-   },
-   {
-    "corpus_id": "ch/act/co-ledger-securities",
-    "unit": "Art. 973 h Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ( RU 2021 33 ; FF 2020 221 )."
-   },
-   {
-    "corpus_id": "ch/act/co-ledger-securities",
-    "unit": "Art. 973 i Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ( RU 2021 33 ; FF 2020 221 )."
-   },
-   {
-    "corpus_id": "ch/act/co-ledger-securities",
-    "unit": "Art. 973 d Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 ( AS 2021 33 ; BBl 2020 233 )."
-   },
-   {
-    "corpus_id": "ch/act/co-ledger-securities",
-    "unit": "Art. 973 e Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 ( AS 2021 33 ; BBl 2020 233 )."
-   },
-   {
-    "corpus_id": "ch/act/co-ledger-securities",
-    "unit": "Art. 973 f Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 ( AS 2021 33 ; BBl 2020 233 )."
-   },
-   {
-    "corpus_id": "ch/act/co-ledger-securities",
-    "unit": "Art. 973 e Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1 er fév. 2021 ( RO 2021 33 ; FF 2020 223 )."
-   },
-   {
     "corpus_id": "ph/circular/bsp-vasp-1108-2021",
     "unit": "preamble/chapeau"
    },
    {
     "corpus_id": "ph/circular/bsp-vasp-1108-2021",
     "unit": "Paragraph 3"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 1—Restrictions on Activities Involving Specified Stablecoins"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 1 to the Anti-Money Laundering and Counter- Terrorist Financing Ordinance (Cap. 615) (AMLO)) that is granted a licence under section 53ZRK of the AMLO to provide a VA service (as defined by section 53ZR of the AMLO);"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 2—Licensing"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 3—Ownership and Management of Licensee"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 4—Control over Licensee"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 4 exists."
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 5—Miscellaneous"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 4"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 5"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 6"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 7"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 8"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 9"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 10"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 1 [ss. 2 & 173]"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 2"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 3 [ss. 22 & 173]"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 4 [ss. 28, 32, 33, 77 & 173]"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 5 [ss. 86 & 173]"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 2"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 2"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 3"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1 Banking Ordinance (Cap. 155)"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 3"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Paragraph 2"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Paragraph 9"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Paragraph 47"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Paragraph 1"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Paragraph 1"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Paragraph 7"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "(whole text)"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 1—Interpretation"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 2—Restriction on Carrying on Activities Involving"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 3—Register and Application for, and Grant of,"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 4—Approvals by Commission"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 5—Provisions Supplementary to Divisions 3 and 4"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 7—Licensed Persons’ Obligations Regarding"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 8—Licensed Provider and its Associated Entities"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 9—Discipline, Intervention and Other Powers"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 10—Miscellaneous"
    },
    {
     "corpus_id": "eu/regulation/mica-rts-conflicts-2025",
@@ -6561,6 +6221,154 @@
    {
     "corpus_id": "mt/act/vfaa-2018",
     "unit": "Paragraph 7"
+   },
+   {
+    "corpus_id": "ch/act/co-ledger-securities",
+    "unit": "Art. 973 d Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233)."
+   },
+   {
+    "corpus_id": "ch/act/co-ledger-securities",
+    "unit": "Art. 973 e Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233)."
+   },
+   {
+    "corpus_id": "ch/act/co-ledger-securities",
+    "unit": "Art. 973 f Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233)."
+   },
+   {
+    "corpus_id": "ch/act/finfrag-dlt-facility",
+    "unit": "Art. 73 c  Zulassung von Teilnehmern und deren Pflichten"
+   },
+   {
+    "corpus_id": "ch/act/finfrag-dlt-facility",
+    "unit": "Art. 73 d  Zulassung von DLT-Effekten und weiteren Vermögenswerten"
+   },
+   {
+    "corpus_id": "ch/act/finfrag-dlt-facility",
+    "unit": "Art. 73 f  Erleichterungen für kleine DLT-Handelssysteme"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 1—Interpretation"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 2—Restriction on Carrying on Activities Involving Virtual Assets"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 3—Register and Application for, and Grant of, Licences for VA Service"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 4—Approvals by Commission"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 5—Provisions Supplementary to Divisions 3 and 4"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 6—Client Assets"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 7—Licensed Persons’ Obligations Regarding Notification, Annual Fees and Annual Returns"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 8—Licensed Provider and its Associated Entities Required to Submit Audited Accounts etc."
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 9—Discipline, Intervention and Other Powers"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 10—Miscellaneous"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 3"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 4"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 5"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 6"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 7"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 8"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 9"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 10"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Schedule 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Schedule 3"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Schedule 4"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Schedule 5"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 3"
    }
   ],
   "market_conduct_and_platforms": [
@@ -7013,78 +6821,6 @@
     "unit": "Part 10.83—Transitional provisions relating to the Corporations Amendment (Digital Assets Framework) Act 2026"
    },
    {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 a  Définitions"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 b  Applicabilité de certaines exigences imposées aux plates-formes"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 c  Admission et obligations des participants"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 d  Admission de valeurs mobilières fondées sur la TRD"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 e  Autres exigences"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 f  Allégements pour les petits systèmes de négociation fondés"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 a  Begriffe"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 b  Geltung bestimmter für Handelsplätze aufgestellter Anforderungen"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 c  Zulassung von Teilnehmern und deren Pflichten"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 d  Zulassung von DLT-Effekten und weiteren Vermögenswerten"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 e  Weitere Anforderungen"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 f  Erleichterungen für kleine DLT-Handelssysteme"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 a  Definizione"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 b  Applicabilità di determinati requisiti stabiliti per le sedi di negoziazione"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 c  Ammissione di partecipanti e loro obblighi"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 d  Ammissione di valori mobiliari TRD e di altri valori patrimoniali"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 e  Ulteriori requisiti"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 f  Agevolazioni per piccoli sistemi di negoziazione TRD"
-   },
-   {
     "corpus_id": "ch/act/dlt-2020",
     "unit": "Art. 973f"
    },
@@ -7357,18 +7093,6 @@
     "unit": "Art. 155, al. 1, phrase introductive"
    },
    {
-    "corpus_id": "ch/act/co-ledger-securities",
-    "unit": "Art. 973 f Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ( RU 2021 33 ; FF 2020 221 )."
-   },
-   {
-    "corpus_id": "ch/act/co-ledger-securities",
-    "unit": "Art. 973 f Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 ( AS 2021 33 ; BBl 2020 233 )."
-   },
-   {
-    "corpus_id": "ch/act/co-ledger-securities",
-    "unit": "Art. 973 f Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1 er fév. 2021 ( RO 2021 33 ; FF 2020 223 )."
-   },
-   {
     "corpus_id": "ph/circular/bsp-vasp-1108-2021",
     "unit": "preamble/chapeau"
    },
@@ -7379,62 +7103,6 @@
    {
     "corpus_id": "tr/law/capital-markets-crypto-7518-2024",
     "unit": "(whole text)"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 2—Licensing"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 4 exists."
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 5"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 9"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 10"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 5 [ss. 86 & 173]"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1 Banking Ordinance (Cap. 155)"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Paragraph 2"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "(whole text)"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 1—Interpretation"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 3—Register and Application for, and Grant of,"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 10—Miscellaneous"
    },
    {
     "corpus_id": "eu/regulation/mica-rts-conflicts-2025",
@@ -8075,6 +7743,98 @@
    {
     "corpus_id": "mt/act/vfaa-2018",
     "unit": "Provision 8"
+   },
+   {
+    "corpus_id": "ch/act/co-ledger-securities",
+    "unit": "Art. 973 f Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233)."
+   },
+   {
+    "corpus_id": "ch/act/finfrag-dlt-facility",
+    "unit": "Art. 73 a  Begriffe"
+   },
+   {
+    "corpus_id": "ch/act/finfrag-dlt-facility",
+    "unit": "Art. 73 b  Geltung bestimmter für Handelsplätze aufgestellter Anforderungen"
+   },
+   {
+    "corpus_id": "ch/act/finfrag-dlt-facility",
+    "unit": "Art. 73 c  Zulassung von Teilnehmern und deren Pflichten"
+   },
+   {
+    "corpus_id": "ch/act/finfrag-dlt-facility",
+    "unit": "Art. 73 d  Zulassung von DLT-Effekten und weiteren Vermögenswerten"
+   },
+   {
+    "corpus_id": "ch/act/finfrag-dlt-facility",
+    "unit": "Art. 73 e  Weitere Anforderungen"
+   },
+   {
+    "corpus_id": "ch/act/finfrag-dlt-facility",
+    "unit": "Art. 73 f  Erleichterungen für kleine DLT-Handelssysteme"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 1—Interpretation"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 2—Restriction on Carrying on Activities Involving Virtual Assets"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 3—Register and Application for, and Grant of, Licences for VA Service"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 7—Licensed Persons’ Obligations Regarding Notification, Annual Fees and Annual Returns"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 9—Discipline, Intervention and Other Powers"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 4"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 5"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 7"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 9"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 10"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Schedule 5"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
    }
   ],
   "prudential_and_risk": [
@@ -8271,18 +8031,6 @@
     "unit": "Division 1—Minimum standards, platform rules and prohibitions for licensees"
    },
    {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 e  Autres exigences"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 e  Weitere Anforderungen"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 e  Ulteriori requisiti"
-   },
-   {
     "corpus_id": "ch/act/dlt-2020",
     "unit": "Art. 73e Weitere Anforderungen"
    },
@@ -8297,42 +8045,6 @@
    {
     "corpus_id": "ph/circular/bsp-vasp-1108-2021",
     "unit": "preamble/chapeau"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 2—Licensing"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 3—Ownership and Management of Licensee"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 3"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 10"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 2"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 5 [ss. 86 & 173]"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 1—Interpretation"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 3—Register and Application for, and Grant of,"
    },
    {
     "corpus_id": "eu/regulation/mica-2023",
@@ -8645,6 +8357,50 @@
    {
     "corpus_id": "mt/act/vfaa-2018",
     "unit": "Provision 3"
+   },
+   {
+    "corpus_id": "ch/act/finfrag-dlt-facility",
+    "unit": "Art. 73 e  Weitere Anforderungen"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 1—Interpretation"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 3—Register and Application for, and Grant of, Licences for VA Service"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 3"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 4"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 10"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Schedule 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Schedule 5"
    }
   ],
   "reserves_and_redemption": [
@@ -8845,10 +8601,6 @@
     "unit": "Part 7—Amendment of the ASIC Act"
    },
    {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 d  Admission de valeurs mobilières fondées sur la TRD"
-   },
-   {
     "corpus_id": "ch/act/dlt-2020",
     "unit": "Art. 973i"
    },
@@ -8865,60 +8617,8 @@
     "unit": "Art. 73d Admission de valeurs mobilières fondées sur la TRD et d’autres valeurs patrimoniales"
    },
    {
-    "corpus_id": "ch/act/co-ledger-securities",
-    "unit": "Art. 973 i Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1 er fév. 2021 ( RO 2021 33 ; FF 2020 223 )."
-   },
-   {
     "corpus_id": "ph/circular/bsp-vasp-1108-2021",
     "unit": "preamble/chapeau"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 2—Licensing"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 5—Miscellaneous"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 3"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 4"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 9"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 10"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 2"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 2"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Paragraph 2"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Paragraph 1"
    },
    {
     "corpus_id": "eu/regulation/mica-2023",
@@ -9155,6 +8855,38 @@
    {
     "corpus_id": "mt/act/vfaa-2018",
     "unit": "Provision 6"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 3"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 4"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 9"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 10"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
    }
   ],
   "scope_and_definitions": [
@@ -9607,14 +9339,6 @@
     "unit": "Part 10.83—Transitional provisions relating to the Corporations Amendment (Digital Assets Framework) Act 2026"
    },
    {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 c  Admission et obligations des participants"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 a  Begriffe"
-   },
-   {
     "corpus_id": "ch/act/dlt-2020",
     "unit": "Art. 108a Der Begriff der intermediärverwahrten Wertpapiere ist im Sinne des Haager Übereinkommens vom 5. Juli 20067 über die auf bestimmte Rechte an intermediärverwahrten Wertpapieren anzuwendende Rechtsordnung zu verstehen."
    },
@@ -9743,116 +9467,8 @@
     "unit": "Art. 73c Admission et obligations des participants"
    },
    {
-    "corpus_id": "ch/act/co-ledger-securities",
-    "unit": "Art. 973 d Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 ( RU 2021 33 ; FF 2020 221 )."
-   },
-   {
-    "corpus_id": "ch/act/co-ledger-securities",
-    "unit": "Art. 973 d Introduit par le ch. I 1 de la LF du 25 sept. 2020 sur l’adaptation du droit fédéral aux développements de la technologie des registres électroniques distribués, en vigueur depuis le 1 er fév. 2021 ( RO 2021 33 ; FF 2020 223 )."
-   },
-   {
     "corpus_id": "ph/circular/bsp-vasp-1108-2021",
     "unit": "preamble/chapeau"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 1—Restrictions on Activities Involving Specified Stablecoins"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 1 to the Anti-Money Laundering and Counter- Terrorist Financing Ordinance (Cap. 615) (AMLO)) that is granted a licence under section 53ZRK of the AMLO to provide a VA service (as defined by section 53ZR of the AMLO);"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 2—Licensing"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 3—Ownership and Management of Licensee"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 4"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 5"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 7"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 8"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 9"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 10"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 2"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1 Banking Ordinance (Cap. 155)"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 2"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 3"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 1—Interpretation"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 2—Restriction on Carrying on Activities Involving"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 3—Register and Application for, and Grant of,"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 4—Approvals by Commission"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 8—Licensed Provider and its Associated Entities"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 9—Discipline, Intervention and Other Powers"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 10—Miscellaneous"
    },
    {
     "corpus_id": "eu/regulation/mica-rts-conflicts-2025",
@@ -10193,6 +9809,106 @@
    {
     "corpus_id": "mt/act/vfaa-2018",
     "unit": "Provision 50"
+   },
+   {
+    "corpus_id": "ch/act/finfrag-dlt-facility",
+    "unit": "Art. 73 a  Begriffe"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 1—Interpretation"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 3—Register and Application for, and Grant of, Licences for VA Service"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 4—Approvals by Commission"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 5—Provisions Supplementary to Divisions 3 and 4"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 7—Licensed Persons’ Obligations Regarding Notification, Annual Fees and Annual Returns"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 8—Licensed Provider and its Associated Entities Required to Submit Audited Accounts etc."
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 9—Discipline, Intervention and Other Powers"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 10—Miscellaneous"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 3"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 4"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 5"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 6"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 7"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 8"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 9"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 10"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Schedule 4"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 3"
    }
   ],
   "supervision_and_perimeter": [
@@ -10597,54 +10313,6 @@
     "unit": "Part 7—Amendment of the ASIC Act"
    },
    {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 b  Applicabilité de certaines exigences imposées aux plates-formes"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 c  Admission et obligations des participants"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 e  Autres exigences"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 f  Allégements pour les petits systèmes de négociation fondés"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 b  Geltung bestimmter für Handelsplätze aufgestellter Anforderungen"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 c  Zulassung von Teilnehmern und deren Pflichten"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 e  Weitere Anforderungen"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 f  Erleichterungen für kleine DLT-Handelssysteme"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 b  Applicabilità di determinati requisiti stabiliti per le sedi di negoziazione"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 c  Ammissione di partecipanti e loro obblighi"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 e  Ulteriori requisiti"
-   },
-   {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 f  Agevolazioni per piccoli sistemi di negoziazione TRD"
-   },
-   {
     "corpus_id": "ch/act/dlt-2020",
     "unit": "Art. 4sexies Für kryptobasierte Vermögenswerte, die die Bank als Depotwerte für Depotkunden hält, kann die FINMA im Einzelfall einen Höchstbetrag festlegen, wenn dies aufgrund der mit dem Geschäft verbundenen Risiken als geboten erscheint. Sie berücksichtigt insbesondere die Funktion der kryptobasierten Vermögenswerte, die ihnen zugrunde liegenden Technologien sowie risikomindernde Faktoren."
    },
@@ -10827,90 +10495,6 @@
    {
     "corpus_id": "ph/circular/bsp-vasp-1108-2021",
     "unit": "preamble/chapeau"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "preamble/chapeau"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 1 to the Anti-Money Laundering and Counter- Terrorist Financing Ordinance (Cap. 615) (AMLO)) that is granted a licence under section 53ZRK of the AMLO to provide a VA service (as defined by section 53ZR of the AMLO);"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 4 exists."
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 5—Miscellaneous"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 4"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 5"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 6"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 7"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 9"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 10"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Paragraph 157"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 1—Interpretation"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 2—Restriction on Carrying on Activities Involving"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 3—Register and Application for, and Grant of,"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 4—Approvals by Commission"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 5—Provisions Supplementary to Divisions 3 and 4"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 7—Licensed Persons’ Obligations Regarding"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 8—Licensed Provider and its Associated Entities"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 9—Discipline, Intervention and Other Powers"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 10—Miscellaneous"
    },
    {
     "corpus_id": "eu/regulation/mica-rts-conflicts-2025",
@@ -11767,6 +11351,130 @@
    {
     "corpus_id": "mt/act/vfaa-2018",
     "unit": "Provision 53"
+   },
+   {
+    "corpus_id": "ch/act/finfrag-dlt-facility",
+    "unit": "Art. 73 b  Geltung bestimmter für Handelsplätze aufgestellter Anforderungen"
+   },
+   {
+    "corpus_id": "ch/act/finfrag-dlt-facility",
+    "unit": "Art. 73 c  Zulassung von Teilnehmern und deren Pflichten"
+   },
+   {
+    "corpus_id": "ch/act/finfrag-dlt-facility",
+    "unit": "Art. 73 e  Weitere Anforderungen"
+   },
+   {
+    "corpus_id": "ch/act/finfrag-dlt-facility",
+    "unit": "Art. 73 f  Erleichterungen für kleine DLT-Handelssysteme"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 1—Interpretation"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 2—Restriction on Carrying on Activities Involving Virtual Assets"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 3—Register and Application for, and Grant of, Licences for VA Service"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 4—Approvals by Commission"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 5—Provisions Supplementary to Divisions 3 and 4"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 7—Licensed Persons’ Obligations Regarding Notification, Annual Fees and Annual Returns"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 8—Licensed Provider and its Associated Entities Required to Submit Audited Accounts etc."
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 9—Discipline, Intervention and Other Powers"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 10—Miscellaneous"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "preamble/chapeau"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 3"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 4"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 5"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 6"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 7"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 8"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 9"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 10"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Schedule 4"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Schedule 5"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 3"
    }
   ],
   "token_classification": [
@@ -12523,10 +12231,6 @@
     "unit": "Part 10.83—Transitional provisions relating to the Corporations Amendment (Digital Assets Framework) Act 2026"
    },
    {
-    "corpus_id": "ch/act/finfrag-dlt-facility",
-    "unit": "Art. 73 d  Zulassung von DLT-Effekten und weiteren Vermögenswerten"
-   },
-   {
     "corpus_id": "ch/act/dlt-2020",
     "unit": "Art. 622 Abs. 1 und 1bis"
    },
@@ -12631,168 +12335,8 @@
     "unit": "Art. 73d Zulassung von DLT-Effekten und weiteren Vermögenswerten"
    },
    {
-    "corpus_id": "ch/act/co-ledger-securities",
-    "unit": "Art. 973 d Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 ( AS 2021 33 ; BBl 2020 233 )."
-   },
-   {
-    "corpus_id": "ch/act/co-ledger-securities",
-    "unit": "Art. 973 e Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 ( AS 2021 33 ; BBl 2020 233 )."
-   },
-   {
-    "corpus_id": "ch/act/co-ledger-securities",
-    "unit": "Art. 973 f Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 ( AS 2021 33 ; BBl 2020 233 )."
-   },
-   {
-    "corpus_id": "ch/act/co-ledger-securities",
-    "unit": "Art. 973 g Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 ( AS 2021 33 ; BBl 2020 233 )."
-   },
-   {
-    "corpus_id": "ch/act/co-ledger-securities",
-    "unit": "Art. 973 h Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 ( AS 2021 33 ; BBl 2020 233 )."
-   },
-   {
-    "corpus_id": "ch/act/co-ledger-securities",
-    "unit": "Art. 973 i Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 ( AS 2021 33 ; BBl 2020 233 )."
-   },
-   {
     "corpus_id": "ph/circular/bsp-vasp-1108-2021",
     "unit": "preamble/chapeau"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "preamble/chapeau"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 2"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 1—Restrictions on Activities Involving Specified Stablecoins"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 1 to the Anti-Money Laundering and Counter- Terrorist Financing Ordinance (Cap. 615) (AMLO)) that is granted a licence under section 53ZRK of the AMLO to provide a VA service (as defined by section 53ZR of the AMLO);"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 2—Licensing"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 3—Ownership and Management of Licensee"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 4—Control over Licensee"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Division 5—Miscellaneous"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 3"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 4"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 5"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 6"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 7"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 8"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 9"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 10"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 2"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 4 [ss. 28, 32, 33, 77 & 173]"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Schedule 5 [ss. 86 & 173]"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 2"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 3"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 1 Banking Ordinance (Cap. 155)"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 2"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Part 3"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Paragraph 2"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Paragraph 139"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Paragraph 1"
-   },
-   {
-    "corpus_id": "hk/ordinance/stablecoins-2025",
-    "unit": "Paragraph 7"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "(whole text)"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 1—Interpretation"
-   },
-   {
-    "corpus_id": "hk/ordinance/amlo-va-services-2022",
-    "unit": "Division 3—Register and Application for, and Grant of,"
    },
    {
     "corpus_id": "eu/regulation/mica-rts-conflicts-2025",
@@ -13509,6 +13053,122 @@
    {
     "corpus_id": "mt/act/vfaa-2018",
     "unit": "Paragraph 65"
+   },
+   {
+    "corpus_id": "ch/act/co-ledger-securities",
+    "unit": "Art. 973 d Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233)."
+   },
+   {
+    "corpus_id": "ch/act/co-ledger-securities",
+    "unit": "Art. 973 e Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233)."
+   },
+   {
+    "corpus_id": "ch/act/co-ledger-securities",
+    "unit": "Art. 973 f Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233)."
+   },
+   {
+    "corpus_id": "ch/act/co-ledger-securities",
+    "unit": "Art. 973 g Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233)."
+   },
+   {
+    "corpus_id": "ch/act/co-ledger-securities",
+    "unit": "Art. 973 h Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233)."
+   },
+   {
+    "corpus_id": "ch/act/co-ledger-securities",
+    "unit": "Art. 973 i Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233)."
+   },
+   {
+    "corpus_id": "ch/act/finfrag-dlt-facility",
+    "unit": "Art. 73 d  Zulassung von DLT-Effekten und weiteren Vermögenswerten"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "preamble/chapeau"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 1—Interpretation"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 2—Restriction on Carrying on Activities Involving Virtual Assets"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 3—Register and Application for, and Grant of, Licences for VA Service"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 9—Discipline, Intervention and Other Powers"
+   },
+   {
+    "corpus_id": "hk/ordinance/amlo-va-services-2022",
+    "unit": "Division 10—Miscellaneous"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "preamble/chapeau"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 3"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 4"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 6"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 7"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 8"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 9"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 10"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Schedule 4"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 1"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 2"
+   },
+   {
+    "corpus_id": "hk/ordinance/stablecoins-2025",
+    "unit": "Part 3"
    }
   ]
  }

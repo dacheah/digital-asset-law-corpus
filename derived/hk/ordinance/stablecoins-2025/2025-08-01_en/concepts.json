@@ -17,8 +17,8 @@
     "aml_vasp_interface"
   ],
   "tagging_method": "rule_based",
-  "is_canonical_for_concepts": true,
-  "canonical_version_id": "2025-08-01_en",
+  "is_canonical_for_concepts": false,
+  "canonical_version_id": "2026-09-10_en",
   "document_concepts": [
     "aml_vasp_interface",
     "custody_and_safeguarding",
@@ -362,5 +362,6 @@
         "aml_vasp_interface"
       ]
     }
-  ]
+  ],
+  "indexing_note": "Superseded version. Concept tags for this instrument are indexed once under the current canonical version '2026-09-10_en' to avoid double-counting; the per-unit tags here are the keyword pass over this version's text and are not added to the corpus concept-index."
 }

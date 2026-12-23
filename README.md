@@ -14,7 +14,8 @@ nothing generated is ever presented as authoritative.
 
 ## What's here
 
-**57 authoritative instruments across 21 jurisdictions**, in their authentic enacting languages
+**57 authoritative instruments across 21 jurisdictions** (67 dated authoritative records, with superseded
+versions retained), in their authentic enacting languages
 (Arabic, Chinese (Simplified & Traditional), English, French, German, Indonesian, Italian, Japanese,
 Korean, Maltese, Portuguese, Spanish, Thai, Turkish, Vietnamese). Parallel authentic-language texts
 (e.g. Switzerland de/fr/it, Hong Kong en/zh-Hant) are recorded as separate records under one instrument.

@@ -1,0 +1,90 @@
+corpus_id: hk/ordinance/stablecoins-2025
+version_id: 2026-09-10_en
+title: Stablecoins Ordinance (Cap. 656)
+short_title: Stablecoins Ordinance (Cap. 656) — English
+jurisdiction: HKG
+document_type: ordinance
+official_citation: Stablecoins Ordinance (Cap. 656) (Hong Kong); commenced 1 Aug 2025, L.N. 125 of 2025;
+  HKeL verified-copy version dated 10 September 2026
+authentic_languages:
+- en
+- zh-Hant
+entry_into_force_date: '2025-08-01'
+effective_date: '2025-08-01'
+source_url: https://www.elegislation.gov.hk/hk/cap656!en
+source_publisher: Hong Kong e-Legislation (Department of Justice, HKSAR)
+source_is_official: true
+retrieval_date: '2026-12-23'
+retrieved_by: Project maintainer — official HKeL verified-copy Whole Chapter PDF/X dated 10 September
+  2026
+original_format: pdf
+original_filename: original.pdf
+content_hash: sha256:99aa784b67b027594375704ff689a1e8e9bed887a8c4ec5d042cebdc3fa5de74
+original_sha256: sha256:123056869ff11d9d0bb4e5d0fdd2e2c271ead480e370dfac7f4935e395699cb5
+text_sha256: sha256:99aa784b67b027594375704ff689a1e8e9bed887a8c4ec5d042cebdc3fa5de74
+text_fidelity: extracted_verified
+language: en
+authoritative_status: official_consolidation
+license: hk-data-gov-psi
+rights_note: 'Hong Kong Government copyright (Copyright Ordinance, Cap. 528). Reuse RESOLVED (verified
+  2026-07-10): the Department of Justice publishes the full Hong Kong e-Legislation corpus (current and
+  past versions, in English, Traditional Chinese and Simplified Chinese) as official OPEN DATA on data.gov.hk
+  (dataset hk-doj-hkel-legislation-current). The data.gov.hk Terms and Conditions grant a free-of-charge,
+  worldwide licence to browse, download, distribute, reproduce and print the data for BOTH commercial
+  and non-commercial purposes, subject to (a) clear attribution acknowledging the Government''s ownership
+  of the data and (b) an indemnity, the data being provided ''as is''. The authoritative text stored here
+  is the byte-exact HKeL verified copy; the identical DoJ legislation published under the data.gov.hk
+  open terms is the reuse basis. ATTRIBUTION REQUIRED on redistribution. Licence id: hk-data-gov-psi (JC-031).'
+capture_history:
+- date: '2026-07-08'
+  source_url: https://www.elegislation.gov.hk/hk/cap656
+  original_sha256: sha256:15330258445c68ec70d6cd90c66b05605949b88f5bd3a394c7d9f85860b23b85
+  note: 'Initial capture: HKeL PDF, English current version (Cap. 656), manually downloaded and staged.'
+- date: '2026-12-23'
+  source_url: https://www.elegislation.gov.hk/hk/cap656!en
+  original_sha256: sha256:123056869ff11d9d0bb4e5d0fdd2e2c271ead480e370dfac7f4935e395699cb5
+  note: HKeL verified-copy Whole Chapter PDF/X of Cap. 656 (version dated 10 September 2026; 256 pp),
+    downloaded through the e-Legislation Verified Copy dialog; text.txt extracted with pdftotext -layout
+    (running headers/footers and page labels stripped; wrapped lines re-joined); original.pdf is the whole
+    verified-copy PDF (byte-exact anchor).
+verification:
+  status: verified
+  method: text.txt extracted from the official HKeL verified-copy Whole Chapter PDF/X dated 10 September
+    2026 (256 pp) using pdftotext -layout; running page headers and footers (footers bearing either 10.9.2026
+    or 1.8.2025) and page labels were removed and wrapped lines re-joined by indentation; original.pdf
+    is the verified-copy PDF/X byte-exact anchor.
+  reference: HKeL Cap. 656 verified-copy Whole Chapter PDF/X (version dated 10 September 2026)
+  verified_by: Project maintainer (PDF text extraction; token-completeness check)
+  verified_date: '2026-12-23'
+  note: 'Completeness: token multiset of text.txt equals the cleaned PDF content lines (0 missing / 0
+    extra); every token of text.txt is present in a pdftotext -raw extraction of the whole PDF (PDF-only
+    tokens are page apparatus only). Structure: 262 numbered section headings; 18 Parts. Changes from
+    superseded 2025-08-01: E.R. 2 of 2026 omitted spent provisions (enacting provision, s. 1(2), s. 176,
+    Schedule 8) and corrected entites to entities; wording otherwise unchanged; section-number set identical.'
+supersedes: hk/ordinance/stablecoins-2025/2025-08-01_en
+superseded_by: null
+related_documents: []
+provenance_note: 'Stablecoins Ordinance (Cap. 656), Hong Kong — the English AUTHENTIC text (HKeL current
+  version, in force from 1 Aug 2025; L.N. 125 of 2025). Under the Official Languages Ordinance (Cap. 5)
+  and the Basic Law, Hong Kong legislation is enacted in English and Traditional Chinese and BOTH are
+  equally AUTHENTIC — neither is a translation. This record is the English text; its parallel authentic-language
+  sibling is version 2026-09-10_zh-Hant (Traditional Chinese) of the same corpus_id (JC-013). original.pdf
+  is the HKeL PDF (byte-exact anchor); text.txt is extracted with pdftotext -layout and the HKeL margin-column
+  enumerators ((1)/(a)/(i)/section numbers) rejoined to their text — disclosed cleaning, wording unchanged.
+  CROSS-CHECKED: ~100% token-type overlap with the raw extraction, and the English and Chinese texts are
+  structurally PARALLEL (176 numbered sections in the body in each, plus 86 numbered headings in the Schedules;
+  262 numbered headings parsed overall). AUTHENTICATION: this version is the HKeL verified-copy Whole
+  Chapter PDF/X dated 10 September 2026, carrying the verified-copy stamp and legal-status footer; the
+  superseded record was a print output whose verified-copy status had not been confirmed. LICENCE: hk-data-gov-psi
+  (reuse RESOLVED, verified 2026-07-10; attribution required on redistribution). Opens the Asia track;
+  rehearses the mainland-China (Simplified) challenge. Recorded on its own terms (JC-003/JC-007). This
+  version supersedes 2025-08-01. It is the HKeL verified-copy Whole Chapter PDF/X dated 10 September 2026
+  (page footers carry either 10.9.2026 on changed pages or 1.8.2025 on unchanged pages); the text is extracted
+  from that verified copy. Editorial Revision E.R. 2 of 2026 omitted spent provisions (the enacting provision,
+  s. 1(2), s. 176 and Schedule 8) and corrected entites to entities; the section-number set is identical.
+  The superseded record had authentic_text status from a print PDF whose verified-copy status had not
+  been confirmed; this version carries the verified-copy stamp and is recorded as official_consolidation.'
+akn_expression_uri: /akn/hk/act/ordinance/2026-09-10/stablecoins-2025/eng
+akn_uri: /akn/hk/act/ordinance/2026-09-10/stablecoins-2025
+akn_uri_basis: iso3166
+akn_uri_note: ''

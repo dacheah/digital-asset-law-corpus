@@ -87,7 +87,7 @@
     "name": "ch/act/co-ledger-securities - Swiss Code of Obligations (SR 220) — ledger-based securities, Art. 973d–973i (French)",
     "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/fr",
     "expect_contains": "Swiss Code of Obligations (SR 220) — ledger-base",
-    "note": "held version 2026-01-01_fr; retrieved 2026-07-10",
+    "note": "held version 2026-10-01_fr; retrieved 2026-12-23",
     "last_checked": "2026-12-22T12:14:21Z",
     "render": "spa",
     "monitor_note": "Fedlex is a JavaScript single-page app; a stdlib GET returns only the notice page. The official consolidated text is served only from date-versioned filestore HTML URLs discovered at runtime, so no stable latest-text GET exists."
@@ -96,7 +96,7 @@
     "name": "ch/act/co-ledger-securities - Swiss Code of Obligations (SR 220) — ledger-based securities, Art. 973d–973i (German)",
     "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/de",
     "expect_contains": "Swiss Code of Obligations (SR 220) — ledger-base",
-    "note": "held version 2026-01-01_de; retrieved 2026-07-10",
+    "note": "held version 2026-10-01_de; retrieved 2026-12-23",
     "last_checked": "2026-12-22T12:14:21Z",
     "render": "spa",
     "monitor_note": "Fedlex is a JavaScript single-page app; a stdlib GET returns only the notice page. The official consolidated text is served only from date-versioned filestore HTML URLs discovered at runtime, so no stable latest-text GET exists."
@@ -105,7 +105,7 @@
     "name": "ch/act/co-ledger-securities - Swiss Code of Obligations (SR 220) — ledger-based securities, Art. 973d–973i (Italian)",
     "url": "https://www.fedlex.admin.ch/eli/cc/27/317_321_377/it",
     "expect_contains": "Swiss Code of Obligations (SR 220) — ledger-base",
-    "note": "held version 2026-01-01_it; retrieved 2026-07-10",
+    "note": "held version 2026-10-01_it; retrieved 2026-12-23",
     "last_checked": "2026-12-22T12:14:21Z",
     "render": "spa",
     "monitor_note": "Fedlex is a JavaScript single-page app; a stdlib GET returns only the notice page. The official consolidated text is served only from date-versioned filestore HTML URLs discovered at runtime, so no stable latest-text GET exists."
@@ -141,7 +141,7 @@
     "name": "ch/act/finfrag-dlt-facility - Swiss FinfraG (SR 958.1) — DLT trading facility, Art. 73a–73f (French)",
     "url": "https://www.fedlex.admin.ch/eli/cc/2015/853/fr",
     "expect_contains": "Swiss FinfraG (SR 958.1) — DLT trading facility,",
-    "note": "held version 2024-01-01_fr; retrieved 2026-07-10",
+    "note": "held version 2024-02-01_fr; retrieved 2026-12-23",
     "last_checked": "2026-12-22T12:14:21Z",
     "render": "spa",
     "monitor_note": "Fedlex is a JavaScript single-page app; a stdlib GET returns only the notice page. The official consolidated text is served only from date-versioned filestore HTML URLs discovered at runtime, so no stable latest-text GET exists."
@@ -150,7 +150,7 @@
     "name": "ch/act/finfrag-dlt-facility - Swiss FinfraG (SR 958.1) — DLT trading facility, Art. 73a–73f (German)",
     "url": "https://www.fedlex.admin.ch/eli/cc/2015/853/de",
     "expect_contains": "Swiss FinfraG (SR 958.1) — DLT trading facility,",
-    "note": "held version 2024-01-01_de; retrieved 2026-07-10",
+    "note": "held version 2024-02-01_de; retrieved 2026-12-23",
     "last_checked": "2026-12-22T12:14:21Z",
     "render": "spa",
     "monitor_note": "Fedlex is a JavaScript single-page app; a stdlib GET returns only the notice page. The official consolidated text is served only from date-versioned filestore HTML URLs discovered at runtime, so no stable latest-text GET exists."
@@ -159,7 +159,7 @@
     "name": "ch/act/finfrag-dlt-facility - Swiss FinfraG (SR 958.1) — DLT trading facility, Art. 73a–73f (Italian)",
     "url": "https://www.fedlex.admin.ch/eli/cc/2015/853/it",
     "expect_contains": "Swiss FinfraG (SR 958.1) — DLT trading facility,",
-    "note": "held version 2024-01-01_it; retrieved 2026-07-10",
+    "note": "held version 2024-02-01_it; retrieved 2026-12-23",
     "last_checked": "2026-12-22T12:14:21Z",
     "render": "spa",
     "monitor_note": "Fedlex is a JavaScript single-page app; a stdlib GET returns only the notice page. The official consolidated text is served only from date-versioned filestore HTML URLs discovered at runtime, so no stable latest-text GET exists."
@@ -274,7 +274,7 @@
     "name": "hk/ordinance/amlo-va-services-2022 - Hong Kong AMLO (Cap. 615) Part 5B — VA services / VATP licensing (English)",
     "url": "https://www.elegislation.gov.hk/hk/cap615!en",
     "expect_contains": "Hong Kong AMLO (Cap. 615) Part 5B — VA services ",
-    "note": "held version 2023-06-01_en; retrieved 2026-07-10",
+    "note": "held version 2026-09-24_en; retrieved 2026-12-23",
     "last_checked": "2026-12-22T12:14:21Z",
     "render": "spa",
     "monitor_note": "Hong Kong e-Legislation is a JavaScript-gated portal; a stdlib GET returns only a loading shell."
@@ -283,7 +283,7 @@
     "name": "hk/ordinance/amlo-va-services-2022 - Hong Kong AMLO (Cap. 615) Part 5B — VA services / VATP licensing (Traditional Chinese)",
     "url": "https://www.elegislation.gov.hk/hk/cap615!zh-Hant-HK",
     "expect_contains": "Hong Kong AMLO (Cap. 615) Part 5B — VA services ",
-    "note": "held version 2023-06-01_zh-Hant; retrieved 2026-07-10",
+    "note": "held version 2026-09-24_zh-Hant; retrieved 2026-12-23",
     "last_checked": "2026-12-22T12:14:21Z",
     "render": "spa",
     "monitor_note": "Hong Kong e-Legislation is a JavaScript-gated portal; a stdlib GET returns only a loading shell."
@@ -292,7 +292,7 @@
     "name": "hk/ordinance/stablecoins-2025 - Stablecoins Ordinance (Cap. 656) — English",
     "url": "https://www.elegislation.gov.hk/hk/cap656!en",
     "expect_contains": "Stablecoins Ordinance (Cap. 656) — English",
-    "note": "held version 2025-08-01_en; retrieved 2026-07-08",
+    "note": "held version 2026-09-10_en; retrieved 2026-12-23",
     "last_checked": "2026-12-22T12:14:21Z",
     "render": "spa",
     "monitor_note": "Hong Kong e-Legislation is a JavaScript-gated portal; a stdlib GET returns only a loading shell."
@@ -301,7 +301,7 @@
     "name": "hk/ordinance/stablecoins-2025 - Stablecoins Ordinance (Cap. 656) — Traditional Chinese",
     "url": "https://www.elegislation.gov.hk/hk/cap656!zh-Hant-HK",
     "expect_contains": "Stablecoins Ordinance (Cap. 656) — Traditional C",
-    "note": "held version 2025-08-01_zh-Hant; retrieved 2026-07-08",
+    "note": "held version 2026-09-10_zh-Hant; retrieved 2026-12-23",
     "last_checked": "2026-12-22T12:14:21Z",
     "render": "spa",
     "monitor_note": "Hong Kong e-Legislation is a JavaScript-gated portal; a stdlib GET returns only a loading shell."

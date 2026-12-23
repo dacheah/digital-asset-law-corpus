@@ -35,7 +35,7 @@ capture_history:
   note: 'Fedlex consolidation of the FinfraG (SR 958.1), French, Stand 1.1.2024: whole-act PDF/A (anchor)
     + XML (text source).'
 supersedes: null
-superseded_by: null
+superseded_by: ch/act/finfrag-dlt-facility/2024-02-01_fr
 related_documents:
 - ch/act/dlt-2020
 provenance_note: 'The DLT trading facility (DLT-Handelssystem) licence in the Financial Market Infrastructure

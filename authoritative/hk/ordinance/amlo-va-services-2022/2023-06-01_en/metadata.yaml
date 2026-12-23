@@ -37,7 +37,7 @@ capture_history:
   note: Official HKeL PDF of Cap. 615; text.txt is Part 5B (pages 61–123, sliced from the 'Part 5B' heading).
     original.pdf is the whole Cap. 615 PDF (byte-exact anchor).
 supersedes: null
-superseded_by: null
+superseded_by: hk/ordinance/amlo-va-services-2022/2026-09-24_en
 related_documents:
 - hk/ordinance/stablecoins-2025
 provenance_note: 'The SFC virtual-asset trading platform (VATP) licensing regime: Part 5B (Regulation

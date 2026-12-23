@@ -18,7 +18,7 @@
   ],
   "tagging_method": "rule_based",
   "is_canonical_for_concepts": false,
-  "canonical_version_id": "2026-01-01_de",
+  "canonical_version_id": "2026-10-01_de",
   "document_concepts": [
     "issuance_and_authorisation",
     "market_conduct_and_platforms",
@@ -51,5 +51,5 @@
       ]
     }
   ],
-  "indexing_note": "Parallel authentic-language version. Concept tags for this instrument are indexed once under the canonical version '2026-01-01_de' to avoid double-counting; the per-unit tags here are the keyword pass over this language's text and are not added to the corpus concept-index."
+  "indexing_note": "Superseded version. Concept tags for this instrument are indexed once under the current canonical version '2026-10-01_de' to avoid double-counting; the per-unit tags here are the keyword pass over this version's text and are not added to the corpus concept-index."
 }
