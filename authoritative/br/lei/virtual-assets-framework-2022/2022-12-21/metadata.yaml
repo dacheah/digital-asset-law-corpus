@@ -20,7 +20,7 @@ retrieved_by: Project maintainer — manual download of the official HTML from P
 original_format: html
 original_filename: original.html
 content_hash: sha256:c311872a7fac38b44ceebbede2dbe526244c01a7a218c72b791648f2cd5a7d01
-original_sha256: sha256:7b701f3b454bba297b82e72ef70eeee781b788ee53275cbd4ae947259d3cd0d2
+original_sha256: sha256:12d5d41ae27cde6b23af63fa7362af8c2b6438b28c52e318ff462f5d0752a7a5
 text_sha256: sha256:c311872a7fac38b44ceebbede2dbe526244c01a7a218c72b791648f2cd5a7d01
 text_fidelity: extracted_verified
 language: pt-BR
@@ -44,6 +44,17 @@ capture_history:
     the enacted text extracted from the page''s paragraph (<p>) elements. The captured text was independently
     cross-checked against the live Planalto page (14 articles; Art. 14 = 180-day commencement; signatories
     confirmed).'
+- date: '2026-12-23'
+  source_url: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/L14478.htm
+  original_sha256: sha256:12d5d41ae27cde6b23af63fa7362af8c2b6438b28c52e318ff462f5d0752a7a5
+  note: 'Integrity reconciliation (issue #4): the original.html committed in d3c6009 (2026-07-11, unchanged
+    on main) hashes to sha256:12d5d41ae27cde6b23af63fa7362af8c2b6438b28c52e318ff462f5d0752a7a5, not the
+    sha256:7b701f3b454bba297b82e72ef70eeee781b788ee53275cbd4ae947259d3cd0d2 recorded for the 2026-07-09
+    capture. The committed HTML was re-attested against text.txt on 2026-12-23: all 72 non-empty lines and
+    21 blocks appear verbatim after whitespace normalisation (0 missing); every non-whitespace character in
+    text.txt is present in the page text; Art. 1º–Art. 14 are present. original_sha256 corrected to the stored
+    bytes; the 2026-07-09 capture hash is retained above as history. The capture bytes with the 7b701f...
+    hash were not committed to the repository.'
 verification:
   status: verified
   method: 'text.txt (the enacted Portuguese text) verified against original.html by two checks, plus an
@@ -69,7 +80,11 @@ verification:
     and 9.613/1998), identified deterministically by strict article-number consecutiveness so that quoted
     provisions do not masquerade as top-level articles. No text is added, lost or reordered by this
     grouping. Units delimited by blank lines; canonical UTF-8/LF by tooling (source Windows-1252).
-    Authoritative as authentic_text — the official Planalto publication of the enacted law.'
+    Authoritative as authentic_text — the official Planalto publication of the enacted law. RE-ATTESTED
+    2026-12-23 (issue #4): the committed original.html (sha256:12d5d41ae27cde6b23af63fa7362af8c2b6438b28c52e318ff462f5d0752a7a5)
+    was checked against text.txt; all 72 non-empty lines and 21 blocks appear verbatim after whitespace
+    normalisation (0 missing), every non-whitespace character in text.txt is present in the page text, and
+    Art. 1º–Art. 14 are present; metadata original_sha256 corrected to the stored bytes; see capture_history.'
 supersedes: null
 superseded_by: null
 related_documents:
