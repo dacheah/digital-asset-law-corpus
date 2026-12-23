@@ -46,7 +46,6 @@
         "prudential_and_risk",
         "supervision_and_perimeter",
         "disclosure_and_reporting",
-        "enforcement_and_penalties",
         "aml_vasp_interface"
       ]
     },
@@ -61,9 +60,9 @@
       "unit_id": "u0003",
       "unit": "Paragraph 3",
       "concepts": [
+        "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
-        "disclosure_and_reporting",
         "enforcement_and_penalties",
         "aml_vasp_interface"
       ]

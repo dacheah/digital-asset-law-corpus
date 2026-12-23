@@ -24,9 +24,6 @@
     "disclosure_and_reporting",
     "enforcement_and_penalties",
     "issuance_and_authorisation",
-    "market_conduct_and_platforms",
-    "prudential_and_risk",
-    "reserves_and_redemption",
     "scope_and_definitions",
     "supervision_and_perimeter",
     "token_classification"
@@ -43,8 +40,7 @@
       "unit_id": "u0002",
       "unit": "Art. 1",
       "concepts": [
-        "token_classification",
-        "supervision_and_perimeter"
+        "token_classification"
       ]
     },
     {
@@ -52,9 +48,7 @@
       "unit": "Art. 2",
       "concepts": [
         "scope_and_definitions",
-        "token_classification",
-        "issuance_and_authorisation",
-        "custody_and_safeguarding"
+        "token_classification"
       ]
     },
     {
@@ -110,50 +104,35 @@
       "unit_id": "u0011",
       "unit": "Art. 10",
       "concepts": [
-        "token_classification",
-        "supervision_and_perimeter"
-      ]
-    },
-    {
-      "unit_id": "u0012",
-      "unit": "Art. 11",
-      "concepts": [
-        "issuance_and_authorisation",
-        "supervision_and_perimeter"
+        "token_classification"
       ]
     },
     {
       "unit_id": "u0013",
       "unit": "Art. 12",
       "concepts": [
-        "token_classification",
-        "issuance_and_authorisation"
+        "token_classification"
       ]
     },
     {
       "unit_id": "u0014",
       "unit": "Art. 13",
       "concepts": [
-        "issuance_and_authorisation",
-        "supervision_and_perimeter"
+        "issuance_and_authorisation"
       ]
     },
     {
       "unit_id": "u0015",
       "unit": "Art. 14",
       "concepts": [
-        "token_classification",
-        "custody_and_safeguarding",
-        "supervision_and_perimeter",
-        "enforcement_and_penalties"
+        "token_classification"
       ]
     },
     {
       "unit_id": "u0017",
       "unit": "Art. 16",
       "concepts": [
-        "token_classification",
-        "issuance_and_authorisation"
+        "token_classification"
       ]
     },
     {
@@ -161,20 +140,14 @@
       "unit": "Art. 17",
       "concepts": [
         "token_classification",
-        "issuance_and_authorisation",
-        "reserves_and_redemption",
-        "custody_and_safeguarding",
-        "prudential_and_risk",
-        "supervision_and_perimeter",
-        "disclosure_and_reporting"
+        "custody_and_safeguarding"
       ]
     },
     {
       "unit_id": "u0019",
       "unit": "Art. 18",
       "concepts": [
-        "token_classification",
-        "issuance_and_authorisation"
+        "token_classification"
       ]
     },
     {
@@ -183,57 +156,35 @@
       "concepts": [
         "token_classification",
         "issuance_and_authorisation",
-        "custody_and_safeguarding",
-        "supervision_and_perimeter"
+        "custody_and_safeguarding"
       ]
     },
     {
       "unit_id": "u0021",
       "unit": "Art. 2071",
       "concepts": [
-        "issuance_and_authorisation",
-        "supervision_and_perimeter"
+        "issuance_and_authorisation"
       ]
     },
     {
       "unit_id": "u0022",
       "unit": "Art. 21",
       "concepts": [
-        "token_classification",
-        "issuance_and_authorisation"
+        "token_classification"
       ]
     },
     {
       "unit_id": "u0023",
       "unit": "Art. 22",
       "concepts": [
-        "token_classification",
-        "issuance_and_authorisation",
-        "supervision_and_perimeter"
-      ]
-    },
-    {
-      "unit_id": "u0024",
-      "unit": "Art. 23",
-      "concepts": [
-        "issuance_and_authorisation",
-        "disclosure_and_reporting"
-      ]
-    },
-    {
-      "unit_id": "u0026",
-      "unit": "Art. 24",
-      "concepts": [
-        "issuance_and_authorisation"
+        "token_classification"
       ]
     },
     {
       "unit_id": "u0027",
       "unit": "Art. 25",
       "concepts": [
-        "token_classification",
-        "custody_and_safeguarding",
-        "disclosure_and_reporting"
+        "token_classification"
       ]
     },
     {
@@ -241,23 +192,7 @@
       "unit": "Art. 26",
       "concepts": [
         "token_classification",
-        "custody_and_safeguarding",
-        "supervision_and_perimeter",
-        "disclosure_and_reporting"
-      ]
-    },
-    {
-      "unit_id": "u0029",
-      "unit": "Art. 27",
-      "concepts": [
-        "issuance_and_authorisation"
-      ]
-    },
-    {
-      "unit_id": "u0030",
-      "unit": "Art. 2886",
-      "concepts": [
-        "issuance_and_authorisation"
+        "supervision_and_perimeter"
       ]
     },
     {
@@ -279,33 +214,28 @@
       "unit_id": "u0033",
       "unit": "Art. 30",
       "concepts": [
-        "token_classification",
-        "issuance_and_authorisation"
+        "token_classification"
       ]
     },
     {
       "unit_id": "u0034",
       "unit": "Art. 31",
       "concepts": [
-        "token_classification",
-        "issuance_and_authorisation"
+        "token_classification"
       ]
     },
     {
       "unit_id": "u0035",
       "unit": "Art. 32",
       "concepts": [
-        "token_classification",
-        "issuance_and_authorisation"
+        "token_classification"
       ]
     },
     {
       "unit_id": "u0036",
       "unit": "Art. 33",
       "concepts": [
-        "token_classification",
-        "issuance_and_authorisation",
-        "supervision_and_perimeter"
+        "token_classification"
       ]
     },
     {
@@ -316,19 +246,10 @@
       ]
     },
     {
-      "unit_id": "u0038",
-      "unit": "Art. 35",
-      "concepts": [
-        "supervision_and_perimeter"
-      ]
-    },
-    {
       "unit_id": "u0040",
       "unit": "Art. 37",
       "concepts": [
-        "token_classification",
-        "issuance_and_authorisation",
-        "supervision_and_perimeter"
+        "token_classification"
       ]
     },
     {
@@ -336,7 +257,6 @@
       "unit": "Art. 38",
       "concepts": [
         "token_classification",
-        "issuance_and_authorisation",
         "supervision_and_perimeter"
       ]
     },
@@ -351,23 +271,14 @@
       "unit_id": "u0043",
       "unit": "Art. 40",
       "concepts": [
-        "token_classification",
-        "supervision_and_perimeter"
-      ]
-    },
-    {
-      "unit_id": "u0044",
-      "unit": "Art. 41",
-      "concepts": [
-        "supervision_and_perimeter"
+        "token_classification"
       ]
     },
     {
       "unit_id": "u0045",
       "unit": "Art. 42",
       "concepts": [
-        "token_classification",
-        "supervision_and_perimeter"
+        "token_classification"
       ]
     },
     {
@@ -375,8 +286,8 @@
       "unit": "Art. 43",
       "concepts": [
         "token_classification",
-        "issuance_and_authorisation",
-        "supervision_and_perimeter"
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -398,17 +309,7 @@
       "unit": "Art. 47",
       "concepts": [
         "token_classification",
-        "issuance_and_authorisation",
-        "supervision_and_perimeter",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
-      ]
-    },
-    {
-      "unit_id": "u0051",
-      "unit": "Art. 48",
-      "concepts": [
-        "enforcement_and_penalties"
+        "supervision_and_perimeter"
       ]
     },
     {
@@ -423,32 +324,28 @@
       "unit_id": "u0053",
       "unit": "Art. 50",
       "concepts": [
-        "token_classification",
-        "issuance_and_authorisation"
+        "token_classification"
       ]
     },
     {
       "unit_id": "u0054",
       "unit": "Art. 51",
       "concepts": [
-        "token_classification",
-        "issuance_and_authorisation"
+        "token_classification"
       ]
     },
     {
       "unit_id": "u0055",
       "unit": "Art. 24 sind innert einer Frist von drei Monaten nach Inkrafttreten dieses",
       "concepts": [
-        "token_classification",
-        "issuance_and_authorisation"
+        "token_classification"
       ]
     },
     {
       "unit_id": "u0056",
       "unit": "Art. 17 Abs. 1 Bst. b erfüllen;",
       "concepts": [
-        "token_classification",
-        "issuance_and_authorisation"
+        "token_classification"
       ]
     },
     {
@@ -456,8 +353,7 @@
       "unit": "Art. 16 Abs. 1 Bst. c oder Abs. 4 sowie Art. 17 Abs. 1 Bst. f Ziff. 1 und",
       "concepts": [
         "token_classification",
-        "issuance_and_authorisation",
-        "market_conduct_and_platforms"
+        "disclosure_and_reporting"
       ]
     }
   ]

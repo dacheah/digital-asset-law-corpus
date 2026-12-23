@@ -21,55 +21,14 @@
   "canonical_version_id": "2026-10-01_de",
   "indexing_note": "Parallel authentic-language version. Concept tags for this instrument are indexed once under the canonical version '2026-10-01_de' to avoid double-counting; the per-unit tags here are the keyword pass over this language's text and are not added to the corpus concept-index.",
   "document_concepts": [
-    "custody_and_safeguarding",
-    "issuance_and_authorisation",
-    "market_conduct_and_platforms",
-    "scope_and_definitions"
+    "disclosure_and_reporting"
   ],
   "tags": [
-    {
-      "unit_id": "u0001",
-      "unit": "Art. 973 d Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).",
-      "concepts": [
-        "scope_and_definitions",
-        "issuance_and_authorisation",
-        "custody_and_safeguarding"
-      ]
-    },
     {
       "unit_id": "u0002",
       "unit": "Art. 973 e Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).",
       "concepts": [
-        "issuance_and_authorisation"
-      ]
-    },
-    {
-      "unit_id": "u0003",
-      "unit": "Art. 973 f Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).",
-      "concepts": [
-        "issuance_and_authorisation",
-        "market_conduct_and_platforms"
-      ]
-    },
-    {
-      "unit_id": "u0004",
-      "unit": "Art. 973 g Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).",
-      "concepts": [
-        "issuance_and_authorisation"
-      ]
-    },
-    {
-      "unit_id": "u0005",
-      "unit": "Art. 973 h Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).",
-      "concepts": [
-        "issuance_and_authorisation"
-      ]
-    },
-    {
-      "unit_id": "u0006",
-      "unit": "Art. 973 i Introdotto dalla cifra I n. 1 della LF del 25 set. 2020 sull’adeguamento del diritto federale agli sviluppi della tecnologia di registro distribuito, in vigore dal 1° feb. 2021 (RU 2021 33; FF 2020 221).",
-      "concepts": [
-        "issuance_and_authorisation"
+        "disclosure_and_reporting"
       ]
     }
   ]

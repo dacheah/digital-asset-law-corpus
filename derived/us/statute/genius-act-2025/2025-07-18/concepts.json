@@ -51,10 +51,7 @@
         "custody_and_safeguarding",
         "market_conduct_and_platforms",
         "prudential_and_risk",
-        "supervision_and_perimeter",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties",
-        "aml_vasp_interface"
+        "supervision_and_perimeter"
       ]
     },
     {
@@ -91,13 +88,10 @@
       "unit_id": "u0006",
       "unit": "SEC. 5. APPROVAL OF SUBSIDIARIES OF INSURED DEPOSITORY INSTITUTIONS AND FEDERAL QUALIFIED PAYMENT STABLECOIN ISSUERS.",
       "concepts": [
-        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
-        "custody_and_safeguarding",
         "market_conduct_and_platforms",
-        "prudential_and_risk",
         "supervision_and_perimeter",
         "disclosure_and_reporting",
         "enforcement_and_penalties",
@@ -110,13 +104,11 @@
       "concepts": [
         "token_classification",
         "issuance_and_authorisation",
-        "custody_and_safeguarding",
         "market_conduct_and_platforms",
         "prudential_and_risk",
         "supervision_and_perimeter",
         "disclosure_and_reporting",
-        "enforcement_and_penalties",
-        "aml_vasp_interface"
+        "enforcement_and_penalties"
       ]
     },
     {
@@ -126,8 +118,9 @@
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
+        "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter",
-        "disclosure_and_reporting",
         "enforcement_and_penalties"
       ]
     },
@@ -135,11 +128,9 @@
       "unit_id": "u0009",
       "unit": "SEC. 8. ANTI-MONEY LAUNDERING PROTECTIONS.",
       "concepts": [
-        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
-        "supervision_and_perimeter",
         "disclosure_and_reporting",
         "enforcement_and_penalties",
         "aml_vasp_interface"
@@ -154,7 +145,6 @@
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
         "prudential_and_risk",
-        "supervision_and_perimeter",
         "disclosure_and_reporting",
         "enforcement_and_penalties",
         "aml_vasp_interface"
@@ -171,7 +161,6 @@
         "custody_and_safeguarding",
         "market_conduct_and_platforms",
         "supervision_and_perimeter",
-        "enforcement_and_penalties",
         "aml_vasp_interface"
       ]
     },
@@ -183,11 +172,7 @@
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
-        "custody_and_safeguarding",
-        "market_conduct_and_platforms",
-        "supervision_and_perimeter",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -195,8 +180,7 @@
       "unit": "SEC. 12. INTEROPERABILITY STANDARDS.",
       "concepts": [
         "token_classification",
-        "issuance_and_authorisation",
-        "supervision_and_perimeter"
+        "issuance_and_authorisation"
       ]
     },
     {
@@ -204,7 +188,7 @@
       "unit": "SEC. 13. RULEMAKING.",
       "concepts": [
         "token_classification",
-        "supervision_and_perimeter",
+        "issuance_and_authorisation",
         "disclosure_and_reporting"
       ]
     },
@@ -216,9 +200,9 @@
         "token_classification",
         "reserves_and_redemption",
         "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -228,7 +212,6 @@
         "token_classification",
         "issuance_and_authorisation",
         "prudential_and_risk",
-        "supervision_and_perimeter",
         "disclosure_and_reporting"
       ]
     },
@@ -250,10 +233,10 @@
       "unit_id": "u0018",
       "unit": "SEC. 17. AMENDMENTS TO CLARIFY THAT PAYMENT STABLECOINS ARE NOT SECURITIES OR COMMODITIES AND PERMITTED PAYMENT STABLECOIN ISSUERS ARE NOT INVESTMENT COMPANIES.",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
-        "market_conduct_and_platforms",
-        "enforcement_and_penalties"
+        "market_conduct_and_platforms"
       ]
     },
     {
@@ -263,7 +246,6 @@
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
-        "market_conduct_and_platforms",
         "prudential_and_risk",
         "supervision_and_perimeter",
         "disclosure_and_reporting",
@@ -277,8 +259,7 @@
       "concepts": [
         "token_classification",
         "issuance_and_authorisation",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -286,7 +267,7 @@
       "unit": "SEC. 20. EFFECTIVE DATE.",
       "concepts": [
         "token_classification",
-        "supervision_and_perimeter"
+        "issuance_and_authorisation"
       ]
     }
   ]

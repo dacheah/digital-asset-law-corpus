@@ -22,9 +22,9 @@
   "document_concepts": [
     "custody_and_safeguarding",
     "disclosure_and_reporting",
-    "enforcement_and_penalties",
     "issuance_and_authorisation",
     "market_conduct_and_platforms",
+    "prudential_and_risk",
     "scope_and_definitions",
     "supervision_and_perimeter",
     "token_classification"
@@ -34,8 +34,10 @@
       "unit_id": "u0001",
       "unit": "preamble/chapeau",
       "concepts": [
+        "token_classification",
         "custody_and_safeguarding",
         "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter",
         "disclosure_and_reporting"
       ]
@@ -45,7 +47,7 @@
       "unit": "Article 1",
       "concepts": [
         "scope_and_definitions",
-        "enforcement_and_penalties"
+        "token_classification"
       ]
     },
     {
@@ -53,9 +55,15 @@
       "unit": "Article 2",
       "concepts": [
         "token_classification",
-        "market_conduct_and_platforms",
         "supervision_and_perimeter",
         "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0004",
+      "unit": "Article 3",
+      "concepts": [
+        "token_classification"
       ]
     },
     {
@@ -63,18 +71,18 @@
       "unit": "Article 4",
       "concepts": [
         "scope_and_definitions",
+        "token_classification",
         "market_conduct_and_platforms",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "prudential_and_risk",
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0006",
       "unit": "Article 5",
       "concepts": [
-        "scope_and_definitions",
-        "market_conduct_and_platforms",
-        "enforcement_and_penalties"
+        "token_classification",
+        "prudential_and_risk"
       ]
     },
     {
@@ -82,15 +90,15 @@
       "unit": "Article 6",
       "concepts": [
         "scope_and_definitions",
-        "market_conduct_and_platforms"
+        "token_classification"
       ]
     },
     {
       "unit_id": "u0008",
       "unit": "Article 3(1), point (31), of Regulation (EU) 2023/1114;",
       "concepts": [
+        "token_classification",
         "issuance_and_authorisation",
-        "market_conduct_and_platforms",
         "supervision_and_perimeter",
         "disclosure_and_reporting"
       ]
@@ -99,6 +107,7 @@
       "unit_id": "u0009",
       "unit": "Article 7",
       "concepts": [
+        "token_classification",
         "disclosure_and_reporting"
       ]
     },
@@ -106,6 +115,9 @@
       "unit_id": "u0010",
       "unit": "Article 2(1) and Article 3(1), including the role and capacity in which the crypto-asset service provider is acting",
       "concepts": [
+        "token_classification",
+        "market_conduct_and_platforms",
+        "prudential_and_risk",
         "disclosure_and_reporting"
       ]
     },
@@ -113,17 +125,15 @@
       "unit_id": "u0011",
       "unit": "Article 8",
       "concepts": [
-        "issuance_and_authorisation",
-        "market_conduct_and_platforms",
-        "disclosure_and_reporting"
+        "token_classification",
+        "issuance_and_authorisation"
       ]
     },
     {
       "unit_id": "u0012",
       "unit": "Article 9",
       "concepts": [
-        "supervision_and_perimeter",
-        "disclosure_and_reporting"
+        "supervision_and_perimeter"
       ]
     }
   ]

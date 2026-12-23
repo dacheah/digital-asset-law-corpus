@@ -22,7 +22,6 @@
   "document_concepts": [
     "custody_and_safeguarding",
     "disclosure_and_reporting",
-    "enforcement_and_penalties",
     "issuance_and_authorisation",
     "market_conduct_and_platforms",
     "prudential_and_risk",
@@ -44,8 +43,7 @@
         "market_conduct_and_platforms",
         "prudential_and_risk",
         "supervision_and_perimeter",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -57,8 +55,8 @@
         "issuance_and_authorisation",
         "reserves_and_redemption",
         "market_conduct_and_platforms",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "prudential_and_risk",
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -72,9 +70,7 @@
         "custody_and_safeguarding",
         "market_conduct_and_platforms",
         "prudential_and_risk",
-        "supervision_and_perimeter",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     }
   ]

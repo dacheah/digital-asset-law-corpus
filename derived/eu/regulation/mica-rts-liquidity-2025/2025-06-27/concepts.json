@@ -23,6 +23,7 @@
     "custody_and_safeguarding",
     "disclosure_and_reporting",
     "issuance_and_authorisation",
+    "market_conduct_and_platforms",
     "prudential_and_risk",
     "reserves_and_redemption",
     "scope_and_definitions",
@@ -38,6 +39,7 @@
         "issuance_and_authorisation",
         "reserves_and_redemption",
         "custody_and_safeguarding",
+        "market_conduct_and_platforms",
         "prudential_and_risk",
         "supervision_and_perimeter"
       ]
@@ -67,6 +69,7 @@
         "issuance_and_authorisation",
         "reserves_and_redemption",
         "custody_and_safeguarding",
+        "market_conduct_and_platforms",
         "prudential_and_risk",
         "supervision_and_perimeter",
         "disclosure_and_reporting"
@@ -79,6 +82,7 @@
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
+        "market_conduct_and_platforms",
         "prudential_and_risk"
       ]
     },
@@ -86,10 +90,10 @@
       "unit_id": "u0006",
       "unit": "Article 4",
       "concepts": [
-        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
+        "custody_and_safeguarding",
         "prudential_and_risk",
         "disclosure_and_reporting"
       ]
@@ -108,8 +112,7 @@
       "unit_id": "u0008",
       "unit": "Article 6",
       "concepts": [
-        "supervision_and_perimeter",
-        "disclosure_and_reporting"
+        "supervision_and_perimeter"
       ]
     }
   ]

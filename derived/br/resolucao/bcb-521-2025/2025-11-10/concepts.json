@@ -20,66 +20,25 @@
   "is_canonical_for_concepts": true,
   "canonical_version_id": "2025-11-10",
   "document_concepts": [
-    "custody_and_safeguarding",
-    "disclosure_and_reporting",
     "issuance_and_authorisation",
-    "market_conduct_and_platforms",
     "prudential_and_risk",
-    "reserves_and_redemption",
-    "scope_and_definitions",
-    "supervision_and_perimeter",
-    "token_classification"
+    "supervision_and_perimeter"
   ],
   "tags": [
-    {
-      "unit_id": "u0001",
-      "unit": "preamble/chapeau",
-      "concepts": [
-        "issuance_and_authorisation",
-        "supervision_and_perimeter"
-      ]
-    },
     {
       "unit_id": "u0002",
       "unit": "Art. 1º A Resolução BCB nº 277, de 31 de dezembro de 2022, publicada no Diário Oficial da União de 31 de dezembro de 2022, passa a vigorar com as seguintes alterações: “Art. 1º ................................................................................................................................... .................................................................................................................................................",
       "concepts": [
-        "token_classification",
         "issuance_and_authorisation",
-        "market_conduct_and_platforms",
-        "prudential_and_risk",
-        "supervision_and_perimeter",
-        "disclosure_and_reporting"
+        "prudential_and_risk"
       ]
     },
     {
       "unit_id": "u0003",
       "unit": "Art. 76-A. Está incluída no mercado de câmbio a prestação de serviços de ativos virtuais que compreenda as seguintes atividades ou operações:",
       "concepts": [
-        "scope_and_definitions",
-        "token_classification",
         "issuance_and_authorisation",
-        "custody_and_safeguarding",
-        "market_conduct_and_platforms",
         "prudential_and_risk",
-        "supervision_and_perimeter"
-      ]
-    },
-    {
-      "unit_id": "u0006",
-      "unit": "Art. 4º A Resolução BCB nº 278, de 31 de dezembro de 2022, publicada no Diário Oficial da União de 31 de dezembro de 2022, passa a vigorar com as seguintes alterações: “Art. 1º ................................................................................................................................... .................................................................................................................................................",
-      "concepts": [
-        "scope_and_definitions",
-        "token_classification"
-      ]
-    },
-    {
-      "unit_id": "u0008",
-      "unit": "Art. 6º Esta Resolução entra em vigor:",
-      "concepts": [
-        "token_classification",
-        "issuance_and_authorisation",
-        "reserves_and_redemption",
-        "custody_and_safeguarding",
         "supervision_and_perimeter"
       ]
     }

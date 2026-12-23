@@ -50,8 +50,7 @@
         "market_conduct_and_platforms",
         "prudential_and_risk",
         "supervision_and_perimeter",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -60,7 +59,6 @@
       "concepts": [
         "token_classification",
         "issuance_and_authorisation",
-        "custody_and_safeguarding",
         "market_conduct_and_platforms",
         "supervision_and_perimeter",
         "disclosure_and_reporting",

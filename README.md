@@ -34,12 +34,14 @@ authoritative/<corpus_id>/<version>/
     original.*        the byte-exact official source file (PDF/XML/JSON) — the integrity anchor
 derived/<corpus_id>/<version>/
     structure.json    structural parse (parts / articles / sections; units carry stable unit_id uNNNN)
-    concepts.json     neutral concept tags (an unreviewed model/keyword pass — clearly labelled), keyed by unit_id
+    concepts.json     neutral concept tags (an unreviewed rule-based word-boundary keyword pass — clearly labelled), keyed by unit_id
     derived-metadata.yaml
 derived/concept-index.json   canonical-only concept → provision index (version_id + unit_id)
+derived/concept-index.md     rendered canonical-only concept index
+docs/concept-vocabulary.md   concept definitions, matching method and coverage notes
 schema/               JSON Schema for the authoritative metadata, plus the AKN naming registry
 data/                 flat exports: documents.jsonl (one row per record) + provisions.jsonl (one row per unit, keyed by unit_id)
-corpus_manifest.json  SHA-256 of every file + a single root hash
+corpus_manifest.json  SHA-256 of the covered record claim (authoritative/, derived/, data/, schema/ and root files) + a single root hash
 verify_integrity.py   offline, read-only integrity check against the manifest
 ```
 
@@ -53,6 +55,7 @@ python3 verify_integrity.py          # recomputes every hash against corpus_mani
 python3 -m pip install -r scripts/requirements.txt
 python3 scripts/validate_corpus.py   # schema, path identity, hashes, derived traces, AKN identifiers
 python3 scripts/verify_derived.py    # unit IDs, canonical-only concept index, provision tag attribution
+python3 scripts/build_derived.py --selftest   # matcher boundary/coverage checks, no writes
 ```
 
 `verify_integrity.py` is dependency-free and fully offline; GREEN means every covered file matches

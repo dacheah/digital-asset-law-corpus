@@ -19,77 +19,88 @@
   "tagging_method": "rule_based",
   "is_canonical_for_concepts": false,
   "canonical_version_id": "2025-05-16_en",
+  "indexing_note": "Parallel authentic-language version. Concept tags for this instrument are indexed once under the canonical version '2025-05-16_en' to avoid double-counting; the per-unit tags here are the keyword pass over this language's text and are not added to the corpus concept-index.",
   "document_concepts": [
     "aml_vasp_interface",
-    "enforcement_and_penalties",
-    "issuance_and_authorisation",
+    "disclosure_and_reporting",
+    "prudential_and_risk",
     "token_classification"
   ],
   "tags": [
-    {
-      "unit_id": "u0001",
-      "unit": "preamble/chapeau",
-      "concepts": [
-        "issuance_and_authorisation"
-      ]
-    },
     {
       "unit_id": "u0004",
       "unit": "Paragraph 2024",
       "concepts": [
         "token_classification",
-        "issuance_and_authorisation",
+        "prudential_and_risk",
         "aml_vasp_interface"
-      ]
-    },
-    {
-      "unit_id": "u0006",
-      "unit": "Paragraph 5",
-      "concepts": [
-        "issuance_and_authorisation"
       ]
     },
     {
       "unit_id": "u0007",
       "unit": "Paragraph 6",
       "concepts": [
-        "issuance_and_authorisation"
+        "token_classification"
       ]
     },
     {
       "unit_id": "u0008",
       "unit": "Paragraph 8",
       "concepts": [
-        "issuance_and_authorisation"
+        "token_classification"
       ]
     },
     {
       "unit_id": "u0009",
       "unit": "Paragraph 9",
       "concepts": [
-        "issuance_and_authorisation"
+        "token_classification"
       ]
     },
     {
       "unit_id": "u0010",
       "unit": "Paragraph 13",
       "concepts": [
-        "token_classification"
+        "token_classification",
+        "disclosure_and_reporting"
       ]
     },
     {
-      "unit_id": "u0018",
-      "unit": "Paragraph 29",
+      "unit_id": "u0012",
+      "unit": "Paragraph 17",
       "concepts": [
-        "issuance_and_authorisation"
+        "prudential_and_risk"
+      ]
+    },
+    {
+      "unit_id": "u0015",
+      "unit": "Paragraph 21",
+      "concepts": [
+        "prudential_and_risk",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0016",
+      "unit": "Paragraph 24",
+      "concepts": [
+        "prudential_and_risk"
+      ]
+    },
+    {
+      "unit_id": "u0017",
+      "unit": "Paragraph 25",
+      "concepts": [
+        "prudential_and_risk",
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0023",
       "unit": "Paragraph 36",
       "concepts": [
-        "issuance_and_authorisation",
-        "enforcement_and_penalties",
+        "token_classification",
+        "disclosure_and_reporting",
         "aml_vasp_interface"
       ]
     },
@@ -97,65 +108,57 @@
       "unit_id": "u0024",
       "unit": "Paragraph 39",
       "concepts": [
-        "issuance_and_authorisation"
+        "token_classification"
       ]
     },
     {
       "unit_id": "u0025",
       "unit": "Paragraph 40",
       "concepts": [
-        "issuance_and_authorisation"
+        "token_classification",
+        "disclosure_and_reporting"
       ]
     },
     {
-      "unit_id": "u0026",
-      "unit": "Paragraph 42",
+      "unit_id": "u0027",
+      "unit": "Paragraph 43",
       "concepts": [
-        "issuance_and_authorisation"
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0028",
       "unit": "Paragraph 44",
       "concepts": [
-        "issuance_and_authorisation"
-      ]
-    },
-    {
-      "unit_id": "u0029",
-      "unit": "Paragraph 45",
-      "concepts": [
-        "issuance_and_authorisation"
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0030",
       "unit": "Paragraph 47",
       "concepts": [
-        "token_classification",
-        "issuance_and_authorisation"
+        "token_classification"
       ]
     },
     {
       "unit_id": "u0031",
       "unit": "Paragraph 48",
       "concepts": [
-        "issuance_and_authorisation"
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0033",
       "unit": "Paragraph 53",
       "concepts": [
-        "issuance_and_authorisation",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
-      "unit_id": "u0035",
-      "unit": "Paragraph 63",
+      "unit_id": "u0034",
+      "unit": "Paragraph 62",
       "concepts": [
-        "issuance_and_authorisation"
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -166,104 +169,28 @@
       ]
     },
     {
-      "unit_id": "u0043",
-      "unit": "Paragraph 66",
-      "concepts": [
-        "issuance_and_authorisation"
-      ]
-    },
-    {
-      "unit_id": "u0044",
-      "unit": "Paragraph 1",
-      "concepts": [
-        "issuance_and_authorisation"
-      ]
-    },
-    {
-      "unit_id": "u0045",
-      "unit": "Paragraph 2",
-      "concepts": [
-        "issuance_and_authorisation"
-      ]
-    },
-    {
-      "unit_id": "u0046",
-      "unit": "Paragraph 3",
-      "concepts": [
-        "issuance_and_authorisation"
-      ]
-    },
-    {
       "unit_id": "u0047",
       "unit": "Paragraph 4",
       "concepts": [
-        "issuance_and_authorisation"
+        "prudential_and_risk",
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0050",
       "unit": "Paragraph 7",
       "concepts": [
-        "issuance_and_authorisation",
+        "token_classification",
+        "prudential_and_risk",
         "aml_vasp_interface"
-      ]
-    },
-    {
-      "unit_id": "u0051",
-      "unit": "Paragraph 8",
-      "concepts": [
-        "issuance_and_authorisation"
-      ]
-    },
-    {
-      "unit_id": "u0052",
-      "unit": "Paragraph 9",
-      "concepts": [
-        "issuance_and_authorisation"
-      ]
-    },
-    {
-      "unit_id": "u0054",
-      "unit": "Paragraph 11",
-      "concepts": [
-        "issuance_and_authorisation"
-      ]
-    },
-    {
-      "unit_id": "u0055",
-      "unit": "Paragraph 12",
-      "concepts": [
-        "issuance_and_authorisation"
-      ]
-    },
-    {
-      "unit_id": "u0056",
-      "unit": "Paragraph 13",
-      "concepts": [
-        "issuance_and_authorisation"
-      ]
-    },
-    {
-      "unit_id": "u0057",
-      "unit": "Paragraph 14",
-      "concepts": [
-        "issuance_and_authorisation"
-      ]
-    },
-    {
-      "unit_id": "u0058",
-      "unit": "Paragraph 15",
-      "concepts": [
-        "issuance_and_authorisation"
       ]
     },
     {
       "unit_id": "u0065",
       "unit": "Paragraph 7",
       "concepts": [
-        "issuance_and_authorisation"
+        "token_classification"
       ]
     }
-  ],
-  "indexing_note": "Parallel authentic-language version. Concept tags for this instrument are indexed once under the canonical version '2025-05-16_en' to avoid double-counting; the per-unit tags here are the keyword pass over this language's text and are not added to the corpus concept-index."
+  ]
 }

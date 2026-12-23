@@ -20,8 +20,6 @@
   "is_canonical_for_concepts": true,
   "canonical_version_id": "2026-10-01_de",
   "document_concepts": [
-    "issuance_and_authorisation",
-    "market_conduct_and_platforms",
     "token_classification"
   ],
   "tags": [
@@ -29,25 +27,21 @@
       "unit_id": "u0001",
       "unit": "Art. 973 d Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233).",
       "concepts": [
-        "token_classification",
-        "issuance_and_authorisation"
+        "token_classification"
       ]
     },
     {
       "unit_id": "u0002",
       "unit": "Art. 973 e Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233).",
       "concepts": [
-        "token_classification",
-        "issuance_and_authorisation"
+        "token_classification"
       ]
     },
     {
       "unit_id": "u0003",
       "unit": "Art. 973 f Eingefügt durch Ziff. I 1 des BG vom 25. Sept. 2020 zur Anpassung des Bundesrechts an Entwicklungen der Technik verteilter elektronischer Register, in Kraft seit 1. Febr. 2021 (AS 2021 33; BBl 2020 233).",
       "concepts": [
-        "token_classification",
-        "issuance_and_authorisation",
-        "market_conduct_and_platforms"
+        "token_classification"
       ]
     },
     {

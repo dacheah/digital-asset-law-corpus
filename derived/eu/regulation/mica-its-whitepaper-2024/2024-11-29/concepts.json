@@ -22,7 +22,6 @@
   "document_concepts": [
     "custody_and_safeguarding",
     "disclosure_and_reporting",
-    "enforcement_and_penalties",
     "issuance_and_authorisation",
     "market_conduct_and_platforms",
     "prudential_and_risk",
@@ -36,6 +35,8 @@
       "unit_id": "u0001",
       "unit": "preamble/chapeau",
       "concepts": [
+        "token_classification",
+        "market_conduct_and_platforms",
         "supervision_and_perimeter"
       ]
     },
@@ -61,8 +62,17 @@
       "unit_id": "u0004",
       "unit": "Article 2",
       "concepts": [
+        "token_classification",
         "issuance_and_authorisation",
+        "market_conduct_and_platforms",
         "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0005",
+      "unit": "Article 3",
+      "concepts": [
         "disclosure_and_reporting"
       ]
     },
@@ -75,24 +85,24 @@
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
         "supervision_and_perimeter",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0008",
       "unit": "Article 3(1), point (27), of Regulation (EU) 2023/1114,",
       "concepts": [
+        "scope_and_definitions",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0009",
       "unit": "Part C- Information about the operator of the trading platform in cases where it draws up the crypto-asset white paper and information about other persons drawing the crypto-asset white paper pursuant to",
       "concepts": [
+        "token_classification",
         "market_conduct_and_platforms"
       ]
     },
@@ -100,31 +110,33 @@
       "unit_id": "u0010",
       "unit": "Article 6(1), second subparagraph, of Regulation (EU) 2023/1114",
       "concepts": [
+        "scope_and_definitions",
+        "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0011",
       "unit": "Part D- Information about the crypto-asset project",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
-        "custody_and_safeguarding",
         "market_conduct_and_platforms",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0012",
       "unit": "Part I – Information on risks",
       "concepts": [
+        "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter"
       ]
     },
@@ -133,20 +145,19 @@
       "unit": "Article 19(11), fourth subparagraph, Article 51(15),",
       "concepts": [
         "token_classification",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0014",
       "unit": "Article 19(5) of Regulation (EU) 2023/1114    Regulation (EU) 2023/1114 of the European Parliament and of",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
         "market_conduct_and_platforms",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -162,6 +173,7 @@
       "unit_id": "u0016",
       "unit": "Article 19(1), second subparagraph, of          than the issuer offering to the public or seeking admission to",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms"
@@ -171,12 +183,11 @@
       "unit_id": "u0017",
       "unit": "Article 19(1), second subparagraph, of",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
-        "prudential_and_risk",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -186,8 +197,7 @@
         "token_classification",
         "reserves_and_redemption",
         "market_conduct_and_platforms",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -220,9 +230,7 @@
       "unit": "Article 66(6), fourth subparagraph of Regulation",
       "concepts": [
         "token_classification",
-        "issuance_and_authorisation",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -230,40 +238,38 @@
       "unit": "Article 51(3) of Regulation          authority in any Member State of the European Union. The issuer of the",
       "concepts": [
         "token_classification",
-        "issuance_and_authorisation",
-        "enforcement_and_penalties"
+        "issuance_and_authorisation"
       ]
     },
     {
       "unit_id": "u0023",
       "unit": "Article 51(4), points (a) and (b),   under Directive 97/9/EC of the European Parliament and of the Council or",
       "concepts": [
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0024",
       "unit": "Article 51(6), second            This summary should be read as an introduction to the crypto-asset white",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
         "market_conduct_and_platforms",
         "prudential_and_risk",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0025",
       "unit": "Article 51(1), second",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -281,7 +287,8 @@
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
-        "custody_and_safeguarding",
+        "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter",
         "disclosure_and_reporting"
       ]

@@ -19,6 +19,7 @@
   "tagging_method": "rule_based",
   "is_canonical_for_concepts": false,
   "canonical_version_id": "2026-09-24_en",
+  "indexing_note": "Superseded version. Concept tags for this instrument are indexed once under the current canonical version '2026-09-24_en' to avoid double-counting; the per-unit tags here are the keyword pass over this version's text and are not added to the corpus concept-index.",
   "document_concepts": [
     "aml_vasp_interface",
     "custody_and_safeguarding",
@@ -33,6 +34,13 @@
   ],
   "tags": [
     {
+      "unit_id": "u0001",
+      "unit": "preamble/chapeau",
+      "concepts": [
+        "token_classification"
+      ]
+    },
+    {
       "unit_id": "u0002",
       "unit": "Division 1—Interpretation",
       "concepts": [
@@ -43,16 +51,16 @@
         "market_conduct_and_platforms",
         "prudential_and_risk",
         "supervision_and_perimeter",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0003",
       "unit": "Division 2—Restriction on Carrying on Activities Involving",
       "concepts": [
-        "scope_and_definitions",
+        "token_classification",
         "issuance_and_authorisation",
+        "market_conduct_and_platforms",
         "supervision_and_perimeter",
         "disclosure_and_reporting",
         "enforcement_and_penalties"
@@ -81,7 +89,6 @@
         "scope_and_definitions",
         "issuance_and_authorisation",
         "supervision_and_perimeter",
-        "disclosure_and_reporting",
         "enforcement_and_penalties"
       ]
     },
@@ -89,18 +96,23 @@
       "unit_id": "u0006",
       "unit": "Division 5—Provisions Supplementary to Divisions 3 and 4",
       "concepts": [
+        "scope_and_definitions",
         "issuance_and_authorisation",
         "custody_and_safeguarding",
-        "supervision_and_perimeter"
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0007",
       "unit": "Division 7—Licensed Persons’ Obligations Regarding",
       "concepts": [
+        "scope_and_definitions",
         "issuance_and_authorisation",
         "custody_and_safeguarding",
+        "market_conduct_and_platforms",
         "supervision_and_perimeter",
+        "disclosure_and_reporting",
         "enforcement_and_penalties"
       ]
     },
@@ -121,8 +133,10 @@
       "unit": "Division 9—Discipline, Intervention and Other Powers",
       "concepts": [
         "scope_and_definitions",
+        "token_classification",
         "issuance_and_authorisation",
         "custody_and_safeguarding",
+        "market_conduct_and_platforms",
         "supervision_and_perimeter",
         "disclosure_and_reporting",
         "enforcement_and_penalties"
@@ -133,12 +147,13 @@
       "unit": "Division 10—Miscellaneous",
       "concepts": [
         "scope_and_definitions",
+        "token_classification",
         "issuance_and_authorisation",
-        "market_conduct_and_platforms",
+        "custody_and_safeguarding",
         "supervision_and_perimeter",
+        "disclosure_and_reporting",
         "enforcement_and_penalties"
       ]
     }
-  ],
-  "indexing_note": "Superseded version. Concept tags for this instrument are indexed once under the current canonical version '2026-09-24_en' to avoid double-counting; the per-unit tags here are the keyword pass over this version's text and are not added to the corpus concept-index."
+  ]
 }

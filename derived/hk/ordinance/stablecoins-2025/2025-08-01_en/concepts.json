@@ -19,6 +19,7 @@
   "tagging_method": "rule_based",
   "is_canonical_for_concepts": false,
   "canonical_version_id": "2026-09-10_en",
+  "indexing_note": "Superseded version. Concept tags for this instrument are indexed once under the current canonical version '2026-09-10_en' to avoid double-counting; the per-unit tags here are the keyword pass over this version's text and are not added to the corpus concept-index.",
   "document_concepts": [
     "aml_vasp_interface",
     "custody_and_safeguarding",
@@ -53,7 +54,7 @@
         "custody_and_safeguarding",
         "market_conduct_and_platforms",
         "supervision_and_perimeter",
-        "enforcement_and_penalties",
+        "disclosure_and_reporting",
         "aml_vasp_interface"
       ]
     },
@@ -71,6 +72,7 @@
         "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
+        "disclosure_and_reporting",
         "enforcement_and_penalties"
       ]
     },
@@ -81,6 +83,8 @@
         "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
+        "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter",
         "disclosure_and_reporting",
         "enforcement_and_penalties",
@@ -95,9 +99,9 @@
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
-        "custody_and_safeguarding",
         "market_conduct_and_platforms",
         "prudential_and_risk",
+        "supervision_and_perimeter",
         "disclosure_and_reporting",
         "enforcement_and_penalties"
       ]
@@ -109,8 +113,8 @@
         "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
-        "custody_and_safeguarding",
         "prudential_and_risk",
+        "supervision_and_perimeter",
         "disclosure_and_reporting",
         "enforcement_and_penalties"
       ]
@@ -121,16 +125,18 @@
       "concepts": [
         "token_classification",
         "issuance_and_authorisation",
-        "custody_and_safeguarding"
+        "supervision_and_perimeter"
       ]
     },
     {
       "unit_id": "u0010",
       "unit": "Schedule 4 exists.",
       "concepts": [
+        "scope_and_definitions",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
         "supervision_and_perimeter",
+        "disclosure_and_reporting",
         "enforcement_and_penalties"
       ]
     },
@@ -138,20 +144,25 @@
       "unit_id": "u0011",
       "unit": "Division 5—Miscellaneous",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
+        "prudential_and_risk",
         "supervision_and_perimeter",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0012",
       "unit": "Part 3",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
+        "issuance_and_authorisation",
         "reserves_and_redemption",
         "prudential_and_risk",
+        "supervision_and_perimeter",
         "disclosure_and_reporting",
         "enforcement_and_penalties"
       ]
@@ -164,6 +175,8 @@
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
+        "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter",
         "disclosure_and_reporting",
         "enforcement_and_penalties"
@@ -174,7 +187,6 @@
       "unit": "Part 5",
       "concepts": [
         "scope_and_definitions",
-        "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
         "supervision_and_perimeter",
@@ -186,12 +198,12 @@
       "unit_id": "u0015",
       "unit": "Part 6",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "supervision_and_perimeter",
         "disclosure_and_reporting",
-        "enforcement_and_penalties",
-        "aml_vasp_interface"
+        "enforcement_and_penalties"
       ]
     },
     {
@@ -201,6 +213,7 @@
         "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
+        "market_conduct_and_platforms",
         "supervision_and_perimeter",
         "disclosure_and_reporting",
         "enforcement_and_penalties"
@@ -213,6 +226,7 @@
         "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
+        "supervision_and_perimeter",
         "disclosure_and_reporting",
         "enforcement_and_penalties"
       ]
@@ -224,7 +238,6 @@
         "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
-        "reserves_and_redemption",
         "market_conduct_and_platforms",
         "supervision_and_perimeter",
         "disclosure_and_reporting",
@@ -240,7 +253,6 @@
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
-        "custody_and_safeguarding",
         "market_conduct_and_platforms",
         "prudential_and_risk",
         "supervision_and_perimeter",
@@ -249,18 +261,11 @@
       ]
     },
     {
-      "unit_id": "u0021",
-      "unit": "Schedule 7, which contains transitional provisions, has effect.",
-      "concepts": [
-        "enforcement_and_penalties"
-      ]
-    },
-    {
       "unit_id": "u0022",
       "unit": "Schedule 1 [ss. 2 & 173]",
       "concepts": [
         "issuance_and_authorisation",
-        "disclosure_and_reporting",
+        "prudential_and_risk",
         "aml_vasp_interface"
       ]
     },
@@ -272,6 +277,7 @@
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
+        "market_conduct_and_platforms",
         "prudential_and_risk",
         "disclosure_and_reporting"
       ]
@@ -280,12 +286,13 @@
       "unit_id": "u0025",
       "unit": "Part 2",
       "concepts": [
-        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
         "custody_and_safeguarding",
+        "market_conduct_and_platforms",
         "prudential_and_risk",
+        "supervision_and_perimeter",
         "disclosure_and_reporting",
         "aml_vasp_interface"
       ]
@@ -301,10 +308,10 @@
       "unit_id": "u0027",
       "unit": "Schedule 4 [ss. 28, 32, 33, 77 & 173]",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
-        "custody_and_safeguarding",
-        "disclosure_and_reporting",
+        "supervision_and_perimeter",
         "enforcement_and_penalties"
       ]
     },
@@ -312,11 +319,11 @@
       "unit_id": "u0028",
       "unit": "Schedule 5 [ss. 86 & 173]",
       "concepts": [
-        "token_classification",
         "issuance_and_authorisation",
         "custody_and_safeguarding",
         "market_conduct_and_platforms",
-        "prudential_and_risk"
+        "prudential_and_risk",
+        "supervision_and_perimeter"
       ]
     },
     {
@@ -325,7 +332,9 @@
       "concepts": [
         "scope_and_definitions",
         "token_classification",
+        "issuance_and_authorisation",
         "market_conduct_and_platforms",
+        "supervision_and_perimeter",
         "disclosure_and_reporting"
       ]
     },
@@ -334,6 +343,7 @@
       "unit": "Part 2",
       "concepts": [
         "issuance_and_authorisation",
+        "supervision_and_perimeter",
         "enforcement_and_penalties"
       ]
     },
@@ -349,16 +359,20 @@
       "unit_id": "u0034",
       "unit": "Part 2",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
-        "issuance_and_authorisation"
+        "issuance_and_authorisation",
+        "supervision_and_perimeter"
       ]
     },
     {
       "unit_id": "u0035",
       "unit": "Part 3",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
+        "supervision_and_perimeter",
         "enforcement_and_penalties"
       ]
     },
@@ -370,7 +384,7 @@
         "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
-        "enforcement_and_penalties"
+        "supervision_and_perimeter"
       ]
     },
     {
@@ -379,9 +393,7 @@
       "concepts": [
         "scope_and_definitions",
         "token_classification",
-        "reserves_and_redemption",
-        "custody_and_safeguarding",
-        "enforcement_and_penalties"
+        "reserves_and_redemption"
       ]
     },
     {
@@ -391,10 +403,8 @@
         "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
-        "enforcement_and_penalties",
         "aml_vasp_interface"
       ]
     }
-  ],
-  "indexing_note": "Superseded version. Concept tags for this instrument are indexed once under the current canonical version '2026-09-10_en' to avoid double-counting; the per-unit tags here are the keyword pass over this version's text and are not added to the corpus concept-index."
+  ]
 }

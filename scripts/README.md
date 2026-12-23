@@ -57,6 +57,32 @@ python3 scripts/watch_sources.py               # LIVE SWEEP — fetches every so
 python3 scripts/watch_sources.py --tally       # measured whole-page false-alarm rate, read-only
 ```
 
+## Derived concept builder and matcher (2026-12-23)
+
+`scripts/build_derived.py` rebuilds the concept-tag half of `derived/` from the recorded
+`structure.json` files and the domain configuration in `scripts/concepts.py`. It does not re-segment
+authoritative text; the existing structural parse with stable `uNNNN` unit IDs is the input. Run:
+
+```bash
+python3 scripts/build_derived.py --selftest   # boundary and coverage assertions; writes nothing
+python3 scripts/build_derived.py              # rebuild concepts, concept index and docs
+python3 scripts/verify_derived.py             # validate the rebuilt derived layer
+```
+
+It writes each `concepts.json`, updates the concept-tag record in each
+`derived-metadata.yaml`, and regenerates `derived/concept-index.json`, `derived/concept-index.md`
+and `docs/concept-vocabulary.md`. Keyword matching is rule-based, case-insensitive and anchored at
+word boundaries: ordinary terms match whole words, `*` marks a stem that starts at a word boundary
+and may take suffixes, and CJK terms match as substrings. `tagging_method` remains `rule_based`
+with `review_status: unreviewed`.
+
+Two open policy decisions are represented explicitly in `scripts/concepts.py` rather than inferred
+from missing text: `UNTAGGED_LANGUAGES` leaves the 14 canonical records in Arabic, Simplified
+Chinese, Japanese, Korean, Thai and Vietnamese untagged for now, and `CANONICAL_VERSION` keeps the
+single canonical-language concept index. Neither is a final policy; changing either requires a
+documented rebuild and review. After an export change, copy `data/provisions.jsonl` from a scratch
+export as described in “Derived concept checks” below.
+
 ## Outside the corpus manifest
 
 `corpus_manifest.json` is the **record** claim: `authoritative/`, `derived/`, `data/`, `schema/` and

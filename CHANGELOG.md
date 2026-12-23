@@ -1,5 +1,24 @@
 # Changelog
 
+## Unreleased — v1.2.0 concept layer (in progress)
+
+- Added `scripts/build_derived.py` and its domain configuration `scripts/concepts.py`; the builder
+  rebuilds concept tags, `derived/concept-index.json`, `derived/concept-index.md` and
+  `docs/concept-vocabulary.md` from the recorded `structure.json` units. Keyword matching is now
+  case-insensitive and word-boundary anchored (stems via `*`; CJK literal substrings).
+- F1 (language coverage) and F4 (non-canonical indexing) remain open decisions: 14 canonical
+  records in Arabic, Simplified Chinese, Japanese, Korean, Thai and Vietnamese remain untagged,
+  and the concept index stays canonical-language-only under its existing 48-version map.
+- Tag coverage changed materially when the configured keyword list was applied across all records
+  instead of the old tags: 50 of 67 concept files changed; tag assignments went from 3,830 to
+  3,896 (canonical versions 3,036 to 2,758). Brazilian and Indonesian records lost most tags
+  because the keyword list has little Portuguese or Indonesian vocabulary; non-canonical
+  Traditional Chinese Hong Kong records gained tags. Treat this as an unreviewed keyword baseline,
+  not a reviewed classification.
+- `derived/concept-index.md` was deliberately added to `corpus_manifest.json` (418 covered files);
+  `docs/concept-vocabulary.md` and the two new scripts remain outside the manifest as
+  documentation/tooling. Regenerated hashes and root hash; `verify_integrity.py` is GREEN.
+
 ## v1.1.0 — 2026-12-23
 
 Currency refresh of the ten stale manual-source records, added Akoma Ntoso identifiers, and repairs to the derived-concept layer. No new instruments (still 57 instruments across 21 jurisdictions; 67 dated authoritative records).

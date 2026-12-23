@@ -22,11 +22,8 @@
   "indexing_note": "Parallel authentic-language version. Concept tags for this instrument are indexed once under the canonical version '2024-02-01_de' to avoid double-counting; the per-unit tags here are the keyword pass over this language's text and are not added to the corpus concept-index.",
   "document_concepts": [
     "custody_and_safeguarding",
-    "disclosure_and_reporting",
-    "enforcement_and_penalties",
     "issuance_and_authorisation",
-    "market_conduct_and_platforms",
-    "prudential_and_risk",
+    "scope_and_definitions",
     "supervision_and_perimeter"
   ],
   "tags": [
@@ -34,44 +31,22 @@
       "unit_id": "u0001",
       "unit": "Art. 73 a  Definizione",
       "concepts": [
-        "custody_and_safeguarding",
-        "market_conduct_and_platforms",
-        "enforcement_and_penalties"
-      ]
-    },
-    {
-      "unit_id": "u0002",
-      "unit": "Art. 73 b  Applicabilità di determinati requisiti stabiliti per le sedi di negoziazione",
-      "concepts": [
-        "market_conduct_and_platforms",
-        "supervision_and_perimeter"
+        "scope_and_definitions",
+        "custody_and_safeguarding"
       ]
     },
     {
       "unit_id": "u0003",
       "unit": "Art. 73 c  Ammissione di partecipanti e loro obblighi",
       "concepts": [
-        "market_conduct_and_platforms",
-        "supervision_and_perimeter",
-        "disclosure_and_reporting"
-      ]
-    },
-    {
-      "unit_id": "u0004",
-      "unit": "Art. 73 d  Ammissione di valori mobiliari TRD e di altri valori patrimoniali",
-      "concepts": [
-        "issuance_and_authorisation",
-        "market_conduct_and_platforms"
+        "supervision_and_perimeter"
       ]
     },
     {
       "unit_id": "u0005",
       "unit": "Art. 73 e  Ulteriori requisiti",
       "concepts": [
-        "custody_and_safeguarding",
-        "market_conduct_and_platforms",
-        "prudential_and_risk",
-        "supervision_and_perimeter"
+        "custody_and_safeguarding"
       ]
     },
     {
@@ -79,8 +54,6 @@
       "unit": "Art. 73 f  Agevolazioni per piccoli sistemi di negoziazione TRD",
       "concepts": [
         "issuance_and_authorisation",
-        "custody_and_safeguarding",
-        "market_conduct_and_platforms",
         "supervision_and_perimeter"
       ]
     }

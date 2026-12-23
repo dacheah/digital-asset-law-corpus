@@ -24,6 +24,7 @@
     "enforcement_and_penalties",
     "issuance_and_authorisation",
     "market_conduct_and_platforms",
+    "prudential_and_risk",
     "scope_and_definitions",
     "supervision_and_perimeter",
     "token_classification"
@@ -33,6 +34,8 @@
       "unit_id": "u0001",
       "unit": "preamble/chapeau",
       "concepts": [
+        "scope_and_definitions",
+        "token_classification",
         "market_conduct_and_platforms",
         "supervision_and_perimeter",
         "disclosure_and_reporting",
@@ -44,16 +47,16 @@
       "unit": "Article 1",
       "concepts": [
         "scope_and_definitions",
+        "token_classification",
         "market_conduct_and_platforms",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0003",
       "unit": "Article 2",
       "concepts": [
-        "scope_and_definitions",
+        "token_classification",
         "market_conduct_and_platforms",
         "disclosure_and_reporting"
       ]
@@ -62,16 +65,19 @@
       "unit_id": "u0004",
       "unit": "Article 3",
       "concepts": [
+        "scope_and_definitions",
+        "token_classification",
         "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0005",
       "unit": "Article 4",
       "concepts": [
+        "token_classification",
         "market_conduct_and_platforms"
       ]
     },
@@ -79,6 +85,7 @@
       "unit_id": "u0006",
       "unit": "Article 5",
       "concepts": [
+        "token_classification",
         "market_conduct_and_platforms",
         "disclosure_and_reporting"
       ]
@@ -87,6 +94,7 @@
       "unit_id": "u0007",
       "unit": "Article 6",
       "concepts": [
+        "token_classification",
         "market_conduct_and_platforms",
         "disclosure_and_reporting"
       ]
@@ -104,6 +112,7 @@
       "unit_id": "u0009",
       "unit": "Article 8",
       "concepts": [
+        "token_classification",
         "market_conduct_and_platforms",
         "supervision_and_perimeter",
         "disclosure_and_reporting",
@@ -114,8 +123,7 @@
       "unit_id": "u0010",
       "unit": "Article 9",
       "concepts": [
-        "supervision_and_perimeter",
-        "disclosure_and_reporting"
+        "supervision_and_perimeter"
       ]
     },
     {
@@ -132,6 +140,7 @@
       "unit_id": "u0012",
       "unit": "SECTION 3 – DESCRIPTION OF THE NATURE OF THE SUSPICION",
       "concepts": [
+        "token_classification",
         "market_conduct_and_platforms",
         "disclosure_and_reporting"
       ]
@@ -140,6 +149,7 @@
       "unit_id": "u0013",
       "unit": "SECTION 4 – IDENTIFICATION OF PERSON(S) RESPONSIBLE FOR THE ORDERS, TRANSACTIONS OR BEHAVIOUR RELATED TO THE FUNCTIONING OF THE DISTRIBUTED LEDGER TECHNOLOGY",
       "concepts": [
+        "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
         "supervision_and_perimeter",

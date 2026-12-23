@@ -22,7 +22,6 @@
   "document_concepts": [
     "custody_and_safeguarding",
     "disclosure_and_reporting",
-    "enforcement_and_penalties",
     "issuance_and_authorisation",
     "market_conduct_and_platforms",
     "prudential_and_risk",
@@ -40,36 +39,34 @@
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
-        "custody_and_safeguarding",
         "market_conduct_and_platforms",
         "prudential_and_risk",
         "supervision_and_perimeter",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0002",
       "unit": "Schedule C: Reserve Assets General Instructions Complete items 1.a through 1.f for columns A, C through H, and J through M. Unless otherwise stated, data fields below are required to be reported for each calendar day of the reporting period.",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "reserves_and_redemption",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "market_conduct_and_platforms",
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0003",
       "unit": "Schedule D: Cash Balances General Instructions For items 1.a, 1.b, 1.c complete columns B through E. Unless otherwise stated, data fields below are required to be reported for each calendar day of the reporting period.",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
         "custody_and_safeguarding",
         "market_conduct_and_platforms",
-        "supervision_and_perimeter",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     }
   ]

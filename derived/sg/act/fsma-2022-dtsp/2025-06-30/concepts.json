@@ -27,7 +27,6 @@
     "issuance_and_authorisation",
     "market_conduct_and_platforms",
     "prudential_and_risk",
-    "reserves_and_redemption",
     "scope_and_definitions",
     "supervision_and_perimeter",
     "token_classification"
@@ -47,7 +46,10 @@
         "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
-        "prudential_and_risk"
+        "custody_and_safeguarding",
+        "market_conduct_and_platforms",
+        "prudential_and_risk",
+        "supervision_and_perimeter"
       ]
     },
     {
@@ -57,7 +59,6 @@
         "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
-        "reserves_and_redemption",
         "custody_and_safeguarding",
         "market_conduct_and_platforms",
         "prudential_and_risk",
@@ -71,10 +72,11 @@
       "unit_id": "u0004",
       "unit": "Division 3 — Offences",
       "concepts": [
-        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
+        "prudential_and_risk",
+        "supervision_and_perimeter",
         "disclosure_and_reporting",
         "enforcement_and_penalties"
       ]

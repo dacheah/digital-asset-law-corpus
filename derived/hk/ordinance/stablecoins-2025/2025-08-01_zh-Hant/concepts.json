@@ -19,36 +19,1192 @@
   "tagging_method": "rule_based",
   "is_canonical_for_concepts": false,
   "canonical_version_id": "2026-09-10_en",
+  "indexing_note": "Superseded version. Concept tags for this instrument are indexed once under the current canonical version '2026-09-10_en' to avoid double-counting; the per-unit tags here are the keyword pass over this version's text and are not added to the corpus concept-index.",
   "document_concepts": [
+    "aml_vasp_interface",
+    "custody_and_safeguarding",
+    "disclosure_and_reporting",
+    "enforcement_and_penalties",
     "issuance_and_authorisation",
     "market_conduct_and_platforms",
+    "prudential_and_risk",
     "reserves_and_redemption",
+    "scope_and_definitions",
     "supervision_and_perimeter",
     "token_classification"
   ],
   "tags": [
     {
+      "unit_id": "u0001",
+      "unit": "preamble/chapeau",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0002",
+      "unit": "Paragraph 1",
+      "concepts": [
+        "token_classification"
+      ]
+    },
+    {
       "unit_id": "u0003",
       "unit": "Paragraph 2",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
-        "market_conduct_and_platforms"
+        "custody_and_safeguarding",
+        "market_conduct_and_platforms",
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0004",
+      "unit": "Paragraph 3",
+      "concepts": [
+        "scope_and_definitions",
+        "token_classification",
+        "issuance_and_authorisation",
+        "aml_vasp_interface"
+      ]
+    },
+    {
+      "unit_id": "u0005",
+      "unit": "Paragraph 4",
+      "concepts": [
+        "scope_and_definitions",
+        "token_classification",
+        "issuance_and_authorisation",
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0006",
+      "unit": "Paragraph 5",
+      "concepts": [
+        "scope_and_definitions",
+        "token_classification",
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0007",
+      "unit": "Paragraph 6",
+      "concepts": [
+        "scope_and_definitions",
+        "token_classification"
+      ]
+    },
+    {
+      "unit_id": "u0008",
+      "unit": "Paragraph 7",
+      "concepts": [
+        "scope_and_definitions",
+        "token_classification",
+        "issuance_and_authorisation",
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0009",
+      "unit": "Paragraph 8",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "enforcement_and_penalties"
       ]
     },
     {
       "unit_id": "u0010",
       "unit": "Paragraph 9",
       "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "enforcement_and_penalties",
+        "aml_vasp_interface"
+      ]
+    },
+    {
+      "unit_id": "u0011",
+      "unit": "Paragraph 10",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "market_conduct_and_platforms",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0012",
+      "unit": "Paragraph 11",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0013",
+      "unit": "Paragraph 12",
+      "concepts": [
+        "token_classification",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0014",
+      "unit": "Paragraph 13",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "prudential_and_risk",
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0015",
+      "unit": "Paragraph 14",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0016",
+      "unit": "Paragraph 15",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0017",
+      "unit": "Paragraph 16",
+      "concepts": [
         "issuance_and_authorisation"
+      ]
+    },
+    {
+      "unit_id": "u0018",
+      "unit": "Paragraph 17",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "reserves_and_redemption",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0019",
+      "unit": "Paragraph 18",
+      "concepts": [
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0020",
+      "unit": "Paragraph 19",
+      "concepts": [
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0021",
+      "unit": "Paragraph 20",
+      "concepts": [
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0022",
+      "unit": "Paragraph 21",
+      "concepts": [
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0023",
+      "unit": "Paragraph 22",
+      "concepts": [
+        "issuance_and_authorisation",
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0024",
+      "unit": "Paragraph 23",
+      "concepts": [
+        "scope_and_definitions",
+        "token_classification",
+        "issuance_and_authorisation",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0026",
+      "unit": "Paragraph 25",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0027",
+      "unit": "Paragraph 26",
+      "concepts": [
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0028",
+      "unit": "Paragraph 27",
+      "concepts": [
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0029",
+      "unit": "Paragraph 28",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "reserves_and_redemption",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0030",
+      "unit": "Paragraph 29",
+      "concepts": [
+        "scope_and_definitions",
+        "issuance_and_authorisation"
+      ]
+    },
+    {
+      "unit_id": "u0031",
+      "unit": "Paragraph 30",
+      "concepts": [
+        "issuance_and_authorisation",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0032",
+      "unit": "Paragraph 31",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0033",
+      "unit": "Paragraph 32",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0034",
+      "unit": "Paragraph 33",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "reserves_and_redemption",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0035",
+      "unit": "Paragraph 34",
+      "concepts": [
+        "issuance_and_authorisation",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0036",
+      "unit": "Paragraph 35",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0038",
+      "unit": "Paragraph 37",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0039",
+      "unit": "Paragraph 38",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0040",
+      "unit": "Paragraph 39",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0041",
+      "unit": "Paragraph 40",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0042",
+      "unit": "Paragraph 41",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "prudential_and_risk",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0043",
+      "unit": "Paragraph 42",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0044",
+      "unit": "Paragraph 43",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0045",
+      "unit": "Paragraph 44",
+      "concepts": [
+        "scope_and_definitions"
+      ]
+    },
+    {
+      "unit_id": "u0046",
+      "unit": "Paragraph 45",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0047",
+      "unit": "Paragraph 46",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0048",
       "unit": "Paragraph 47",
       "concepts": [
-        "issuance_and_authorisation"
+        "token_classification",
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0050",
+      "unit": "Paragraph 49",
+      "concepts": [
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0051",
+      "unit": "Paragraph 50",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0052",
+      "unit": "Paragraph 51",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0053",
+      "unit": "Paragraph 52",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0054",
+      "unit": "Paragraph 53",
+      "concepts": [
+        "supervision_and_perimeter",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0055",
+      "unit": "Paragraph 54",
+      "concepts": [
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0056",
+      "unit": "Paragraph 55",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0057",
+      "unit": "Paragraph 56",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0058",
+      "unit": "Paragraph 57",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0059",
+      "unit": "Paragraph 58",
+      "concepts": [
+        "supervision_and_perimeter",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0060",
+      "unit": "Paragraph 59",
+      "concepts": [
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0061",
+      "unit": "Paragraph 60",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0062",
+      "unit": "Paragraph 61",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0063",
+      "unit": "Paragraph 62",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0064",
+      "unit": "Paragraph 63",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0065",
+      "unit": "Paragraph 64",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0066",
+      "unit": "Paragraph 65",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0067",
+      "unit": "Paragraph 66",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0068",
+      "unit": "Paragraph 67",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0069",
+      "unit": "Paragraph 68",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0070",
+      "unit": "Paragraph 69",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0071",
+      "unit": "Paragraph 70",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0072",
+      "unit": "Paragraph 71",
+      "concepts": [
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0073",
+      "unit": "Paragraph 72",
+      "concepts": [
+        "issuance_and_authorisation",
+        "prudential_and_risk",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0074",
+      "unit": "Paragraph 73",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0075",
+      "unit": "Paragraph 74",
+      "concepts": [
+        "prudential_and_risk",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0076",
+      "unit": "Paragraph 75",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0077",
+      "unit": "Paragraph 76",
+      "concepts": [
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0078",
+      "unit": "Paragraph 77",
+      "concepts": [
+        "issuance_and_authorisation",
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0079",
+      "unit": "Paragraph 78",
+      "concepts": [
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0080",
+      "unit": "Paragraph 79",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0081",
+      "unit": "Paragraph 80",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0082",
+      "unit": "Paragraph 81",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0083",
+      "unit": "Paragraph 82",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0085",
+      "unit": "Paragraph 84",
+      "concepts": [
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0087",
+      "unit": "Paragraph 86",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0088",
+      "unit": "Paragraph 87",
+      "concepts": [
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0089",
+      "unit": "Paragraph 88",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0090",
+      "unit": "Paragraph 89",
+      "concepts": [
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0091",
+      "unit": "Paragraph 90",
+      "concepts": [
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0092",
+      "unit": "Paragraph 91",
+      "concepts": [
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0093",
+      "unit": "Paragraph 92",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0094",
+      "unit": "Paragraph 93",
+      "concepts": [
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0095",
+      "unit": "Paragraph 94",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0096",
+      "unit": "Paragraph 95",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0097",
+      "unit": "Paragraph 96",
+      "concepts": [
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0098",
+      "unit": "Paragraph 97",
+      "concepts": [
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0099",
+      "unit": "Paragraph 98",
+      "concepts": [
+        "reserves_and_redemption",
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0100",
+      "unit": "Paragraph 99",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0102",
+      "unit": "Paragraph 101",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0103",
+      "unit": "Paragraph 102",
+      "concepts": [
+        "token_classification"
+      ]
+    },
+    {
+      "unit_id": "u0104",
+      "unit": "Paragraph 103",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0105",
+      "unit": "Paragraph 104",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0106",
+      "unit": "Paragraph 105",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0107",
+      "unit": "Paragraph 106",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0108",
+      "unit": "Paragraph 107",
+      "concepts": [
+        "token_classification",
+        "reserves_and_redemption",
+        "prudential_and_risk",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0109",
+      "unit": "Paragraph 108",
+      "concepts": [
+        "token_classification",
+        "prudential_and_risk",
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0110",
+      "unit": "Paragraph 109",
+      "concepts": [
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0111",
+      "unit": "Paragraph 110",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0112",
+      "unit": "Paragraph 111",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0113",
+      "unit": "Paragraph 112",
+      "concepts": [
+        "token_classification",
+        "prudential_and_risk",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0114",
+      "unit": "Paragraph 113",
+      "concepts": [
+        "scope_and_definitions",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0115",
+      "unit": "Paragraph 114",
+      "concepts": [
+        "scope_and_definitions",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0116",
+      "unit": "Paragraph 115",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0117",
+      "unit": "Paragraph 116",
+      "concepts": [
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0118",
+      "unit": "Paragraph 117",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0119",
+      "unit": "Paragraph 118",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0120",
+      "unit": "Paragraph 119",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0121",
+      "unit": "Paragraph 120",
+      "concepts": [
+        "supervision_and_perimeter",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0122",
+      "unit": "Paragraph 121",
+      "concepts": [
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0123",
+      "unit": "Paragraph 122",
+      "concepts": [
+        "supervision_and_perimeter",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0125",
+      "unit": "Paragraph 124",
+      "concepts": [
+        "issuance_and_authorisation",
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0126",
+      "unit": "Paragraph 125",
+      "concepts": [
+        "issuance_and_authorisation",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0127",
+      "unit": "Paragraph 126",
+      "concepts": [
+        "issuance_and_authorisation",
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0128",
+      "unit": "Paragraph 127",
+      "concepts": [
+        "scope_and_definitions"
+      ]
+    },
+    {
+      "unit_id": "u0129",
+      "unit": "Paragraph 128",
+      "concepts": [
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0130",
+      "unit": "Paragraph 129",
+      "concepts": [
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0131",
+      "unit": "Paragraph 130",
+      "concepts": [
+        "scope_and_definitions",
+        "token_classification"
+      ]
+    },
+    {
+      "unit_id": "u0132",
+      "unit": "Paragraph 131",
+      "concepts": [
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0133",
+      "unit": "Paragraph 132",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0134",
+      "unit": "Paragraph 133",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0135",
+      "unit": "Paragraph 134",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0136",
+      "unit": "Paragraph 135",
+      "concepts": [
+        "supervision_and_perimeter",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0137",
+      "unit": "Paragraph 136",
+      "concepts": [
+        "supervision_and_perimeter",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0138",
+      "unit": "Paragraph 137",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0139",
+      "unit": "Paragraph 138",
+      "concepts": [
+        "scope_and_definitions",
+        "token_classification"
       ]
     },
     {
@@ -59,42 +1215,759 @@
       ]
     },
     {
+      "unit_id": "u0141",
+      "unit": "Paragraph 140",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0142",
+      "unit": "Paragraph 141",
+      "concepts": [
+        "token_classification"
+      ]
+    },
+    {
+      "unit_id": "u0143",
+      "unit": "Paragraph 142",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0144",
+      "unit": "Paragraph 143",
+      "concepts": [
+        "token_classification",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0145",
+      "unit": "Paragraph 144",
+      "concepts": [
+        "token_classification",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0146",
+      "unit": "Paragraph 145",
+      "concepts": [
+        "token_classification"
+      ]
+    },
+    {
+      "unit_id": "u0147",
+      "unit": "Paragraph 146",
+      "concepts": [
+        "token_classification"
+      ]
+    },
+    {
+      "unit_id": "u0148",
+      "unit": "Paragraph 147",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0149",
+      "unit": "Paragraph 148",
+      "concepts": [
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0150",
+      "unit": "Paragraph 149",
+      "concepts": [
+        "supervision_and_perimeter",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0151",
+      "unit": "Paragraph 150",
+      "concepts": [
+        "supervision_and_perimeter",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0152",
+      "unit": "Paragraph 151",
+      "concepts": [
+        "scope_and_definitions",
+        "token_classification",
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0153",
+      "unit": "Paragraph 152",
+      "concepts": [
+        "supervision_and_perimeter",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0154",
+      "unit": "Paragraph 153",
+      "concepts": [
+        "token_classification",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0155",
+      "unit": "Paragraph 154",
+      "concepts": [
+        "issuance_and_authorisation",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0156",
+      "unit": "Paragraph 155",
+      "concepts": [
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0157",
+      "unit": "Paragraph 156",
+      "concepts": [
+        "supervision_and_perimeter",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
       "unit_id": "u0158",
       "unit": "Paragraph 157",
+      "concepts": [
+        "scope_and_definitions",
+        "token_classification",
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "aml_vasp_interface"
+      ]
+    },
+    {
+      "unit_id": "u0159",
+      "unit": "Paragraph 158",
+      "concepts": [
+        "issuance_and_authorisation",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0160",
+      "unit": "Paragraph 159",
+      "concepts": [
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0161",
+      "unit": "Paragraph 160",
+      "concepts": [
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0162",
+      "unit": "Paragraph 161",
+      "concepts": [
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0163",
+      "unit": "Paragraph 162",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0164",
+      "unit": "Paragraph 163",
+      "concepts": [
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0165",
+      "unit": "Paragraph 164",
+      "concepts": [
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0166",
+      "unit": "Paragraph 165",
+      "concepts": [
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0167",
+      "unit": "Paragraph 166",
+      "concepts": [
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0168",
+      "unit": "Paragraph 167",
       "concepts": [
         "supervision_and_perimeter"
       ]
     },
     {
-      "unit_id": "u0178",
-      "unit": "Paragraph 1",
+      "unit_id": "u0169",
+      "unit": "Paragraph 168",
       "concepts": [
-        "reserves_and_redemption"
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0170",
+      "unit": "Paragraph 169",
+      "concepts": [
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0171",
+      "unit": "Paragraph 170",
+      "concepts": [
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0172",
+      "unit": "Paragraph 171",
+      "concepts": [
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0173",
+      "unit": "Paragraph 172",
+      "concepts": [
+        "token_classification",
+        "reserves_and_redemption",
+        "prudential_and_risk",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0175",
+      "unit": "Paragraph 174",
+      "concepts": [
+        "scope_and_definitions",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0179",
+      "unit": "Paragraph 2",
+      "concepts": [
+        "prudential_and_risk"
+      ]
+    },
+    {
+      "unit_id": "u0180",
+      "unit": "Paragraph 3",
+      "concepts": [
+        "aml_vasp_interface"
+      ]
+    },
+    {
+      "unit_id": "u0184",
+      "unit": "Paragraph 7",
+      "concepts": [
+        "issuance_and_authorisation"
       ]
     },
     {
       "unit_id": "u0185",
       "unit": "Paragraph 1",
       "concepts": [
+        "scope_and_definitions",
+        "token_classification",
+        "reserves_and_redemption",
+        "market_conduct_and_platforms",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0188",
+      "unit": "Paragraph 4",
+      "concepts": [
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0189",
+      "unit": "Paragraph 5",
+      "concepts": [
+        "token_classification",
+        "reserves_and_redemption",
+        "custody_and_safeguarding",
+        "prudential_and_risk",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0190",
+      "unit": "Paragraph 6",
+      "concepts": [
+        "token_classification",
+        "reserves_and_redemption",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0191",
+      "unit": "Paragraph 7",
+      "concepts": [
+        "token_classification"
+      ]
+    },
+    {
+      "unit_id": "u0192",
+      "unit": "Paragraph 8",
+      "concepts": [
+        "token_classification"
+      ]
+    },
+    {
+      "unit_id": "u0193",
+      "unit": "Paragraph 9",
+      "concepts": [
+        "token_classification",
+        "prudential_and_risk",
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0194",
+      "unit": "Paragraph 10",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "aml_vasp_interface"
+      ]
+    },
+    {
+      "unit_id": "u0195",
+      "unit": "Paragraph 11",
+      "concepts": [
+        "token_classification"
+      ]
+    },
+    {
+      "unit_id": "u0196",
+      "unit": "Paragraph 12",
+      "concepts": [
+        "token_classification",
+        "prudential_and_risk",
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0197",
+      "unit": "Paragraph 13",
+      "concepts": [
+        "token_classification",
+        "prudential_and_risk",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0198",
+      "unit": "Paragraph 14",
+      "concepts": [
+        "token_classification"
+      ]
+    },
+    {
+      "unit_id": "u0199",
+      "unit": "Paragraph 15",
+      "concepts": [
+        "token_classification"
+      ]
+    },
+    {
+      "unit_id": "u0200",
+      "unit": "Paragraph 16",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "reserves_and_redemption"
+      ]
+    },
+    {
+      "unit_id": "u0203",
+      "unit": "Paragraph 3",
+      "concepts": [
+        "issuance_and_authorisation",
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0204",
+      "unit": "Paragraph 4",
+      "concepts": [
         "issuance_and_authorisation"
       ]
     },
     {
-      "unit_id": "u0201",
-      "unit": "Paragraph 1",
+      "unit_id": "u0205",
+      "unit": "Paragraph 5",
       "concepts": [
-        "token_classification",
-        "issuance_and_authorisation"
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0206",
+      "unit": "Paragraph 6",
+      "concepts": [
+        "issuance_and_authorisation",
+        "supervision_and_perimeter"
       ]
     },
     {
       "unit_id": "u0207",
       "unit": "Paragraph 7",
       "concepts": [
+        "issuance_and_authorisation"
+      ]
+    },
+    {
+      "unit_id": "u0208",
+      "unit": "Paragraph 8",
+      "concepts": [
+        "issuance_and_authorisation"
+      ]
+    },
+    {
+      "unit_id": "u0209",
+      "unit": "Paragraph 9",
+      "concepts": [
+        "issuance_and_authorisation"
+      ]
+    },
+    {
+      "unit_id": "u0210",
+      "unit": "Paragraph 10",
+      "concepts": [
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0211",
+      "unit": "Paragraph 11",
+      "concepts": [
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0213",
+      "unit": "Paragraph 13",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation"
+      ]
+    },
+    {
+      "unit_id": "u0215",
+      "unit": "Paragraph 15",
+      "concepts": [
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0216",
+      "unit": "Paragraph 16",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0239",
+      "unit": "Paragraph 23",
+      "concepts": [
+        "token_classification"
+      ]
+    },
+    {
+      "unit_id": "u0240",
+      "unit": "Paragraph 1",
+      "concepts": [
+        "scope_and_definitions",
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0241",
+      "unit": "Paragraph 2",
+      "concepts": [
+        "token_classification"
+      ]
+    },
+    {
+      "unit_id": "u0243",
+      "unit": "Paragraph 4",
+      "concepts": [
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0244",
+      "unit": "Paragraph 5",
+      "concepts": [
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0246",
+      "unit": "Paragraph 7",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0247",
+      "unit": "Paragraph 8",
+      "concepts": [
+        "token_classification"
+      ]
+    },
+    {
+      "unit_id": "u0248",
+      "unit": "Paragraph 9",
+      "concepts": [
+        "token_classification"
+      ]
+    },
+    {
+      "unit_id": "u0249",
+      "unit": "Paragraph 10",
+      "concepts": [
+        "token_classification",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0250",
+      "unit": "Paragraph 11",
+      "concepts": [
+        "token_classification"
+      ]
+    },
+    {
+      "unit_id": "u0252",
+      "unit": "Paragraph 13",
+      "concepts": [
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0253",
+      "unit": "Paragraph 1",
+      "concepts": [
+        "scope_and_definitions",
+        "token_classification",
+        "issuance_and_authorisation",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0254",
+      "unit": "Paragraph 2",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0255",
+      "unit": "Paragraph 3",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0256",
+      "unit": "Paragraph 4",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0257",
+      "unit": "Paragraph 5",
+      "concepts": [
+        "issuance_and_authorisation",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0258",
+      "unit": "Paragraph 6",
+      "concepts": [
+        "issuance_and_authorisation",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0259",
+      "unit": "Paragraph 7",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0260",
+      "unit": "Paragraph 8",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0261",
+      "unit": "Paragraph 9",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
+      ]
+    },
+    {
+      "unit_id": "u0262",
+      "unit": "Paragraph 10",
+      "concepts": [
+        "token_classification"
+      ]
+    },
+    {
+      "unit_id": "u0263",
+      "unit": "Paragraph 11",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
+        "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0264",
+      "unit": "Paragraph 1",
+      "concepts": [
+        "scope_and_definitions",
+        "token_classification",
+        "issuance_and_authorisation"
+      ]
+    },
+    {
+      "unit_id": "u0265",
+      "unit": "Paragraph 2",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0266",
+      "unit": "Paragraph 3",
+      "concepts": [
+        "scope_and_definitions",
+        "token_classification"
+      ]
+    },
+    {
+      "unit_id": "u0267",
+      "unit": "Paragraph 4",
+      "concepts": [
+        "scope_and_definitions",
+        "token_classification",
+        "reserves_and_redemption",
+        "aml_vasp_interface"
+      ]
+    },
+    {
+      "unit_id": "u0268",
+      "unit": "Paragraph 5",
+      "concepts": [
+        "scope_and_definitions",
+        "token_classification"
+      ]
+    },
+    {
+      "unit_id": "u0269",
+      "unit": "Paragraph 6",
+      "concepts": [
+        "token_classification",
+        "issuance_and_authorisation"
+      ]
+    },
+    {
+      "unit_id": "u0270",
+      "unit": "Paragraph 7",
+      "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation"
       ]
     }
-  ],
-  "indexing_note": "Superseded version. Concept tags for this instrument are indexed once under the current canonical version '2026-09-10_en' to avoid double-counting; the per-unit tags here are the keyword pass over this version's text and are not added to the corpus concept-index."
+  ]
 }

@@ -58,8 +58,7 @@
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
         "supervision_and_perimeter",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -68,10 +67,9 @@
       "concepts": [
         "scope_and_definitions",
         "token_classification",
-        "custody_and_safeguarding",
+        "issuance_and_authorisation",
         "market_conduct_and_platforms",
-        "supervision_and_perimeter",
-        "enforcement_and_penalties"
+        "supervision_and_perimeter"
       ]
     },
     {
@@ -85,15 +83,13 @@
         "custody_and_safeguarding",
         "market_conduct_and_platforms",
         "prudential_and_risk",
-        "supervision_and_perimeter",
-        "enforcement_and_penalties"
+        "supervision_and_perimeter"
       ]
     },
     {
       "unit_id": "u0005",
       "unit": "Article 4",
       "concepts": [
-        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "custody_and_safeguarding",
@@ -107,7 +103,8 @@
       "unit": "Article 5",
       "concepts": [
         "token_classification",
-        "market_conduct_and_platforms"
+        "market_conduct_and_platforms",
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -117,6 +114,7 @@
         "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter",
         "disclosure_and_reporting"
       ]
@@ -126,7 +124,6 @@
       "unit": "Article 7",
       "concepts": [
         "token_classification",
-        "issuance_and_authorisation",
         "market_conduct_and_platforms",
         "supervision_and_perimeter",
         "disclosure_and_reporting",
@@ -139,7 +136,6 @@
       "concepts": [
         "scope_and_definitions",
         "token_classification",
-        "issuance_and_authorisation",
         "market_conduct_and_platforms",
         "disclosure_and_reporting"
       ]
@@ -158,7 +154,8 @@
       "unit": "Article 10",
       "concepts": [
         "token_classification",
-        "custody_and_safeguarding"
+        "custody_and_safeguarding",
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -174,7 +171,6 @@
       "unit_id": "u0013",
       "unit": "Article 12",
       "concepts": [
-        "scope_and_definitions",
         "token_classification",
         "market_conduct_and_platforms",
         "disclosure_and_reporting"
@@ -185,8 +181,7 @@
       "unit": "Article 13",
       "concepts": [
         "token_classification",
-        "market_conduct_and_platforms",
-        "disclosure_and_reporting"
+        "market_conduct_and_platforms"
       ]
     },
     {
@@ -194,6 +189,7 @@
       "unit": "Article 14",
       "concepts": [
         "token_classification",
+        "issuance_and_authorisation",
         "market_conduct_and_platforms",
         "disclosure_and_reporting"
       ]
@@ -212,10 +208,13 @@
       "unit_id": "u0017",
       "unit": "Article 16",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
-        "supervision_and_perimeter"
+        "prudential_and_risk",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -225,10 +224,10 @@
         "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
-        "custody_and_safeguarding",
         "market_conduct_and_platforms",
         "prudential_and_risk",
-        "supervision_and_perimeter"
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -238,11 +237,9 @@
         "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
-        "custody_and_safeguarding",
         "market_conduct_and_platforms",
         "prudential_and_risk",
         "supervision_and_perimeter",
-        "enforcement_and_penalties",
         "aml_vasp_interface"
       ]
     },
@@ -254,6 +251,7 @@
         "issuance_and_authorisation",
         "reserves_and_redemption",
         "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter",
         "disclosure_and_reporting"
       ]
@@ -264,6 +262,8 @@
       "concepts": [
         "token_classification",
         "issuance_and_authorisation",
+        "prudential_and_risk",
+        "disclosure_and_reporting",
         "aml_vasp_interface"
       ]
     },
@@ -274,6 +274,8 @@
         "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
+        "prudential_and_risk",
+        "disclosure_and_reporting",
         "aml_vasp_interface"
       ]
     },
@@ -305,6 +307,9 @@
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
+        "market_conduct_and_platforms",
+        "prudential_and_risk",
+        "disclosure_and_reporting",
         "aml_vasp_interface"
       ]
     },
@@ -316,8 +321,8 @@
         "issuance_and_authorisation",
         "reserves_and_redemption",
         "custody_and_safeguarding",
+        "market_conduct_and_platforms",
         "prudential_and_risk",
-        "supervision_and_perimeter",
         "disclosure_and_reporting",
         "aml_vasp_interface"
       ]
@@ -338,6 +343,7 @@
       "concepts": [
         "token_classification",
         "issuance_and_authorisation",
+        "market_conduct_and_platforms",
         "disclosure_and_reporting"
       ]
     },
@@ -378,7 +384,8 @@
       "concepts": [
         "token_classification",
         "issuance_and_authorisation",
-        "supervision_and_perimeter"
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -397,20 +404,21 @@
       "unit": "Article 33",
       "concepts": [
         "token_classification",
-        "issuance_and_authorisation"
+        "issuance_and_authorisation",
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0035",
       "unit": "Article 34",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
         "custody_and_safeguarding",
         "market_conduct_and_platforms",
         "prudential_and_risk",
-        "supervision_and_perimeter",
         "disclosure_and_reporting",
         "enforcement_and_penalties",
         "aml_vasp_interface"
@@ -423,6 +431,7 @@
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
+        "market_conduct_and_platforms",
         "prudential_and_risk",
         "supervision_and_perimeter"
       ]
@@ -431,14 +440,15 @@
       "unit_id": "u0037",
       "unit": "Article 36",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
         "custody_and_safeguarding",
+        "market_conduct_and_platforms",
         "prudential_and_risk",
         "supervision_and_perimeter",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -450,22 +460,24 @@
         "issuance_and_authorisation",
         "reserves_and_redemption",
         "custody_and_safeguarding",
+        "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0039",
       "unit": "Article 38",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
         "custody_and_safeguarding",
+        "market_conduct_and_platforms",
         "prudential_and_risk",
-        "supervision_and_perimeter",
-        "enforcement_and_penalties"
+        "supervision_and_perimeter"
       ]
     },
     {
@@ -475,6 +487,7 @@
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
+        "market_conduct_and_platforms",
         "prudential_and_risk",
         "supervision_and_perimeter",
         "disclosure_and_reporting"
@@ -495,15 +508,19 @@
         "token_classification",
         "issuance_and_authorisation",
         "prudential_and_risk",
-        "supervision_and_perimeter"
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0043",
       "unit": "Article 42",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
+        "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter",
         "aml_vasp_interface"
       ]
@@ -527,7 +544,8 @@
       "concepts": [
         "token_classification",
         "issuance_and_authorisation",
-        "supervision_and_perimeter"
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -539,9 +557,9 @@
         "issuance_and_authorisation",
         "reserves_and_redemption",
         "custody_and_safeguarding",
+        "market_conduct_and_platforms",
         "prudential_and_risk",
-        "supervision_and_perimeter",
-        "enforcement_and_penalties"
+        "supervision_and_perimeter"
       ]
     },
     {
@@ -552,20 +570,22 @@
         "issuance_and_authorisation",
         "reserves_and_redemption",
         "prudential_and_risk",
-        "supervision_and_perimeter"
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0048",
       "unit": "Article 47",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
-        "custody_and_safeguarding",
+        "market_conduct_and_platforms",
         "prudential_and_risk",
         "supervision_and_perimeter",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -575,14 +595,14 @@
         "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
-        "market_conduct_and_platforms"
+        "market_conduct_and_platforms",
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0050",
       "unit": "Article 49",
       "concepts": [
-        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption"
@@ -604,6 +624,7 @@
         "issuance_and_authorisation",
         "reserves_and_redemption",
         "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter",
         "disclosure_and_reporting"
       ]
@@ -635,19 +656,19 @@
       "concepts": [
         "token_classification",
         "issuance_and_authorisation",
-        "custody_and_safeguarding",
-        "market_conduct_and_platforms"
+        "market_conduct_and_platforms",
+        "prudential_and_risk"
       ]
     },
     {
       "unit_id": "u0056",
       "unit": "Article 55",
       "concepts": [
-        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
-        "market_conduct_and_platforms"
+        "market_conduct_and_platforms",
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -667,27 +688,28 @@
       "concepts": [
         "token_classification",
         "issuance_and_authorisation",
-        "supervision_and_perimeter"
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0059",
       "unit": "Article 58",
       "concepts": [
-        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
-        "prudential_and_risk",
-        "disclosure_and_reporting"
+        "prudential_and_risk"
       ]
     },
     {
       "unit_id": "u0060",
       "unit": "Article 59",
       "concepts": [
+        "token_classification",
         "issuance_and_authorisation",
-        "custody_and_safeguarding",
+        "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter"
       ]
     },
@@ -697,10 +719,11 @@
       "concepts": [
         "token_classification",
         "issuance_and_authorisation",
-        "reserves_and_redemption",
         "custody_and_safeguarding",
         "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter",
+        "disclosure_and_reporting",
         "aml_vasp_interface"
       ]
     },
@@ -708,8 +731,10 @@
       "unit_id": "u0062",
       "unit": "Article 61",
       "concepts": [
-        "scope_and_definitions",
+        "token_classification",
         "issuance_and_authorisation",
+        "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter"
       ]
     },
@@ -719,11 +744,10 @@
       "concepts": [
         "token_classification",
         "issuance_and_authorisation",
-        "reserves_and_redemption",
         "custody_and_safeguarding",
         "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter",
-        "enforcement_and_penalties",
         "aml_vasp_interface"
       ]
     },
@@ -731,9 +755,12 @@
       "unit_id": "u0064",
       "unit": "Article 63",
       "concepts": [
+        "token_classification",
         "issuance_and_authorisation",
-        "custody_and_safeguarding",
+        "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter",
+        "disclosure_and_reporting",
         "enforcement_and_penalties",
         "aml_vasp_interface"
       ]
@@ -742,8 +769,11 @@
       "unit_id": "u0065",
       "unit": "Article 64",
       "concepts": [
+        "token_classification",
         "issuance_and_authorisation",
+        "market_conduct_and_platforms",
         "supervision_and_perimeter",
+        "disclosure_and_reporting",
         "aml_vasp_interface"
       ]
     },
@@ -751,6 +781,7 @@
       "unit_id": "u0066",
       "unit": "Article 65",
       "concepts": [
+        "token_classification",
         "issuance_and_authorisation"
       ]
     },
@@ -758,7 +789,10 @@
       "unit_id": "u0067",
       "unit": "Article 66",
       "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
         "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter"
       ]
     },
@@ -766,8 +800,8 @@
       "unit_id": "u0068",
       "unit": "Article 67",
       "concepts": [
+        "token_classification",
         "issuance_and_authorisation",
-        "custody_and_safeguarding",
         "prudential_and_risk",
         "supervision_and_perimeter",
         "disclosure_and_reporting"
@@ -777,10 +811,20 @@
       "unit_id": "u0069",
       "unit": "Article 68",
       "concepts": [
-        "custody_and_safeguarding",
+        "token_classification",
+        "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter",
         "enforcement_and_penalties",
         "aml_vasp_interface"
+      ]
+    },
+    {
+      "unit_id": "u0070",
+      "unit": "Article 69",
+      "concepts": [
+        "token_classification",
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -796,13 +840,16 @@
       "unit_id": "u0072",
       "unit": "Article 71",
       "concepts": [
-        "supervision_and_perimeter"
+        "token_classification",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0073",
       "unit": "Article 72",
       "concepts": [
+        "token_classification",
         "supervision_and_perimeter",
         "disclosure_and_reporting"
       ]
@@ -811,10 +858,17 @@
       "unit_id": "u0074",
       "unit": "Article 73",
       "concepts": [
+        "token_classification",
         "issuance_and_authorisation",
         "prudential_and_risk",
-        "supervision_and_perimeter",
-        "enforcement_and_penalties"
+        "supervision_and_perimeter"
+      ]
+    },
+    {
+      "unit_id": "u0075",
+      "unit": "Article 74",
+      "concepts": [
+        "token_classification"
       ]
     },
     {
@@ -823,8 +877,8 @@
       "concepts": [
         "token_classification",
         "issuance_and_authorisation",
-        "reserves_and_redemption",
         "custody_and_safeguarding",
+        "market_conduct_and_platforms",
         "prudential_and_risk"
       ]
     },
@@ -839,7 +893,6 @@
         "prudential_and_risk",
         "supervision_and_perimeter",
         "disclosure_and_reporting",
-        "enforcement_and_penalties",
         "aml_vasp_interface"
       ]
     },
@@ -847,21 +900,26 @@
       "unit_id": "u0078",
       "unit": "Article 77",
       "concepts": [
-        "market_conduct_and_platforms"
+        "token_classification",
+        "market_conduct_and_platforms",
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0079",
       "unit": "Article 78",
       "concepts": [
+        "token_classification",
         "custody_and_safeguarding",
-        "market_conduct_and_platforms"
+        "market_conduct_and_platforms",
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0080",
       "unit": "Article 79",
       "concepts": [
+        "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
         "disclosure_and_reporting"
@@ -871,6 +929,7 @@
       "unit_id": "u0081",
       "unit": "Article 80",
       "concepts": [
+        "token_classification",
         "market_conduct_and_platforms"
       ]
     },
@@ -878,8 +937,10 @@
       "unit_id": "u0082",
       "unit": "Article 81",
       "concepts": [
+        "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter",
         "disclosure_and_reporting"
       ]
@@ -888,16 +949,18 @@
       "unit_id": "u0083",
       "unit": "Article 82",
       "concepts": [
-        "token_classification"
+        "token_classification",
+        "issuance_and_authorisation"
       ]
     },
     {
       "unit_id": "u0084",
       "unit": "Article 83",
       "concepts": [
-        "issuance_and_authorisation",
+        "token_classification",
         "prudential_and_risk",
         "supervision_and_perimeter",
+        "disclosure_and_reporting",
         "aml_vasp_interface"
       ]
     },
@@ -905,6 +968,10 @@
       "unit_id": "u0085",
       "unit": "Article 84",
       "concepts": [
+        "scope_and_definitions",
+        "token_classification",
+        "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter",
         "aml_vasp_interface"
       ]
@@ -913,9 +980,11 @@
       "unit_id": "u0086",
       "unit": "Article 85",
       "concepts": [
+        "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
-        "supervision_and_perimeter"
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -923,6 +992,7 @@
       "unit": "Article 86",
       "concepts": [
         "scope_and_definitions",
+        "token_classification",
         "market_conduct_and_platforms"
       ]
     },
@@ -930,6 +1000,7 @@
       "unit_id": "u0088",
       "unit": "Article 87",
       "concepts": [
+        "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms"
       ]
@@ -949,6 +1020,7 @@
       "unit": "Article 89",
       "concepts": [
         "scope_and_definitions",
+        "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
         "prudential_and_risk",
@@ -959,27 +1031,35 @@
       "unit_id": "u0091",
       "unit": "Article 90",
       "concepts": [
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0092",
       "unit": "Article 91",
       "concepts": [
+        "token_classification",
         "market_conduct_and_platforms",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0093",
       "unit": "Article 92",
       "concepts": [
+        "token_classification",
+        "issuance_and_authorisation",
         "market_conduct_and_platforms",
         "supervision_and_perimeter",
         "disclosure_and_reporting",
         "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0094",
+      "unit": "Article 93",
+      "concepts": [
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -989,6 +1069,7 @@
         "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter",
         "disclosure_and_reporting",
         "aml_vasp_interface"
@@ -1020,6 +1101,7 @@
       "concepts": [
         "scope_and_definitions",
         "token_classification",
+        "issuance_and_authorisation",
         "disclosure_and_reporting"
       ]
     },
@@ -1037,16 +1119,15 @@
       "unit_id": "u0100",
       "unit": "Article 99",
       "concepts": [
-        "supervision_and_perimeter"
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0101",
       "unit": "Article 100",
       "concepts": [
-        "scope_and_definitions",
         "market_conduct_and_platforms",
-        "prudential_and_risk",
         "disclosure_and_reporting"
       ]
     },
@@ -1054,11 +1135,11 @@
       "unit_id": "u0103",
       "unit": "Article 102",
       "concepts": [
-        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
-        "supervision_and_perimeter"
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -1066,6 +1147,9 @@
       "unit": "Article 103",
       "concepts": [
         "token_classification",
+        "issuance_and_authorisation",
+        "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter",
         "disclosure_and_reporting"
       ]
@@ -1075,6 +1159,9 @@
       "unit": "Article 104",
       "concepts": [
         "token_classification",
+        "issuance_and_authorisation",
+        "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter",
         "disclosure_and_reporting"
       ]
@@ -1084,6 +1171,9 @@
       "unit": "Article 105",
       "concepts": [
         "token_classification",
+        "issuance_and_authorisation",
+        "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter",
         "disclosure_and_reporting",
         "enforcement_and_penalties"
@@ -1093,7 +1183,10 @@
       "unit_id": "u0107",
       "unit": "Article 106",
       "concepts": [
-        "token_classification"
+        "token_classification",
+        "issuance_and_authorisation",
+        "prudential_and_risk",
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -1112,7 +1205,8 @@
       "concepts": [
         "token_classification",
         "issuance_and_authorisation",
-        "market_conduct_and_platforms"
+        "market_conduct_and_platforms",
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -1122,24 +1216,28 @@
         "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
-        "supervision_and_perimeter"
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0111",
       "unit": "Article 110",
       "concepts": [
+        "token_classification",
         "issuance_and_authorisation",
-        "supervision_and_perimeter",
-        "enforcement_and_penalties"
+        "supervision_and_perimeter"
       ]
     },
     {
       "unit_id": "u0112",
       "unit": "Article 111",
       "concepts": [
+        "token_classification",
         "issuance_and_authorisation",
+        "market_conduct_and_platforms",
         "supervision_and_perimeter",
+        "disclosure_and_reporting",
         "enforcement_and_penalties"
       ]
     },
@@ -1147,6 +1245,7 @@
       "unit_id": "u0113",
       "unit": "Article 112",
       "concepts": [
+        "token_classification",
         "supervision_and_perimeter",
         "enforcement_and_penalties"
       ]
@@ -1155,6 +1254,7 @@
       "unit_id": "u0114",
       "unit": "Article 113",
       "concepts": [
+        "token_classification",
         "issuance_and_authorisation"
       ]
     },
@@ -1162,6 +1262,8 @@
       "unit_id": "u0115",
       "unit": "Article 114",
       "concepts": [
+        "market_conduct_and_platforms",
+        "supervision_and_perimeter",
         "disclosure_and_reporting",
         "enforcement_and_penalties"
       ]
@@ -1170,6 +1272,7 @@
       "unit_id": "u0116",
       "unit": "Article 115",
       "concepts": [
+        "supervision_and_perimeter",
         "disclosure_and_reporting",
         "enforcement_and_penalties"
       ]
@@ -1178,7 +1281,6 @@
       "unit_id": "u0117",
       "unit": "Article 116",
       "concepts": [
-        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "supervision_and_perimeter",
@@ -1191,6 +1293,8 @@
       "concepts": [
         "token_classification",
         "issuance_and_authorisation",
+        "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter"
       ]
     },
@@ -1198,6 +1302,7 @@
       "unit_id": "u0119",
       "unit": "Article 118",
       "concepts": [
+        "token_classification",
         "supervision_and_perimeter"
       ]
     },
@@ -1222,6 +1327,7 @@
         "issuance_and_authorisation",
         "reserves_and_redemption",
         "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter"
       ]
     },
@@ -1230,6 +1336,7 @@
       "unit": "Article 121",
       "concepts": [
         "issuance_and_authorisation",
+        "supervision_and_perimeter",
         "disclosure_and_reporting"
       ]
     },
@@ -1250,11 +1357,10 @@
       "unit_id": "u0124",
       "unit": "Article 123",
       "concepts": [
-        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
+        "market_conduct_and_platforms",
         "supervision_and_perimeter",
-        "disclosure_and_reporting",
         "enforcement_and_penalties"
       ]
     },
@@ -1264,8 +1370,8 @@
       "concepts": [
         "token_classification",
         "issuance_and_authorisation",
+        "market_conduct_and_platforms",
         "supervision_and_perimeter",
-        "disclosure_and_reporting",
         "enforcement_and_penalties"
       ]
     },
@@ -1286,7 +1392,6 @@
       "unit_id": "u0127",
       "unit": "Article 126",
       "concepts": [
-        "scope_and_definitions",
         "market_conduct_and_platforms",
         "supervision_and_perimeter",
         "disclosure_and_reporting"
@@ -1297,8 +1402,7 @@
       "unit": "Article 127",
       "concepts": [
         "supervision_and_perimeter",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -1308,14 +1412,6 @@
         "token_classification",
         "issuance_and_authorisation",
         "supervision_and_perimeter"
-      ]
-    },
-    {
-      "unit_id": "u0130",
-      "unit": "Article 129",
-      "concepts": [
-        "scope_and_definitions",
-        "disclosure_and_reporting"
       ]
     },
     {
@@ -1345,6 +1441,9 @@
       "unit_id": "u0133",
       "unit": "Article 132",
       "concepts": [
+        "market_conduct_and_platforms",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting",
         "enforcement_and_penalties"
       ]
     },
@@ -1363,15 +1462,24 @@
       "concepts": [
         "token_classification",
         "issuance_and_authorisation",
+        "market_conduct_and_platforms",
         "supervision_and_perimeter",
+        "disclosure_and_reporting",
         "enforcement_and_penalties"
+      ]
+    },
+    {
+      "unit_id": "u0136",
+      "unit": "Article 135",
+      "concepts": [
+        "token_classification",
+        "supervision_and_perimeter"
       ]
     },
     {
       "unit_id": "u0137",
       "unit": "Article 136",
       "concepts": [
-        "supervision_and_perimeter",
         "enforcement_and_penalties"
       ]
     },
@@ -1393,6 +1501,7 @@
         "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
+        "market_conduct_and_platforms",
         "supervision_and_perimeter"
       ]
     },
@@ -1401,8 +1510,7 @@
       "unit": "Article 139",
       "concepts": [
         "supervision_and_perimeter",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -1429,7 +1537,6 @@
         "reserves_and_redemption",
         "market_conduct_and_platforms",
         "prudential_and_risk",
-        "supervision_and_perimeter",
         "disclosure_and_reporting",
         "enforcement_and_penalties",
         "aml_vasp_interface"
@@ -1441,6 +1548,7 @@
       "concepts": [
         "token_classification",
         "issuance_and_authorisation",
+        "market_conduct_and_platforms",
         "supervision_and_perimeter",
         "disclosure_and_reporting"
       ]
@@ -1449,11 +1557,11 @@
       "unit_id": "u0144",
       "unit": "Article 143",
       "concepts": [
-        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
-        "supervision_and_perimeter"
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -1461,6 +1569,9 @@
       "unit": "Article 144",
       "concepts": [
         "scope_and_definitions",
+        "token_classification",
+        "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter"
       ]
     },
@@ -1469,31 +1580,43 @@
       "unit": "Article 145",
       "concepts": [
         "scope_and_definitions",
+        "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
-        "supervision_and_perimeter"
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0147",
       "unit": "Article 146",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
-        "enforcement_and_penalties"
+        "issuance_and_authorisation",
+        "market_conduct_and_platforms"
+      ]
+    },
+    {
+      "unit_id": "u0148",
+      "unit": "Article 147",
+      "concepts": [
+        "token_classification",
+        "market_conduct_and_platforms"
       ]
     },
     {
       "unit_id": "u0149",
       "unit": "Article 148",
       "concepts": [
-        "supervision_and_perimeter"
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
       ]
     },
     {
       "unit_id": "u0150",
       "unit": "Article 149",
       "concepts": [
-        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
@@ -1507,7 +1630,6 @@
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
-        "custody_and_safeguarding",
         "market_conduct_and_platforms",
         "prudential_and_risk",
         "disclosure_and_reporting"
@@ -1530,6 +1652,7 @@
       "unit_id": "u0153",
       "unit": "Part C: Information about the offer to the public of the e-money token or its admission to trading 1. Indication as to whether the crypto-asset white paper concerns an offer to the public of the e-money token or its admission to trading; 2. Where applicable, the total number of units of the e-money token to be offered to the public or admitted to trading; 3. Where applicable, name of the trading platforms for crypto-assets where the admission to trading of the e-money token is sought; 4. The law applicable to the offer to the public of the e-money token, as well as the competent court. Part D: Information on the rights and obligations attached to e-money tokens 1. A detailed description of the rights and obligations, if any, that the holder of the e-money token has, including the right of redemption at par value as well as the procedure and conditions for the exercise of those rights; 2. A description of the conditions under which the rights and obligations may be modified; 3. A description of the rights of the holders when the issuer is not able to fulfil its obligations, including in insolvency; 4. A description of rights in the context of the implementation of the recovery plan; 5. A description of rights in the context of the implementation of the redemption plan; 6. The contact details for submitting complaints and description of the complaints-handling procedures and any dispute resolution mechanism or redress procedure established by the issuer of the e-money token; 7. Where applicable, a description of protection schemes protecting the value of the crypto-asset and of compensation schemes; 8. The law applicable to the e-money token as well as the competent court. Part E: Information on the underlying technology 1. Information on the technology used, including distributed ledger technology, as well as the protocols and technical standards used, allowing for the holding, storing and transfer of e-money tokens; 2. Information about the technical requirements that the purchaser has to fulfil to gain control over the e-money token; 3. The consensus mechanism, where applicable; 4. Incentive mechanisms to secure transactions and any fees applicable; 5. Where the e-money token is issued, transferred and stored using distributed ledger technology that is operated by the issuer or a third-party acting on its behalf, a detailed description of the functioning of such distributed ledger technology; 6. Information on the audit outcome of the technology used, if such an audit was conducted. Part F: Information on the risks 1. Description of the risks associated with the issuer of the e-money token; 2. Description of the risks associated with the e-money token; 3. Description of the risks associated with the technology used as well as mitigation measures, if any.",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
@@ -1537,8 +1660,7 @@
         "market_conduct_and_platforms",
         "prudential_and_risk",
         "supervision_and_perimeter",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     }
   ]

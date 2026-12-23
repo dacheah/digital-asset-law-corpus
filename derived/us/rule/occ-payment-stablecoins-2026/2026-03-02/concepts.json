@@ -64,16 +64,14 @@
         "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
-        "prudential_and_risk",
-        "enforcement_and_penalties"
+        "prudential_and_risk"
       ]
     },
     {
       "unit_id": "u0005",
       "unit": "§ 6.2 [Amended]",
       "concepts": [
-        "scope_and_definitions",
-        "enforcement_and_penalties"
+        "scope_and_definitions"
       ]
     },
     {
@@ -100,9 +98,9 @@
       "concepts": [
         "scope_and_definitions",
         "issuance_and_authorisation",
+        "custody_and_safeguarding",
         "supervision_and_perimeter",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -149,7 +147,6 @@
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
-        "prudential_and_risk",
         "supervision_and_perimeter",
         "disclosure_and_reporting"
       ]
@@ -161,16 +158,16 @@
         "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
-        "custody_and_safeguarding",
-        "prudential_and_risk",
-        "supervision_and_perimeter"
+        "custody_and_safeguarding"
       ]
     },
     {
       "unit_id": "u0018",
       "unit": "§ 8.12 Fees for special examinations and investigations.",
       "concepts": [
+        "market_conduct_and_platforms",
         "supervision_and_perimeter",
+        "disclosure_and_reporting",
         "enforcement_and_penalties"
       ]
     },
@@ -178,7 +175,9 @@
       "unit_id": "u0019",
       "unit": "§ 8.13 Payment of interest on delinquent assessments and examination and investigation fees.",
       "concepts": [
-        "supervision_and_perimeter"
+        "issuance_and_authorisation",
+        "supervision_and_perimeter",
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -211,7 +210,6 @@
         "token_classification",
         "issuance_and_authorisation",
         "custody_and_safeguarding",
-        "supervision_and_perimeter",
         "enforcement_and_penalties"
       ]
     },
@@ -225,10 +223,10 @@
         "reserves_and_redemption",
         "custody_and_safeguarding",
         "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter",
         "disclosure_and_reporting",
-        "enforcement_and_penalties",
-        "aml_vasp_interface"
+        "enforcement_and_penalties"
       ]
     },
     {
@@ -243,7 +241,6 @@
       "unit_id": "u0025",
       "unit": "§ 15.10 Activities.",
       "concepts": [
-        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
@@ -257,7 +254,6 @@
       "unit_id": "u0026",
       "unit": "§ 15.11 Reserve assets.",
       "concepts": [
-        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
@@ -273,11 +269,11 @@
       "unit_id": "u0027",
       "unit": "§ 15.12 Redemption.",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
-        "market_conduct_and_platforms",
-        "prudential_and_risk",
+        "custody_and_safeguarding",
         "supervision_and_perimeter",
         "disclosure_and_reporting"
       ]
@@ -293,6 +289,7 @@
         "custody_and_safeguarding",
         "market_conduct_and_platforms",
         "prudential_and_risk",
+        "supervision_and_perimeter",
         "disclosure_and_reporting",
         "enforcement_and_penalties"
       ]
@@ -335,7 +332,7 @@
         "issuance_and_authorisation",
         "reserves_and_redemption",
         "custody_and_safeguarding",
-        "enforcement_and_penalties"
+        "prudential_and_risk"
       ]
     },
     {
@@ -346,20 +343,17 @@
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
-        "custody_and_safeguarding",
-        "market_conduct_and_platforms",
-        "supervision_and_perimeter"
+        "custody_and_safeguarding"
       ]
     },
     {
       "unit_id": "u0033",
       "unit": "§ 15.21 Covered asset custodial property requirements.",
       "concepts": [
-        "scope_and_definitions",
         "token_classification",
         "reserves_and_redemption",
         "custody_and_safeguarding",
-        "market_conduct_and_platforms",
+        "prudential_and_risk",
         "supervision_and_perimeter"
       ]
     },
@@ -368,9 +362,7 @@
       "unit": "§ 15.22 Use of omnibus accounts.",
       "concepts": [
         "issuance_and_authorisation",
-        "reserves_and_redemption",
-        "custody_and_safeguarding",
-        "market_conduct_and_platforms"
+        "custody_and_safeguarding"
       ]
     },
     {
@@ -415,11 +407,9 @@
       "unit_id": "u0038",
       "unit": "§ 15.32 Registration of foreign payment stablecoin issuers.",
       "concepts": [
-        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
-        "market_conduct_and_platforms",
         "prudential_and_risk",
         "supervision_and_perimeter",
         "disclosure_and_reporting",
@@ -430,12 +420,11 @@
       "unit_id": "u0039",
       "unit": "§ 15.33 Revocation or rescission of approval.",
       "concepts": [
-        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
-        "prudential_and_risk",
-        "disclosure_and_reporting"
+        "market_conduct_and_platforms",
+        "prudential_and_risk"
       ]
     },
     {
@@ -446,9 +435,9 @@
         "issuance_and_authorisation",
         "reserves_and_redemption",
         "custody_and_safeguarding",
+        "market_conduct_and_platforms",
         "prudential_and_risk",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -460,7 +449,6 @@
         "issuance_and_authorisation",
         "reserves_and_redemption",
         "custody_and_safeguarding",
-        "market_conduct_and_platforms",
         "prudential_and_risk",
         "supervision_and_perimeter",
         "disclosure_and_reporting",
@@ -474,7 +462,8 @@
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
-        "prudential_and_risk"
+        "prudential_and_risk",
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -483,8 +472,7 @@
       "concepts": [
         "scope_and_definitions",
         "token_classification",
-        "issuance_and_authorisation",
-        "enforcement_and_penalties"
+        "issuance_and_authorisation"
       ]
     },
     {
@@ -493,8 +481,7 @@
       "concepts": [
         "scope_and_definitions",
         "token_classification",
-        "issuance_and_authorisation",
-        "enforcement_and_penalties"
+        "issuance_and_authorisation"
       ]
     },
     {
@@ -505,8 +492,7 @@
         "token_classification",
         "issuance_and_authorisation",
         "market_conduct_and_platforms",
-        "supervision_and_perimeter",
-        "enforcement_and_penalties"
+        "supervision_and_perimeter"
       ]
     }
   ]

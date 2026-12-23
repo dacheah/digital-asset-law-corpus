@@ -19,15 +19,11 @@
   "tagging_method": "rule_based",
   "is_canonical_for_concepts": false,
   "canonical_version_id": "2024-02-01_de",
+  "indexing_note": "Superseded version. Concept tags for this instrument are indexed once under the current canonical version '2024-02-01_de' to avoid double-counting; the per-unit tags here are the keyword pass over this version's text and are not added to the corpus concept-index.",
   "document_concepts": [
-    "aml_vasp_interface",
-    "custody_and_safeguarding",
-    "disclosure_and_reporting",
     "enforcement_and_penalties",
     "issuance_and_authorisation",
-    "market_conduct_and_platforms",
     "prudential_and_risk",
-    "reserves_and_redemption",
     "scope_and_definitions",
     "supervision_and_perimeter"
   ],
@@ -36,61 +32,37 @@
       "unit_id": "u0001",
       "unit": "Art. 73 a  Définitions",
       "concepts": [
-        "custody_and_safeguarding",
-        "market_conduct_and_platforms",
-        "enforcement_and_penalties"
-      ]
-    },
-    {
-      "unit_id": "u0002",
-      "unit": "Art. 73 b  Applicabilité de certaines exigences imposées aux plates-formes",
-      "concepts": [
-        "market_conduct_and_platforms",
-        "supervision_and_perimeter"
+        "scope_and_definitions"
       ]
     },
     {
       "unit_id": "u0003",
       "unit": "Art. 73 c  Admission et obligations des participants",
       "concepts": [
-        "scope_and_definitions",
-        "market_conduct_and_platforms",
         "supervision_and_perimeter",
-        "enforcement_and_penalties",
-        "aml_vasp_interface"
+        "enforcement_and_penalties"
       ]
     },
     {
       "unit_id": "u0004",
       "unit": "Art. 73 d  Admission de valeurs mobilières fondées sur la TRD",
       "concepts": [
-        "issuance_and_authorisation",
-        "reserves_and_redemption",
-        "market_conduct_and_platforms",
-        "enforcement_and_penalties",
-        "aml_vasp_interface"
+        "enforcement_and_penalties"
       ]
     },
     {
       "unit_id": "u0005",
       "unit": "Art. 73 e  Autres exigences",
       "concepts": [
-        "custody_and_safeguarding",
-        "market_conduct_and_platforms",
-        "prudential_and_risk",
-        "supervision_and_perimeter"
+        "prudential_and_risk"
       ]
     },
     {
       "unit_id": "u0006",
       "unit": "Art. 73 f  Allégements pour les petits systèmes de négociation fondés",
       "concepts": [
-        "issuance_and_authorisation",
-        "market_conduct_and_platforms",
-        "supervision_and_perimeter",
-        "disclosure_and_reporting"
+        "issuance_and_authorisation"
       ]
     }
-  ],
-  "indexing_note": "Superseded version. Concept tags for this instrument are indexed once under the current canonical version '2024-02-01_de' to avoid double-counting; the per-unit tags here are the keyword pass over this version's text and are not added to the corpus concept-index."
+  ]
 }

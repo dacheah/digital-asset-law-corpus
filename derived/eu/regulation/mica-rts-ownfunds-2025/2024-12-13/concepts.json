@@ -22,7 +22,6 @@
   "document_concepts": [
     "custody_and_safeguarding",
     "disclosure_and_reporting",
-    "enforcement_and_penalties",
     "issuance_and_authorisation",
     "market_conduct_and_platforms",
     "prudential_and_risk",
@@ -36,13 +35,13 @@
       "unit_id": "u0001",
       "unit": "preamble/chapeau",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
         "market_conduct_and_platforms",
         "prudential_and_risk",
-        "supervision_and_perimeter",
-        "enforcement_and_penalties"
+        "supervision_and_perimeter"
       ]
     },
     {
@@ -59,7 +58,8 @@
       "unit": "Article 2",
       "concepts": [
         "token_classification",
-        "issuance_and_authorisation"
+        "issuance_and_authorisation",
+        "prudential_and_risk"
       ]
     },
     {
@@ -69,6 +69,7 @@
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
+        "prudential_and_risk",
         "disclosure_and_reporting"
       ]
     },
@@ -77,7 +78,9 @@
       "unit": "Article 3",
       "concepts": [
         "token_classification",
-        "issuance_and_authorisation"
+        "issuance_and_authorisation",
+        "prudential_and_risk",
+        "disclosure_and_reporting"
       ]
     },
     {
@@ -85,7 +88,8 @@
       "unit": "Article 4",
       "concepts": [
         "token_classification",
-        "issuance_and_authorisation"
+        "issuance_and_authorisation",
+        "prudential_and_risk"
       ]
     },
     {
@@ -95,7 +99,6 @@
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
-        "custody_and_safeguarding",
         "market_conduct_and_platforms",
         "prudential_and_risk"
       ]
@@ -107,8 +110,7 @@
         "token_classification",
         "issuance_and_authorisation",
         "prudential_and_risk",
-        "supervision_and_perimeter",
-        "disclosure_and_reporting"
+        "supervision_and_perimeter"
       ]
     },
     {
@@ -118,6 +120,7 @@
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
+        "market_conduct_and_platforms",
         "prudential_and_risk"
       ]
     },
@@ -144,28 +147,29 @@
       "unit": "Article 9",
       "concepts": [
         "token_classification",
-        "issuance_and_authorisation"
+        "issuance_and_authorisation",
+        "market_conduct_and_platforms",
+        "prudential_and_risk"
       ]
     },
     {
       "unit_id": "u0013",
       "unit": "Article 10",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "reserves_and_redemption",
         "custody_and_safeguarding",
         "market_conduct_and_platforms",
-        "prudential_and_risk",
-        "enforcement_and_penalties"
+        "prudential_and_risk"
       ]
     },
     {
       "unit_id": "u0014",
       "unit": "Article 11",
       "concepts": [
-        "supervision_and_perimeter",
-        "disclosure_and_reporting"
+        "supervision_and_perimeter"
       ]
     }
   ]

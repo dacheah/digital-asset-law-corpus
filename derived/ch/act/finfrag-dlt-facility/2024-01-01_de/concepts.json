@@ -19,12 +19,10 @@
   "tagging_method": "rule_based",
   "is_canonical_for_concepts": false,
   "canonical_version_id": "2024-02-01_de",
+  "indexing_note": "Superseded version. Concept tags for this instrument are indexed once under the current canonical version '2024-02-01_de' to avoid double-counting; the per-unit tags here are the keyword pass over this version's text and are not added to the corpus concept-index.",
   "document_concepts": [
     "custody_and_safeguarding",
-    "disclosure_and_reporting",
-    "enforcement_and_penalties",
     "issuance_and_authorisation",
-    "market_conduct_and_platforms",
     "prudential_and_risk",
     "scope_and_definitions",
     "supervision_and_perimeter",
@@ -36,57 +34,47 @@
       "unit": "Art. 73 a  Begriffe",
       "concepts": [
         "scope_and_definitions",
-        "market_conduct_and_platforms"
+        "token_classification"
       ]
     },
     {
       "unit_id": "u0002",
       "unit": "Art. 73 b  Geltung bestimmter für Handelsplätze aufgestellter Anforderungen",
       "concepts": [
-        "market_conduct_and_platforms",
-        "supervision_and_perimeter"
+        "token_classification"
       ]
     },
     {
       "unit_id": "u0003",
       "unit": "Art. 73 c  Zulassung von Teilnehmern und deren Pflichten",
       "concepts": [
-        "issuance_and_authorisation",
-        "market_conduct_and_platforms",
-        "supervision_and_perimeter",
-        "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "token_classification"
       ]
     },
     {
       "unit_id": "u0004",
       "unit": "Art. 73 d  Zulassung von DLT-Effekten und weiteren Vermögenswerten",
       "concepts": [
-        "token_classification",
-        "issuance_and_authorisation",
-        "market_conduct_and_platforms",
-        "enforcement_and_penalties"
+        "token_classification"
       ]
     },
     {
       "unit_id": "u0005",
       "unit": "Art. 73 e  Weitere Anforderungen",
       "concepts": [
+        "token_classification",
         "custody_and_safeguarding",
-        "market_conduct_and_platforms",
-        "prudential_and_risk",
-        "supervision_and_perimeter"
+        "prudential_and_risk"
       ]
     },
     {
       "unit_id": "u0006",
       "unit": "Art. 73 f  Erleichterungen für kleine DLT-Handelssysteme",
       "concepts": [
+        "token_classification",
         "issuance_and_authorisation",
-        "market_conduct_and_platforms",
         "supervision_and_perimeter"
       ]
     }
-  ],
-  "indexing_note": "Superseded version. Concept tags for this instrument are indexed once under the current canonical version '2024-02-01_de' to avoid double-counting; the per-unit tags here are the keyword pass over this version's text and are not added to the corpus concept-index."
+  ]
 }

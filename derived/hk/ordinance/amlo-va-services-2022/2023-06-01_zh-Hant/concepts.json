@@ -19,12 +19,17 @@
   "tagging_method": "rule_based",
   "is_canonical_for_concepts": false,
   "canonical_version_id": "2026-09-24_en",
+  "indexing_note": "Superseded version. Concept tags for this instrument are indexed once under the current canonical version '2026-09-24_en' to avoid double-counting; the per-unit tags here are the keyword pass over this version's text and are not added to the corpus concept-index.",
   "document_concepts": [
+    "aml_vasp_interface",
     "custody_and_safeguarding",
     "disclosure_and_reporting",
     "enforcement_and_penalties",
     "issuance_and_authorisation",
     "market_conduct_and_platforms",
+    "prudential_and_risk",
+    "scope_and_definitions",
+    "supervision_and_perimeter",
     "token_classification"
   ],
   "tags": [
@@ -32,14 +37,17 @@
       "unit_id": "u0001",
       "unit": "(whole text)",
       "concepts": [
+        "scope_and_definitions",
         "token_classification",
         "issuance_and_authorisation",
         "custody_and_safeguarding",
         "market_conduct_and_platforms",
+        "prudential_and_risk",
+        "supervision_and_perimeter",
         "disclosure_and_reporting",
-        "enforcement_and_penalties"
+        "enforcement_and_penalties",
+        "aml_vasp_interface"
       ]
     }
-  ],
-  "indexing_note": "Superseded version. Concept tags for this instrument are indexed once under the current canonical version '2026-09-24_en' to avoid double-counting; the per-unit tags here are the keyword pass over this version's text and are not added to the corpus concept-index."
+  ]
 }
